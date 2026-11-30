@@ -3,7 +3,7 @@ Episodenabhängige Werte setzt engine.py über einrichten(), bevor das erste Bil
 import math
 import random
 
-from render.figuren import BASE_SC, clamp, ease_in, ease_out, lerp
+from render.figuren import BASE_SC, back_out, clamp, ease_in, ease_out, lerp
 from render.kulissen import ELFER, FLOOR, TORLINIE, W
 
 HOME = [300, 790]
@@ -460,7 +460,8 @@ def act_elfer(u, t, A, V, ai, p, ex):
     """Elfmeter. A = Punktgewinner. art:
     kopf   – V schießt, Torwart A köpft den Ball zurück in V's Gesicht
     platzt – V schießt, der Ball bleibt in A's Stacheln stecken und platzt
-    selbst – A schießt sich selbst als Kugel ins Tor, Torwart V springt in die falsche Ecke"""
+    selbst – A schießt sich selbst als Kugel ins Tor, Torwart V springt in die falsche Ecke
+    riegel – V schießt, Torwart A legt sich quer ins Tor, wird lang, der Ball prallt ab und fliegt aus dem Stadion (ab 1.10.0; quer, hit)"""
     art = p.get("art", "kopf"); kick = p.get("kick", 0.28); evs = [(0.02, "whistle"), (kick, "pop"), (kick + 0.01, "whoosh")]
     if art in ("kopf", "platzt"):
         S, K = V, A
@@ -504,6 +505,29 @@ def act_elfer(u, t, A, V, ai, p, ex):
                 ex.append(("burst", K["x"], krone[1] - 120, 160, p.get("word", "PENG!"), clamp((u - peng) / 0.35)))
                 if u < peng + 0.06: ex.append(("shake", 18))
             evs += [(hit, "thud"), (peng, "boom")]
+    elif art == "riegel":  # ab 1.10.0: Torwart A legt sich quer ins Tor und wird lang, der Ball prallt ab und fliegt aus dem Stadion
+        S, K = V, A
+        schuetze(S, u, t, kick); torwart(K, t)
+        quer, hit = p.get("quer", 0.08), p.get("hit", 0.6)
+        q = clamp((u - quer) / 0.15); q2 = clamp((u - quer - 0.08) / 0.2)
+        K["x"] = lerp(K["x"], 540, ease_out(q)); K["rot"] = 90 * ease_out(q); K["sy"] = 1 + 0.55 * back_out(q2)
+        K["y"] = TORLINIE + 10 * q; K["expr"] = "grin" if q2 > 0.5 else "angry"; K["look"] = (0, 1)
+        if q > 0: K["sy"] *= 1 + 0.03 * math.sin(t * 20) * (u < hit)
+        if q2 > 0.3: ex.append(("burst", 540, TORLINIE - 420, 130, p.get("word", "GURKEN-RIEGEL!"), clamp((q2 - 0.3) / 0.5)))
+        prall = (560, TORLINIE - 110)
+        if u < kick:
+            ex.append(("ball", ELFER[0], ELFER[1] - 30, 46, 0))
+        elif u < hit:
+            x, y, r, _ = flug(u, kick, hit, (ELFER[0], ELFER[1] - 30), prall, 46, 32, 140)
+            ex.append(("ball", x, y, r, u * 30)); S["expr"] = "grin"
+        else:
+            K["sx"] = 1 + 0.25 * math.exp(-(u - hit) * 25)
+            x, y, r, qq = flug(u, hit, min(1.0, hit + 0.3), prall, (1000, -250), 32, 18, 500)
+            if qq < 1: ex.append(("ball", x, y, r, -u * 40))
+            S["expr"] = "shock"; S["look"] = (0, -1)
+            ex.append(("burst", 760, 520, 160, p.get("word2", "WEG!"), clamp((u - hit) / 0.35)))
+            if u < hit + 0.06: ex.append(("shake", 16))
+        evs += [(quer, "whoosh"), (quer + 0.1, "boing"), (hit, "boing"), (hit + 0.01, "boom_s")]
     else:  # selbst
         S, K = A, V
         torwart(K, t); tor = p.get("tor", (700, TORLINIE - 230)); los, rein = kick, p.get("hit", 0.55)
@@ -541,7 +565,8 @@ def act_elfer2(u, t, A, V, ai, p, ex):
     """Elfmeter, weitere Gags (ab 1.8.0). A = Schütze UND Punktgewinner, V = Torwart. art:
     eiern – der Ball eiert im Zickzack, Torwart springt jedes Mal in die falsche Richtung
     leer  – Torwart kullert vor Aufregung aus dem Tor, Ball rollt gemütlich ins leere Tor
-    sahne – Ball platzt als Sahne in V's Gesicht (Klecks bleibt), V tappt blind, Ball im Netz"""
+    sahne – Ball platzt als Sahne in V's Gesicht (Klecks bleibt), V tappt blind, Ball im Netz
+    diener – A und V verbeugen sich, A schießt, während V noch auf den Rasen guckt (ab 1.10.0; verb, verb2)"""
     art = p.get("art", "eiern"); kick = p.get("kick", 0.28); S, K = A, V
     tor = p.get("tor", (690, TORLINIE - 200)); rein = p.get("hit", 0.62)
     evs = [(0.02, "whistle"), (kick, "pop"), (kick + 0.01, "whoosh")]
@@ -581,6 +606,30 @@ def act_elfer2(u, t, A, V, ai, p, ex):
         else:
             S["expr"] = "grin"; tor_rein(u, rein, (tor[0], tor[1] + 60), ex, p.get("word2", "TOR!"))
         evs += [(weg, "whoosh"), (weg + 0.3, "thud"), (rein, "boom_s")]
+    elif art == "diener":  # ab 1.10.0: beide verbeugen sich, A schießt, während V noch auf den Rasen guckt
+        verb, verb2 = p.get("verb", 0.03), p.get("verb2", 0.2); anl = kick - 0.08
+        if u < anl:
+            q = clamp((u - verb) / 0.25)
+            S["x"] = ELFER[0] - 200; S["y"] = SCHUETZE_Y; S["rot"] = -32 * math.sin(math.pi * q); S["expr"] = "grin"
+            if u > verb + 0.25: S["look"] = (1, -1); S["expr"] = "angry"
+        elif u < kick:
+            q = (u - anl) / (kick - anl); S["x"] = lerp(ELFER[0] - 200, ELFER[0] - 120, q); S["y"] = SCHUETZE_Y - abs(math.sin(t * 15)) * 30; S["rot"] = -8
+        qk = clamp((u - verb2) / 0.12)
+        if u < rein:  # V bleibt verbeugt und guckt auf den Rasen
+            K["x"] = lerp(K["x"], 540, ease_out(qk)); K["rot"] = 28 * ease_out(qk); K["look"] = (0, 1) if qk > 0 else K["look"]
+            K["sy"] *= 1 - 0.1 * qk; K["expr"] = "grin" if qk > 0 else "angry"
+        else:
+            K["x"] = 540; K["rot"] = 28 * (1 - clamp((u - rein) / 0.08)); K["expr"] = "shock"; K["look"] = (1, -1)
+        if verb < u < kick: ex.append(("burst", 540, 520, 130, p.get("word", "VERBEUGUNG!"), clamp((u - verb) / 0.3)))
+        ecke = (tor[0] + 60, TORLINIE - 60)
+        if u < kick:
+            ex.append(("ball", start[0], start[1], 46, 0))
+        elif u < rein:
+            x, y, r, _ = flug(u, kick, rein, start, ecke, 46, 30, 40)
+            ex.append(("ball", x, y, r, u * 20)); S["expr"] = "grin"
+        else:
+            S["expr"] = "grin"; tor_rein(u, rein, ecke, ex, p.get("word2", "TOOOR!"))
+        evs += [(verb + 0.1, "boing"), (verb2 + 0.05, "boing"), (rein, "boom")]
     else:  # sahne
         hit = p.get("platsch", 0.42); gesicht = (540, TORLINIE - 200)
         if u < kick:

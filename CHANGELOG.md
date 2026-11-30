@@ -2,6 +2,11 @@
 
 Versionen des Renderers (`render/__init__.py` → `VERSION`). Jede Folge nennt im Release die Version, mit der sie gerendert wurde.
 
+## 1.10.0 – 30.11.2026
+- `elfer`: neue `art` `riegel` (A = Torwart und Punktgewinner): A legt sich quer ins Tor und wird länger, der Ball prallt ab und fliegt aus dem Stadion (`quer`, `hit`, `word`, `word2`)
+- `elfer2`: neue `art` `diener` (A = Schütze und Punktgewinner): beide verbeugen sich, A schießt, während V noch auf den Rasen guckt (`verb`, `verb2`, `kick`, `hit`, `word`, `word2`)
+- Bestehende Aktionen und Folgen unverändert
+
 ## 1.9.0 – 25.11.2026
 - Neue Renn-Aktion `rutsch` (A = Gewinner): V wirft vor Schreck eine Sahnedose weg, sie landet vor den eigenen Füßen, V rutscht aus und dreht sich, A läuft als Erster ins Ziel (`wurf`, `hit`, `pfuetze_x`, `ziel_x`, `ziel_u`, `word`, `word2`)
 - Neue Ring-Aktion `kitzeln` (A = Punktgewinner): A kitzelt V mit einem Haar am Bauch, V lacht, wackelt und kippt um (`hit`, `word`, `word2`); neues Extra `haar`
