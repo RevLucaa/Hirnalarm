@@ -1,0 +1,228 @@
+{
+ "episode": 22,
+ "seed": 221,
+ "arena": "fussball",
+ "bg_top": [
+  120,
+  60,
+  150
+ ],
+ "fighters": [
+  {
+   "kind": "banana",
+   "name": "Bananen-Bernd",
+   "short": "Bernd",
+   "color": [
+    255,
+    216,
+    40
+   ]
+  },
+  {
+   "kind": "cucumber",
+   "name": "Gurken-Gustav",
+   "short": "Gustav",
+   "color": [
+    90,
+    200,
+    150
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Rudi",
+   "color": [
+    150,
+    230,
+    90
+   ]
+  }
+ ],
+ "tail": 1.5,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Gurken-Gustav hat noch nie gewonnen. Heute will er Bernd schlagen – beim Elfmeter!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Gustav",
+   "text": "Heute schreibe ich Geschichte. Mit Stil."
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Bernd",
+   "text": "Eine Gurke im Tor? Da lach ich mich krumm!"
+  },
+  {
+   "scene": "banner",
+   "label": "SCHUSS 1: BANANENFLANKE",
+   "color": [
+    235,
+    200,
+    30
+   ],
+   "text": "Schuss eins!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer2",
+   "art": "eiern",
+   "actor": 0,
+   "word": "BANANENFLANKE!",
+   "text": "Bernd ist krumm, sein Schuss auch: die Bananenflanke! Gustav fliegt ins Leere. Punkt für Bernd!",
+   "kick": 0.15,
+   "hit": 0.7
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Gustav",
+   "loser_expr": "angry",
+   "text": "Das war unfair gebogen!"
+  },
+  {
+   "scene": "banner",
+   "label": "SCHUSS 2: GURKEN-RIEGEL",
+   "color": [
+    70,
+    170,
+    90
+   ],
+   "text": "Schuss zwei!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer",
+   "art": "riegel",
+   "actor": 1,
+   "word": "GURKEN-RIEGEL!",
+   "word2": "WEG!",
+   "text": "Gustav legt sich quer ins Tor: der Gurken-Riegel! Der Ball fliegt aus dem Stadion! Punkt für Gustav!",
+   "quer": 0.05,
+   "kick": 0.4,
+   "hit": 0.55
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Bernd",
+   "loser_expr": "shock",
+   "show_score": true,
+   "text": "Seit wann ist eine Gurke so lang?"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Eins zu eins! Finale!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer2",
+   "art": "diener",
+   "actor": 1,
+   "word": "VERBEUGUNG!",
+   "word2": "TOOOR!",
+   "text": "Gustav verbeugt sich. Bernd auch. Gustav schießt, Bernd guckt noch auf den Rasen. Tor!",
+   "verb": 0.02,
+   "verb2": 0.24,
+   "kick": 0.62,
+   "hit": 0.9
+  },
+  {
+   "scene": "win",
+   "side": 1,
+   "text": "GURKEN-GUSTAV GEWINNT! Sein erster Sieg!"
+  },
+  {
+   "scene": "table",
+   "title": "OBST-LIGA TOP 4",
+   "rows": [
+    [
+     "Kevin",
+     4,
+     0
+    ],
+    [
+     "Manni",
+     4,
+     2
+    ],
+    [
+     "Bernd",
+     4,
+     4
+    ],
+    [
+     "Anton",
+     3,
+     5
+    ]
+   ],
+   "text": "Die Tabelle: Kevin, Manni, Bernd – je zwölf Punkte!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Rudi",
+   "teaser": "birch",
+   "text": "Ungeschlagen und nicht in der Tabelle? Emma, morgen im Ring!"
+  },
+  {
+   "scene": "cta",
+   "line1": "VERBEUGUNGS-TRICK FAIR?",
+   "line2": "JA ODER NEIN?",
+   "text": "War der Verbeugungs-Trick fair? Ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Bernd",
+   "line1": "VERBEUGUNGS-TRICK FAIR?",
+   "line2": "JA ODER NEIN?",
+   "text": "Und wisst ihr, wer noch nie gewonnen hat?"
+  }
+ ],
+ "bounds": [
+  1.86,
+  4.46,
+  6.35,
+  7.33,
+  8.92,
+  10.63,
+  11.81,
+  14.08,
+  15.63,
+  17.3,
+  18.33,
+  20.32,
+  21.47,
+  23.37,
+  24.44,
+  26.56,
+  27.72,
+  30.34,
+  31.62,
+  32.78,
+  34.41,
+  35.45,
+  38.3,
+  39.1,
+  40.65,
+  42.1,
+  43.0,
+  46.14,
+  48.78,
+  50.65,
+  52.44,
+  53.6,
+  54.97
+ ]
+}
