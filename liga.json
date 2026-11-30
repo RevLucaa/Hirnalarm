@@ -5,8 +5,8 @@
    "kind": "banana",
    "short": "Bernd",
    "siege": 4,
-   "niederlagen": 3,
-   "notiz": "Verlor S1 (Elfmeter) gegen Kalle – will Revanche (F15). Gewann F12, das erste Obst-Rennen, gegen Anton: surfte auf Antons Schummel-Bananenschale ins Ziel (Zielfoto: eine Bananenlänge) | F15 Revanche gegen Kalle im Ring gewonnen (weggeduckt, Kalle flog aus der Halle) – Streitfrage: Zählt Wegducken als Sieg?"
+   "niederlagen": 4,
+   "notiz": "Verlor S1 (Elfmeter) gegen Kalle – will Revanche (F15). Gewann F12, das erste Obst-Rennen, gegen Anton: surfte auf Antons Schummel-Bananenschale ins Ziel (Zielfoto: eine Bananenlänge) | F15 Revanche gegen Kalle im Ring gewonnen (weggeduckt, Kalle flog aus der Halle) – Streitfrage: Zählt Wegducken als Sieg? | F22 Elfmeter gegen Gustav verloren (Bananenflanke traf, dann Gurken-Riegel und im Finale Verbeugungs-Trick – Bernd guckte noch auf den Rasen). Streitfrage: War der Verbeugungs-Trick fair? Bernd fühlt sich reingelegt"
   },
   "Melonen-Manni": {
    "kind": "melon",
@@ -39,16 +39,16 @@
   "Gurken-Gustav": {
    "kind": "cucumber",
    "short": "Gustav",
-   "siege": 0,
+   "siege": 1,
    "niederlagen": 3,
-   "notiz": "F06 gegen Rudi, F10 gegen Kevin verloren; Gurken-Shuriken; kitzlig; hält Kevins Sieg für Glück -> will Revanche | F17 Revanche gegen Kevin verloren (Gurken-Hammer machte Kevin zum Pfannkuchen, dann Kiwi-Kegeln und Herberts Handtuch). Hält den Handtuch-Wurf für Betrug -> will gegen Herbert/Kevin klagen; immer noch sieglos | Kündigte in F21 an: 'Bernd, morgen beim Elfmeter gewinne ich!' (F22)"
+   "notiz": "F06 gegen Rudi, F10 gegen Kevin verloren; Gurken-Shuriken; kitzlig; hält Kevins Sieg für Glück -> will Revanche | F17 Revanche gegen Kevin verloren (Gurken-Hammer machte Kevin zum Pfannkuchen, dann Kiwi-Kegeln und Herberts Handtuch). Hält den Handtuch-Wurf für Betrug -> will gegen Herbert/Kevin klagen; immer noch sieglos | Kündigte in F21 an: 'Bernd, morgen beim Elfmeter gewinne ich!' (F22) | F22 ERSTER SIEG: Elfmeter gegen Bernd (Gurken-Riegel: legt sich quer ins Tor und wird lang; Finale per Verbeugungs-Trick). Ist jetzt nicht mehr sieglos"
   },
   "Birken-Baum Rudi": {
    "kind": "birch",
    "short": "Rudi",
    "siege": 1,
    "niederlagen": 0,
-   "notiz": "Zuschauer-Idee von @danielmooser3757; Gast-Schiri in F04, erster Sieg in F06 (Blätter nur halb nachgewachsen)"
+   "notiz": "Zuschauer-Idee von @danielmooser3757; Gast-Schiri in F04, erster Sieg in F06 (Blätter nur halb nachgewachsen) | Beschwerte sich in F22: 'Ungeschlagen und nicht in der Tabelle? Emma, morgen im Ring!' (F23)"
   },
   "Kiwi-Kevin": {
    "kind": "kiwi",
@@ -260,22 +260,17 @@
    "youtube": "Fc1G-ooBSxU",
    "datum": "2026-11-26 17:30",
    "hinweis": "Instagram eingeplant 26.11. 17:30; YouTube am 26.11. 09:06 über vidIQ hochgeladen (Veröffentlichung 17:30 geplant). Video: Release F21, Renderer 1.9.0, ElevenLabs 843 Credits. vidIQ postId 660d7da7-0dc0-4f87-ab65-d99642effd8a, YouTube-publicationId 3bb2148b-b87e-499c-97b5-bb581b1d3e05, Instagram-publicationId 5b57fa33-fb44-4f0a-8441-3cdf274d0421"
+  },
+  {
+   "nr": 22,
+   "duell": "Bernd vs. Gustav – Elfmeter, Gustavs erster Sieg (Gurken-Riegel, Verbeugungs-Trick)",
+   "sieger": "Gustav",
+   "datum": "2026-12-01 13:00",
+   "arena": "fussball",
+   "hinweis": "Instagram eingeplant 01.12. 13:00; YouTube wird am 01.12. 09:05 über vidIQ hochgeladen (Veröffentlichung 13:00) – YouTube noch offen. vidIQ postId 20d824df-1351-4f9a-b59c-b2358531cc0f, YouTube-publicationId a656f9f0-0686-4790-98d4-c5cf4b6a464c, Instagram-publicationId a0eb825d-f7f1-4e07-92c8-e0afb04b5507. Video: Release F22, Renderer 1.10.0, ElevenLabs 849 Credits. Erste Folge mit Tabelle (Top 4)"
   }
  ],
  "naechste": [
-  {
-   "duell": "Fußball: Bernd vs. Gustav – Gustav will endlich seinen ersten Sieg (angekündigt in F21: 'Bernd, morgen beim Elfmeter gewinne ich!'), Bernd will nach dem Rennsieg auch im Fußball punkten",
-   "kinds": [
-    "banana",
-    "cucumber"
-   ],
-   "folge": 22,
-   "arena": "fussball",
-   "neu": [
-    "Ab F22 Tabelle (Top 4) am Ende einblenden"
-   ],
-   "slot": "Di 01.12. 13:00 (nach Nachholen F13 29.11., F15 30.11.)"
-  },
   {
    "duell": "Ring: Rudi vs. Emma – der ungeschlagene Baum gegen die Sahne-Spezialistin (Emma will nach der Sahnedosen-Pleite aus F20 zurückschlagen)",
    "kinds": [
@@ -284,7 +279,8 @@
    ],
    "folge": 23,
    "neu": [
-    "Kevin erstmals mit Gürtel als Gast/Kommentator möglich"
+    "Kevin erstmals mit Gürtel als Gast/Kommentator möglich",
+    "Rudi beschwert sich in F22, dass er (1-0) nicht in der Top 4 steht – Teaser: 'Emma, morgen im Ring!'"
    ],
    "slot": "Mi 02.12. 13:00"
   },
