@@ -34,7 +34,7 @@
    "short": "Zora",
    "siege": 2,
    "niederlagen": 3,
-   "notiz": "Erster Sieg F09 (rollt weg, weil sie eiert). F13 gegen Emma verloren: ihr Weg-Roll-Trick ging auf Sahne schief (gegen den Ringpfosten). Saure Dusche (Zitronensaft) als Waffe; will Revanche wegen 'Sahne-Betrug' | F18 Elfmeter gegen Emma verloren (eigener Eier-Ball traf, kullerte dann vor Aufregung aus dem Tor, Sahne-Ball ins Gesicht). Hat Kalles altes Pflaster aus F08 geklaut (Glücksbringer). F19 Ring gegen Kalle gewonnen: saure Dusche in Kalles Riss, Finale Schwindel-Trick (eierte im Kreis, Kalle kippte um). Hat das Pflaster immer noch"
+   "notiz": "Erster Sieg F09 (rollt weg, weil sie eiert). F13 gegen Emma verloren: ihr Weg-Roll-Trick ging auf Sahne schief (gegen den Ringpfosten). Saure Dusche (Zitronensaft) als Waffe; will Revanche wegen 'Sahne-Betrug' | F18 Elfmeter gegen Emma verloren (eigener Eier-Ball traf, kullerte dann vor Aufregung aus dem Tor, Sahne-Ball ins Gesicht). Hat Kalles altes Pflaster aus F08 geklaut (Glücksbringer). F19 Ring gegen Kalle gewonnen: saure Dusche in Kalles Riss, Finale Schwindel-Trick (eierte im Kreis, Kalle kippte um). Hat das Pflaster immer noch | Kündigte in F23 an: 'Rudi, morgen auf der Rennbahn! Bäume können gar nicht rennen!' (F24)"
   },
   "Gurken-Gustav": {
    "kind": "cucumber",
@@ -46,9 +46,9 @@
   "Birken-Baum Rudi": {
    "kind": "birch",
    "short": "Rudi",
-   "siege": 1,
+   "siege": 2,
    "niederlagen": 0,
-   "notiz": "Zuschauer-Idee von @danielmooser3757; Gast-Schiri in F04, erster Sieg in F06 (Blätter nur halb nachgewachsen) | Beschwerte sich in F22: 'Ungeschlagen und nicht in der Tabelle? Emma, morgen im Ring!' (F23)"
+   "notiz": "Zuschauer-Idee von @danielmooser3757; Gast-Schiri in F04, erster Sieg in F06 (Blätter nur halb nachgewachsen) | Beschwerte sich in F22: 'Ungeschlagen und nicht in der Tabelle? Emma, morgen im Ring!' (F23) | F23 Ring gegen Emma gewonnen (2:0 ungeschlagen): R1 Emmas Specht-Attacke ('Ich bin doch kein Vogelhaus!'), R2 Krone federt wie ein Trampolin, Finale: schlief im Stehen ein (schnarchte), kippte genau auf Emma. Streitfrage: Hat Rudi wirklich geschlafen? Zora fordert ihn auf der Rennbahn: 'Bäume können gar nicht rennen!' (F24)"
   },
   "Kiwi-Kevin": {
    "kind": "kiwi",
@@ -61,8 +61,8 @@
    "kind": "strawberry",
    "short": "Emma",
    "siege": 2,
-   "niederlagen": 2,
-   "notiz": "Debüt F09 (verloren, kopfüber im Ringboden). F13 Revanche gewonnen: heimliche Sahne-Pfütze, Zora rutschte gegen den Ringpfosten. Streitfrage: Ist Sahne im Ring erlaubt? Kündigte an: Kalle wartet im Tor auf Anton | Kündigte in F17 an: 'Zora, morgen Elfmeter – diesmal ohne Sahne. Vielleicht.' (F18) | F18 Elfmeter gegen Zora gewonnen: Ron fand bei der Kontrolle keine Sahne – die Sahne war IM Ball (platzte in Zoras Gesicht). Streitfrage: Ist ein Sahne-Ball erlaubt? Anton fordert sie auf der Rennbahn (F20) und bringt einen 'Sahne-Detektor' mit | F20 Rennen gegen Anton verloren: hatte doch eine geheime Sahnedose dabei (Antons falsches 'Piep' hat sie verraten), rutschte auf der eigenen Sahne aus. Nennt Anton 'gemeiner Pieper'"
+   "niederlagen": 3,
+   "notiz": "Debüt F09 (verloren, kopfüber im Ringboden). F13 Revanche gewonnen: heimliche Sahne-Pfütze, Zora rutschte gegen den Ringpfosten. Streitfrage: Ist Sahne im Ring erlaubt? Kündigte an: Kalle wartet im Tor auf Anton | Kündigte in F17 an: 'Zora, morgen Elfmeter – diesmal ohne Sahne. Vielleicht.' (F18) | F18 Elfmeter gegen Zora gewonnen: Ron fand bei der Kontrolle keine Sahne – die Sahne war IM Ball (platzte in Zoras Gesicht). Streitfrage: Ist ein Sahne-Ball erlaubt? Anton fordert sie auf der Rennbahn (F20) und bringt einen 'Sahne-Detektor' mit | F20 Rennen gegen Anton verloren: hatte doch eine geheime Sahnedose dabei (Antons falsches 'Piep' hat sie verraten), rutschte auf der eigenen Sahne aus. Nennt Anton 'gemeiner Pieper' | F23 Ring gegen Rudi verloren (Specht-Attacke traf, Erdbeer-Bombe prallte von Rudis Krone ab, vom umkippenden 'schlafenden' Rudi plattgedrückt). Glaubt nicht, dass Rudi wirklich geschlafen hat ('Ein Baum, der nie verliert? Pah!')"
   },
   "Prinzessin Belen": {
    "kind": "cat",
@@ -269,22 +269,16 @@
    "arena": "fussball",
    "hinweis": "Instagram eingeplant 01.12. 13:00; YouTube am 01.12. 09:05 über vidIQ hochgeladen (Veröffentlichung 13:00). vidIQ postId 20d824df-1351-4f9a-b59c-b2358531cc0f, YouTube-publicationId a656f9f0-0686-4790-98d4-c5cf4b6a464c, Instagram-publicationId a0eb825d-f7f1-4e07-92c8-e0afb04b5507. Video: Release F22, Renderer 1.10.0, ElevenLabs 849 Credits. Erste Folge mit Tabelle (Top 4)",
    "youtube": "1RLlDPQ_0b4"
+  },
+  {
+   "nr": 23,
+   "duell": "Rudi vs. Emma – Ring, Rudi schläft im Stehen (Specht-Attacke, Trampolin-Krone)",
+   "sieger": "Rudi",
+   "datum": "2026-12-02 13:00",
+   "hinweis": "Instagram eingeplant 02.12. 13:00; YouTube wird am 02.12. 09:05 über vidIQ veröffentlicht (Veröffentlichung 13:00) – YouTube noch offen. vidIQ postId d3b67c1d-c668-4f4f-af9c-66fa2c85cec1, YouTube-publicationId 6e8c13c3-56af-4694-963e-c19b6e49201b, Instagram-publicationId c44aabf7-95e2-48b8-877d-158a9f4c6da2. Video: Release F23, Renderer 1.10.0, ElevenLabs 856 Credits"
   }
  ],
  "naechste": [
-  {
-   "duell": "Ring: Rudi vs. Emma – der ungeschlagene Baum gegen die Sahne-Spezialistin (Emma will nach der Sahnedosen-Pleite aus F20 zurückschlagen)",
-   "kinds": [
-    "birch",
-    "strawberry"
-   ],
-   "folge": 23,
-   "neu": [
-    "Kevin erstmals mit Gürtel als Gast/Kommentator möglich",
-    "Rudi beschwert sich in F22, dass er (1-0) nicht in der Top 4 steht – Teaser: 'Emma, morgen im Ring!'"
-   ],
-   "slot": "Mi 02.12. 13:00"
-  },
   {
    "duell": "Rennen: Rudi vs. Zora – der langsamste Baum gegen die eiernde Zitrone (Rudi will ungeschlagen bleiben, Zora rollt einfach)",
    "kinds": [
@@ -294,8 +288,11 @@
    "folge": 24,
    "arena": "bahn",
    "neu": [
-    "Gag-Idee: Rudi schlägt Wurzeln am Start"
-   ]
+    "Gag-Idee: Rudi schlägt Wurzeln am Start",
+    "Zora hat in F23 angekündigt: 'Bäume können gar nicht rennen!'",
+    "Offen aus F23: Hat Rudi wirklich geschlafen? (Emma glaubt es nicht)"
+   ],
+   "slot": "Do 03.12. 13:00"
   },
   {
    "duell": "Ring: Kalle vs. Anton – Revanche fürs Elfmeterschießen, Anton schuldet Kalle noch einen Ball",
