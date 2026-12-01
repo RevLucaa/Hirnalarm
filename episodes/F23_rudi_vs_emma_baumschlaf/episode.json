@@ -1,0 +1,222 @@
+{
+ "episode": 23,
+ "seed": 231,
+ "bg_top": [
+  40,
+  80,
+  60
+ ],
+ "mat": [
+  200,
+  150,
+  110
+ ],
+ "fighters": [
+  {
+   "kind": "birch",
+   "name": "Birken-Baum Rudi",
+   "short": "Rudi",
+   "color": [
+    150,
+    230,
+    90
+   ]
+  },
+  {
+   "kind": "strawberry",
+   "name": "Erdbeer-Emma",
+   "short": "Emma",
+   "color": [
+    255,
+    90,
+    110
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Zora",
+   "color": [
+    255,
+    235,
+    60
+   ]
+  }
+ ],
+ "tail": 1.0,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Birken-Rudi hat noch nie verloren – und steht nicht mal in der Tabelle! Heute holt er sich Emma!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Emma",
+   "text": "Ein Opa-Baum? Aus dir mach ich Zahnstocher!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Rudi",
+   "text": "Ich bin hundert Jahre alt, Kleine. Ich hab Zeit."
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 1: SPECHT-ATTACKE",
+   "color": [
+    255,
+    90,
+    110
+   ],
+   "text": "Runde eins: Specht-Attacke!"
+  },
+  {
+   "scene": "action",
+   "type": "headbutt",
+   "actor": 1,
+   "word": "TOCK TOCK!",
+   "text": "Emma hackt mit ihrer Spitze auf Rudis Stamm. Tock, tock, tock! Punkt für Emma!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Rudi",
+   "loser_expr": "dizzy",
+   "text": "Aua! Ich bin doch kein Vogelhaus!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 2: ERDBEER-BOMBE",
+   "color": [
+    150,
+    230,
+    90
+   ],
+   "text": "Runde zwei: Erdbeer-Bombe!"
+  },
+  {
+   "scene": "action",
+   "type": "slam",
+   "actor": 1,
+   "bounce": true,
+   "hit": 0.3,
+   "text": "Emma springt auf Rudis Krone. Doch die federt wie ein Trampolin! Emma fliegt zurück! Punkt für Rudi!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Emma",
+   "loser_expr": "dizzy",
+   "show_score": true,
+   "text": "Seit wann sind Bäume so weich?"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Eins zu eins! Finale!"
+  },
+  {
+   "scene": "action",
+   "type": "slam",
+   "actor": 0,
+   "jump0": 0.62,
+   "hit": 0.86,
+   "text": "Rudi schnarcht. Er schläft im Stehen! Emma jubelt schon. Da kippt Rudi um – genau auf Emma!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "text": "BIRKEN-RUDI GEWINNT!"
+  },
+  {
+   "scene": "table",
+   "title": "OBST-LIGA TOP 4",
+   "rows": [
+    [
+     "Kevin",
+     4,
+     0
+    ],
+    [
+     "Manni",
+     4,
+     2
+    ],
+    [
+     "Bernd",
+     4,
+     4
+    ],
+    [
+     "Anton",
+     3,
+     5
+    ]
+   ],
+   "text": "Die Tabelle: Rudi fehlen nur drei Punkte!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Zora",
+   "teaser": "lemon",
+   "text": "Rudi, morgen auf der Rennbahn! Bäume können gar nicht rennen!"
+  },
+  {
+   "scene": "cta",
+   "line1": "HAT RUDI GESCHLAFEN?",
+   "line2": "JA ODER NEIN?",
+   "text": "Hat Rudi wirklich geschlafen? Ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Emma",
+   "line1": "HAT RUDI GESCHLAFEN?",
+   "line2": "JA ODER NEIN?",
+   "text": "Ein Baum, der nie verliert? Pah!"
+  }
+ ],
+ "bounds": [
+  3.55,
+  5.03,
+  6.52,
+  8.7,
+  11.01,
+  12.14,
+  13.16,
+  14.48,
+  16.96,
+  18.29,
+  19.4,
+  20.27,
+  22.25,
+  23.34,
+  24.52,
+  26.45,
+  28.63,
+  29.83,
+  30.95,
+  33.43,
+  34.7,
+  35.9,
+  37.16,
+  38.82,
+  40.03,
+  42.5,
+  44.25,
+  45.09,
+  47.18,
+  49.46,
+  51.37,
+  53.32,
+  54.53,
+  55.89,
+  58.08
+ ]
+}
