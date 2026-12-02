@@ -20,7 +20,7 @@
    "short": "Anton",
    "siege": 3,
    "niederlagen": 5,
-   "notiz": "F11 Titelkampf verloren (Schummel-Bananenschale, Schiri Ron sah es). F12 Rennen gegen Bernd verloren: Fehlstart (Ron nieste), Propeller-Flug in die Zuschauer, Bananenschale ging nach hinten los. Sagt: 'Rennen ist was für Turnschuhe. Im Fußball schieß ich jeden ab! Kalle, hörst du?' -> F14 Fußball gegen Kalle; will den Gürtel weiterhin | F14 Elfmeter gegen Kalle verloren: hat Kalles Lieblingsball zerstochen, Ball platzte an seinen Stacheln; Streitfrage: Darf man sich selbst als Ball schießen? Kevin fordert ihn auf der Rennbahn (F16) | F16 Rennen gegen Kevin verloren, diesmal OHNE Schummeln – Zielfoto: seine Blätter vorn, zählen aber nicht. Ärgert sich, 'lahme Ananas' genannt zu werden | Kündigte in F19 an: 'Emma, morgen auf der Rennbahn – ich bring einen Sahne-Detektor mit!' (F20) | F20 erstes Rennen gewonnen (gegen Emma): sein 'Sahne-Detektor' war nur Anton, der 'Piep' rief – Emma warf vor Schreck ihre geheime Sahnedose weg und rutschte darauf aus. Streitfrage: Darf man Piep rufen? Erster Erfolg außerhalb des Rings"
+   "notiz": "F11 Titelkampf verloren (Schummel-Bananenschale, Schiri Ron sah es). F12 Rennen gegen Bernd verloren: Fehlstart (Ron nieste), Propeller-Flug in die Zuschauer, Bananenschale ging nach hinten los. Sagt: 'Rennen ist was für Turnschuhe. Im Fußball schieß ich jeden ab! Kalle, hörst du?' -> F14 Fußball gegen Kalle; will den Gürtel weiterhin | F14 Elfmeter gegen Kalle verloren: hat Kalles Lieblingsball zerstochen, Ball platzte an seinen Stacheln; Streitfrage: Darf man sich selbst als Ball schießen? Kevin fordert ihn auf der Rennbahn (F16) | F16 Rennen gegen Kevin verloren, diesmal OHNE Schummeln – Zielfoto: seine Blätter vorn, zählen aber nicht. Ärgert sich, 'lahme Ananas' genannt zu werden | Kündigte in F19 an: 'Emma, morgen auf der Rennbahn – ich bring einen Sahne-Detektor mit!' (F20) | F20 erstes Rennen gewonnen (gegen Emma): sein 'Sahne-Detektor' war nur Anton, der 'Piep' rief – Emma warf vor Schreck ihre geheime Sahnedose weg und rutschte darauf aus. Streitfrage: Darf man Piep rufen? Erster Erfolg außerhalb des Rings | F24-Teaser: ärgert sich, dass Zora ihm Platz 4 abgenommen hat: 'Kalle, morgen im Ring! Ich bring dir deinen Ball mit.' (F25)"
   },
   "Kokos-Kalle": {
    "kind": "coconut",
@@ -32,9 +32,9 @@
   "Zitronen-Zora": {
    "kind": "lemon",
    "short": "Zora",
-   "siege": 2,
+   "siege": 3,
    "niederlagen": 3,
-   "notiz": "Erster Sieg F09 (rollt weg, weil sie eiert). F13 gegen Emma verloren: ihr Weg-Roll-Trick ging auf Sahne schief (gegen den Ringpfosten). Saure Dusche (Zitronensaft) als Waffe; will Revanche wegen 'Sahne-Betrug' | F18 Elfmeter gegen Emma verloren (eigener Eier-Ball traf, kullerte dann vor Aufregung aus dem Tor, Sahne-Ball ins Gesicht). Hat Kalles altes Pflaster aus F08 geklaut (Glücksbringer). F19 Ring gegen Kalle gewonnen: saure Dusche in Kalles Riss, Finale Schwindel-Trick (eierte im Kreis, Kalle kippte um). Hat das Pflaster immer noch | Kündigte in F23 an: 'Rudi, morgen auf der Rennbahn! Bäume können gar nicht rennen!' (F24)"
+   "notiz": "Erster Sieg F09 (rollt weg, weil sie eiert). F13 gegen Emma verloren: ihr Weg-Roll-Trick ging auf Sahne schief (gegen den Ringpfosten). Saure Dusche (Zitronensaft) als Waffe; will Revanche wegen 'Sahne-Betrug' | F18 Elfmeter gegen Emma verloren (eigener Eier-Ball traf, kullerte dann vor Aufregung aus dem Tor, Sahne-Ball ins Gesicht). Hat Kalles altes Pflaster aus F08 geklaut (Glücksbringer). F19 Ring gegen Kalle gewonnen: saure Dusche in Kalles Riss, Finale Schwindel-Trick (eierte im Kreis, Kalle kippte um). Hat das Pflaster immer noch | Kündigte in F23 an: 'Rudi, morgen auf der Rennbahn! Bäume können gar nicht rennen!' (F24) | F24 Rennen gegen Rudi GEWONNEN (Rudi schlug am Start Wurzeln; Zora verlor zur Halbzeit ihr Glücks-Pflaster, Rudis Krone segelte vorbei; Zielgerade: Eichhörnchen zog in Rudis Krone ein, Zora titschte wie ein Flummi vorbei – Zielfoto um eine Zitronen-Nase). Jetzt Platz 4 der Tabelle (3:3). Streitfrage: War das Eichhörnchen Zoras Komplize?"
   },
   "Gurken-Gustav": {
    "kind": "cucumber",
@@ -47,8 +47,8 @@
    "kind": "birch",
    "short": "Rudi",
    "siege": 2,
-   "niederlagen": 0,
-   "notiz": "Zuschauer-Idee von @danielmooser3757; Gast-Schiri in F04, erster Sieg in F06 (Blätter nur halb nachgewachsen) | Beschwerte sich in F22: 'Ungeschlagen und nicht in der Tabelle? Emma, morgen im Ring!' (F23) | F23 Ring gegen Emma gewonnen (2:0 ungeschlagen): R1 Emmas Specht-Attacke ('Ich bin doch kein Vogelhaus!'), R2 Krone federt wie ein Trampolin, Finale: schlief im Stehen ein (schnarchte), kippte genau auf Emma. Streitfrage: Hat Rudi wirklich geschlafen? Zora fordert ihn auf der Rennbahn: 'Bäume können gar nicht rennen!' (F24)"
+   "niederlagen": 1,
+   "notiz": "Zuschauer-Idee von @danielmooser3757; Gast-Schiri in F04, erster Sieg in F06 (Blätter nur halb nachgewachsen) | Beschwerte sich in F22: 'Ungeschlagen und nicht in der Tabelle? Emma, morgen im Ring!' (F23) | F23 Ring gegen Emma gewonnen (2:0 ungeschlagen): R1 Emmas Specht-Attacke ('Ich bin doch kein Vogelhaus!'), R2 Krone federt wie ein Trampolin, Finale: schlief im Stehen ein (schnarchte), kippte genau auf Emma. Streitfrage: Hat Rudi wirklich geschlafen? Zora fordert ihn auf der Rennbahn: 'Bäume können gar nicht rennen!' (F24) | F24 ERSTE NIEDERLAGE: Rennen gegen Zora (Wurzeln am Start, Krone als Segel, dann bremste er für ein Eichhörnchen – 'Oh, ein Mieter! Herzlich willkommen!'). Hat jetzt ein Eichhörnchen als Untermieter in der Krone"
   },
   "Kiwi-Kevin": {
    "kind": "kiwi",
@@ -277,24 +277,17 @@
    "datum": "2026-12-02 13:00",
    "hinweis": "Instagram eingeplant 02.12. 13:00; YouTube am 02.12. 09:05 über vidIQ hochgeladen (Veröffentlichung 13:00). vidIQ postId d3b67c1d-c668-4f4f-af9c-66fa2c85cec1, YouTube-publicationId 6e8c13c3-56af-4694-963e-c19b6e49201b, Instagram-publicationId c44aabf7-95e2-48b8-877d-158a9f4c6da2. Video: Release F23, Renderer 1.10.0, ElevenLabs 1000 Credits",
    "youtube": "EuhhG4IKrY0"
+  },
+  {
+   "nr": 24,
+   "duell": "Rudi vs. Zora – Rennen, Rudis erste Niederlage (Wurzeln am Start, Segel-Krone, Eichhörnchen-Mieter)",
+   "sieger": "Zora",
+   "datum": "2026-12-03 13:00",
+   "arena": "bahn",
+   "hinweis": "Instagram eingeplant 03.12. 13:00; YouTube wird am 03.12. 09:05 über vidIQ hochgeladen (Veröffentlichung 13:00, YouTube noch offen). vidIQ postId 91934ca1-a786-4b8f-9406-a4391ef4679b, YouTube-publicationId 707e475e-164b-437c-881d-578dd89888ea, Instagram-publicationId b0e69ede-fc5f-4158-a0f3-484b16e031ac. Video: Release F24, Renderer 1.10.0, ElevenLabs 871 Credits (Block 'Ich bin hundert Jahre gelaufen' wegen Länge verworfen)"
   }
  ],
  "naechste": [
-  {
-   "duell": "Rennen: Rudi vs. Zora – der langsamste Baum gegen die eiernde Zitrone (Rudi will ungeschlagen bleiben, Zora rollt einfach)",
-   "kinds": [
-    "birch",
-    "lemon"
-   ],
-   "folge": 24,
-   "arena": "bahn",
-   "neu": [
-    "Gag-Idee: Rudi schlägt Wurzeln am Start",
-    "Zora hat in F23 angekündigt: 'Bäume können gar nicht rennen!'",
-    "Offen aus F23: Hat Rudi wirklich geschlafen? (Emma glaubt es nicht)"
-   ],
-   "slot": "Do 03.12. 13:00"
-  },
   {
    "duell": "Ring: Kalle vs. Anton – Revanche fürs Elfmeterschießen, Anton schuldet Kalle noch einen Ball",
    "kinds": [
@@ -303,8 +296,10 @@
    ],
    "folge": 25,
    "neu": [
-    "Offener Faden aus F14: zerstochener Ball"
-   ]
+    "Offener Faden aus F14: zerstochener Ball",
+    "Aus F24: Anton hat Platz 4 an Zora verloren und bringt Kalle 'seinen Ball' mit (Schummel-Ball?)"
+   ],
+   "slot": "Fr 04.12. 13:00"
   },
   {
    "duell": "Fußball: Manni vs. Zora – der Gürtel-Champion muss ins Tor, Zora braucht Punkte fürs Halbfinale (letzter Liga-Spieltag, Schiri Ron)",
@@ -316,7 +311,8 @@
    "arena": "fussball",
    "neu": [
     "Tabelle (Top 4) einblenden",
-    "Zuschauer stimmen über die Disziplinen der Halbfinals ab"
+    "Zuschauer stimmen über die Disziplinen der Halbfinals ab",
+    "Aus F24: Zora ist jetzt Vierte (3:3), Rudi (2:1) und Anton (3:5) dicht dahinter; offene Frage: War das Eichhörnchen Zoras Komplize?"
    ]
   },
   {
@@ -349,6 +345,17 @@
    "folge": 30,
    "neu": [
     "Offener Faden: Manni will den Gürtel von Kevin zurück"
+   ]
+  },
+  {
+   "duell": "Staffel 2, Auftakt: Rudi vs. Zora – Rudis Revanche (mit Eichhörnchen-Untermieter), Disziplin offen",
+   "kinds": [
+    "birch",
+    "lemon"
+   ],
+   "folge": 31,
+   "neu": [
+    "Offen aus F24: War das Eichhörnchen Zoras Komplize? Rudi hat jetzt einen Mieter in der Krone"
    ]
   }
  ],
