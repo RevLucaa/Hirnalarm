@@ -1,0 +1,233 @@
+{
+ "episode": 24,
+ "seed": 241,
+ "arena": "bahn",
+ "bg_top": [
+  120,
+  190,
+  250
+ ],
+ "fighters": [
+  {
+   "kind": "birch",
+   "name": "Birken-Baum Rudi",
+   "short": "Rudi",
+   "color": [
+    150,
+    230,
+    90
+   ]
+  },
+  {
+   "kind": "lemon",
+   "name": "Zitronen-Zora",
+   "short": "Zora",
+   "color": [
+    255,
+    235,
+    60
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Anton",
+   "color": [
+    245,
+    175,
+    40
+   ]
+  }
+ ],
+ "tail": 1.8,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Bäume können nicht rennen, sagt Zora! Heute muss der ungeschlagene Rudi es beweisen!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Zora",
+   "text": "Opa Birke, ich bin im Ziel, bevor du gähnst!"
+  },
+  {
+   "scene": "banner",
+   "label": "START!",
+   "color": [
+    60,
+    170,
+    240
+   ],
+   "text": "Start!"
+  },
+  {
+   "scene": "action",
+   "type": "dash",
+   "actor": 1,
+   "fehlstart": true,
+   "schuss": 0.97,
+   "word": "WURZELN!",
+   "text": "Zora eiert los. Und Rudi? Steht. Er hat Wurzeln geschlagen!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Rudi",
+   "loser_expr": "shock",
+   "text": "Moment! Meine Füße stecken im Boden!"
+  },
+  {
+   "scene": "banner",
+   "label": "HALBZEIT!",
+   "color": [
+    240,
+    160,
+    30
+   ],
+   "text": "Halbzeit!"
+  },
+  {
+   "scene": "action",
+   "type": "ueberholen",
+   "actor": 0,
+   "word": "MEIN PFLASTER!",
+   "word2": "SEGEL-RUDI!",
+   "v_expr": "shock",
+   "stopp": 0.2,
+   "text": "Rudi reißt sich los. Zora verliert ihr Glücks-Pflaster und bremst! Rudis Krone fängt Wind wie ein Segel. Ausgleich!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Zora",
+   "loser_expr": "angry",
+   "show_score": true,
+   "text": "Mein Pflaster! Das zählt nicht!"
+  },
+  {
+   "scene": "banner",
+   "label": "ZIELGERADE – FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Zielgerade!"
+  },
+  {
+   "scene": "action",
+   "type": "dash",
+   "actor": 0,
+   "fehlstart": true,
+   "schuss": 0.1,
+   "word": "EICHHÖRNCHEN!",
+   "text": "Rudi führt. Da hüpft ein Eichhörnchen in seine Krone!"
+  },
+  {
+   "scene": "action",
+   "type": "ueberholen",
+   "actor": 1,
+   "speaker": "Rudi",
+   "word": "EIN MIETER!",
+   "word2": "HUCH!",
+   "stopp": 0.1,
+   "text": "Oh, ein Mieter! Herzlich willkommen!"
+  },
+  {
+   "scene": "action",
+   "type": "huepf",
+   "actor": 1,
+   "word": "FLUMMI!",
+   "word2": "UM EINE NASE!",
+   "text": "Zora titscht wie ein Flummi vorbei. Zielfoto: Zitronen-Nase vorn!"
+  },
+  {
+   "scene": "win",
+   "side": 1,
+   "text": "ZITRONEN-ZORA GEWINNT!"
+  },
+  {
+   "scene": "table",
+   "title": "OBST-LIGA TOP 4",
+   "rows": [
+    [
+     "Kevin",
+     4,
+     0
+    ],
+    [
+     "Manni",
+     4,
+     2
+    ],
+    [
+     "Bernd",
+     4,
+     4
+    ],
+    [
+     "Zora",
+     3,
+     3
+    ]
+   ],
+   "text": "Rudis erste Niederlage – und Zora ist Vierte!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Anton",
+   "teaser": "pineapple",
+   "text": "Mein Platz? Kalle, morgen im Ring! Ich bring dir deinen Ball mit."
+  },
+  {
+   "scene": "cta",
+   "line1": "EICHHÖRNCHEN-KOMPLIZE?",
+   "line2": "JA ODER NEIN?",
+   "text": "War das Eichhörnchen Zoras Komplize? Ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Zora",
+   "line1": "EICHHÖRNCHEN-KOMPLIZE?",
+   "line2": "JA ODER NEIN?",
+   "text": "Na, wer hatte jetzt recht?"
+  }
+ ],
+ "bounds": [
+  1.84,
+  4.77,
+  8.13,
+  8.93,
+  10.44,
+  11.33,
+  12.08,
+  13.72,
+  14.62,
+  16.67,
+  17.68,
+  18.75,
+  21.8,
+  23.91,
+  24.95,
+  26.41,
+  27.8,
+  28.86,
+  29.54,
+  32.17,
+  33.73,
+  35.16,
+  37.43,
+  38.36,
+  39.79,
+  41.9,
+  45.35,
+  46.33,
+  48.0,
+  49.37,
+  51.89,
+  53.09,
+  54.48
+ ]
+}
