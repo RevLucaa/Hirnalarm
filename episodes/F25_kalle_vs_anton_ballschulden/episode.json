@@ -1,0 +1,223 @@
+{
+ "episode": 25,
+ "seed": 251,
+ "bg_top": [
+  70,
+  40,
+  20
+ ],
+ "mat": [
+  90,
+  170,
+  120
+ ],
+ "fighters": [
+  {
+   "kind": "coconut",
+   "name": "Kokos-Kalle",
+   "short": "Kalle",
+   "color": [
+    200,
+    140,
+    90
+   ],
+   "crack": true
+  },
+  {
+   "kind": "pineapple",
+   "name": "Ananas-Anton",
+   "short": "Anton",
+   "color": [
+    245,
+    175,
+    40
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Zora",
+   "color": [
+    255,
+    235,
+    60
+   ]
+  }
+ ],
+ "tail": 1.8,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Anton hat Kalles Lieblingsball zerstochen. Heute bringt er ihm einen neuen – angeblich!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Kalle",
+   "text": "Wo ist mein Ball, Stachelkopf?"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Anton",
+   "text": "Geduld, Kalle. Du kriegst ihn. Versprochen!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 1: BALLÜBERGABE",
+   "color": [
+    245,
+    175,
+    40
+   ],
+   "text": "Runde eins: Ballübergabe!"
+  },
+  {
+   "scene": "action",
+   "type": "bowl",
+   "actor": 1,
+   "hit": 0.64,
+   "word": "STRIKE!",
+   "text": "Anton rollt sich zusammen und kugelt los. Er selbst ist der Ball! Strike! Punkt für Anton!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Kalle",
+   "loser_expr": "dizzy",
+   "text": "Das ist kein Ball, das ist ein Igel!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 2: KOPFNUSS",
+   "color": [
+    200,
+    140,
+    90
+   ],
+   "text": "Runde zwei: Kopfnuss!"
+  },
+  {
+   "scene": "action",
+   "type": "headbutt",
+   "actor": 0,
+   "word": "KOPFNUSS!",
+   "text": "Kalle rammt seinen harten Schädel in Antons Bauch. Punkt für Kalle!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Anton",
+   "loser_expr": "dizzy",
+   "show_score": true,
+   "text": "Aua! Bist du aus Beton?"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Eins zu eins! Finale!"
+  },
+  {
+   "scene": "action",
+   "type": "miss",
+   "actor": 1,
+   "j0": 0.38,
+   "hit": 0.8,
+   "word": "PLOPP!",
+   "text": "Anton zeigt nach oben: Da fliegt dein Ball! Kalle hechtet wie ein Torwart. Anton rollt weg. Kalle steckt kopfüber im Ring!"
+  },
+  {
+   "scene": "win",
+   "side": 1,
+   "text": "ANANAS-ANTON GEWINNT!"
+  },
+  {
+   "scene": "table",
+   "title": "OBST-LIGA TOP 4",
+   "rows": [
+    [
+     "Kevin",
+     4,
+     0
+    ],
+    [
+     "Manni",
+     4,
+     2
+    ],
+    [
+     "Bernd",
+     4,
+     4
+    ],
+    [
+     "Anton",
+     4,
+     5
+    ]
+   ],
+   "text": "Und Anton ist wieder Vierter!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Zora",
+   "teaser": "lemon",
+   "text": "Mein Platz! Manni, morgen Elfmeter. Ich brauch den Sieg!"
+  },
+  {
+   "scene": "cta",
+   "line1": "HAT ANTON BEZAHLT?",
+   "line2": "JA ODER NEIN?",
+   "text": "Hat Anton seine Ballschulden bezahlt? Ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Kalle",
+   "line1": "HAT ANTON BEZAHLT?",
+   "line2": "JA ODER NEIN?",
+   "text": "Und wo ist jetzt mein Ball?"
+  }
+ ],
+ "bounds": [
+  2.48,
+  5.14,
+  7.09,
+  8.38,
+  9.39,
+  10.31,
+  11.37,
+  12.65,
+  15.35,
+  16.88,
+  17.88,
+  19.03,
+  21.9,
+  23.12,
+  24.1,
+  27.18,
+  28.41,
+  28.91,
+  30.71,
+  32.05,
+  33.25,
+  34.73,
+  36.07,
+  37.84,
+  38.92,
+  40.77,
+  42.51,
+  44.82,
+  46.16,
+  48.13,
+  49.73,
+  51.98,
+  53.28,
+  54.69
+ ]
+}
