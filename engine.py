@@ -318,6 +318,26 @@ def blitz(img, t, s, a):
         al = int(170 * (1 - (t - a) / 0.16))
         img.alpha_composite(Image.new("RGBA", img.size, (255, 255, 255, al)))
 
+def zeichne_fan(img, f, k, t, sprecher):
+    """Fan auf der Tribüne mit Kescher (ab 1.11.0): f = {kind, x, y (Fußpunkt), sc, expr, short, ball}, k = Aufpoppen 0..1."""
+    if k <= 0: return
+    kind = f["kind"]; x, y = f["x"], f["y"]; sc = f.get("sc", 0.42) * BASE_SC[kind] * back_out(k)
+    ex_ = f.get("expr", "grin")
+    if sprecher and sprecher == f.get("short"):
+        st_ = mund_stufe(t)
+        if st_: ex_ = f"{ex_}_t{st_}"
+    bob = abs(math.sin(t * 8)) * 14
+    paste_char(img, dict(kind=kind, x=x, y=y - bob, sc=sc, sx=1, sy=1, rot=5 * math.sin(t * 5), expr=ex_, look=(-1, 0), show=True, boden=y + 5000))
+    d = ImageDraw.Draw(img); s_ = sc / (0.42 * BASE_SC[kind])
+    nx, ny, r = x - 190 * s_, y - 250 * s_ - bob, 72 * s_
+    d.line([(x - 40 * s_, y - 140 * s_ - bob), (nx + r * 0.6, ny + r * 0.7)], fill=(120, 80, 40), width=max(2, int(14 * s_)))
+    if f.get("ball", True): fussball(d, nx, ny + 6 * s_, 40 * s_, t * 2)
+    for j in range(-2, 3):
+        o = j * r / 2.6; hh = math.sqrt(max(0, r * r - o * o))
+        d.line([(nx + o, ny - hh), (nx + o, ny + hh)], fill=(245, 245, 250), width=max(1, int(4 * s_)))
+        d.line([(nx - hh, ny + o), (nx + hh, ny + o)], fill=(245, 245, 250), width=max(1, int(4 * s_)))
+    d.ellipse([nx - r, ny - r, nx + r, ny + r], outline=(230, 60, 60), width=max(2, int(10 * s_)))
+
 def frame(t, collect_sfx=False):
     s, u, a, b = seg_at(t)
     sc_ = s["scene"]
@@ -388,6 +408,8 @@ def frame(t, collect_sfx=False):
                 L_["y"] = lerp(FLOOR + 380, FLOOR, ease_out(u / 0.3)); L_["expr"] = "angry"
             ex.append(("cta", u, s.get("line1", "WER KÄMPFT ALS"), s.get("line2", "NÄCHSTES?")))
 
+    if s.get("fan") and sc_ != "action":  # ab 1.11.0: Fan auf der Tribüne (z. B. Kalle mit Kescher), auch als Sprecher
+        ex.append(("fan", s["fan"], 1.0))
     if s.get("belt_on") is not None:  # Figur traegt (z. B. geklaut) den Guertel schon vor dem Sieg
         F[s["belt_on"]]["crown"] = 1
     shake = (0, 0)
@@ -405,6 +427,8 @@ def frame(t, collect_sfx=False):
     for e in ex:
         if e[0] == "peel":
             p_ = PEEL.rotate(e[3], expand=True); img.alpha_composite(p_, (int(e[1] - p_.size[0] / 2), int(e[2] - p_.size[1] + 40)))
+    for e in ex:
+        if e[0] == "fan": zeichne_fan(img, e[1], e[2], t, s.get("speaker"))
     if GUEST and GUEST_T <= t < TEASE_T and not (BAHN_ARENA and sc_ == "action" and s.get("type") in ("propeller", "surf", "huepf")):
         bob = abs(math.sin(t * 9)) * 25 if sc_ == "point" else 0
         gex = "grin" if sc_ == "point" else ("shock" if sc_ == "action" else "happy")

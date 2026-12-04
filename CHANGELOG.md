@@ -2,6 +2,13 @@
 
 Versionen des Renderers (`render/__init__.py` → `VERSION`). Jede Folge nennt im Release die Version, mit der sie gerendert wurde.
 
+## 1.11.0 – 04.12.2026
+- `elfer`: neue `art` `bauch` (A = Torwart und Punktgewinner): der Ball prallt von A's Bauch ab und fliegt ins Publikum, wo ein Fan ihn im Kescher fängt (`fan`, `hit`, `fang`, `word`, `word2`)
+- `elfer`: neue `art` `vorbei` (A = Torwart und Punktgewinner): V rollt beim Anlauf am Ball vorbei und landet selbst im Netz (`roll`, `hit`, `tor`, `word`, `word2`)
+- `elfer2`: neue `art` `sauer` (A = Schütze und Punktgewinner): A guckt so sauer (Saftspritzer), dass Torwart V die Augen zukneift; der Ball rollt gemütlich rein (`sauer`, `kneif`, `kick`, `hit`, `word`, `word2`, `word3`)
+- Neues Segment-Feld `fan` (`kind`, `x`, `y`, `sc`, `expr`, `short`): Fan mit Kescher auf der Tribüne, spricht mit, wenn `speaker` = `short`
+- Bestehende Aktionen und Folgen unverändert
+
 ## 1.10.0 – 30.11.2026
 - `elfer`: neue `art` `riegel` (A = Torwart und Punktgewinner): A legt sich quer ins Tor und wird länger, der Ball prallt ab und fliegt aus dem Stadion (`quer`, `hit`, `word`, `word2`)
 - `elfer2`: neue `art` `diener` (A = Schütze und Punktgewinner): beide verbeugen sich, A schießt, während V noch auf den Rasen guckt (`verb`, `verb2`, `kick`, `hit`, `word`, `word2`)

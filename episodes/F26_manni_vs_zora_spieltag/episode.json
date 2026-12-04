@@ -1,0 +1,252 @@
+{
+ "episode": 26,
+ "seed": 261,
+ "arena": "fussball",
+ "bg_top": [
+  40,
+  90,
+  150
+ ],
+ "fighters": [
+  {
+   "kind": "melon",
+   "name": "Melonen-Manni",
+   "short": "Manni",
+   "color": [
+    110,
+    200,
+    80
+   ]
+  },
+  {
+   "kind": "lemon",
+   "name": "Zitronen-Zora",
+   "short": "Zora",
+   "color": [
+    255,
+    235,
+    60
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Kalle",
+   "color": [
+    200,
+    140,
+    90
+   ]
+  },
+  {
+   "short": "Anton",
+   "color": [
+    245,
+    175,
+    40
+   ]
+  }
+ ],
+ "tail": 1.8,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Letzter Spieltag! Zora muss gewinnen, sonst ist sie raus. Und im Tor steht ausgerechnet Manni!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Manni",
+   "text": "Ich bin breiter als das Tor. Viel Glück, Zitrone."
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Zora",
+   "text": "Ich brauch kein Glück. Ich bin sauer!"
+  },
+  {
+   "scene": "banner",
+   "label": "SCHUSS 1: BAUCH-BOING",
+   "color": [
+    110,
+    200,
+    80
+   ],
+   "text": "Schuss eins!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer",
+   "art": "bauch",
+   "actor": 0,
+   "fan": {
+    "kind": "coconut",
+    "short": "Kalle",
+    "x": 975,
+    "y": 800,
+    "sc": 0.6,
+    "expr": "grin"
+   },
+   "word": "BAUCH-BOING!",
+   "word2": "GEFANGEN!",
+   "text": "Zora knallt drauf. Der Ball prallt von Mannis Melonenbauch ab – direkt ins Publikum. Punkt für Manni!",
+   "kick": 0.12,
+   "hit": 0.4,
+   "fang": 0.68
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Kalle",
+   "fan": {
+    "kind": "coconut",
+    "short": "Kalle",
+    "x": 975,
+    "y": 800,
+    "sc": 0.6,
+    "expr": "happy"
+   },
+   "loser_expr": "angry",
+   "text": "Meiner! Endlich ein Ball!"
+  },
+  {
+   "scene": "banner",
+   "label": "SCHUSS 2: MELONEN-ROLLE",
+   "color": [
+    235,
+    200,
+    30
+   ],
+   "text": "Schuss zwei!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer",
+   "art": "vorbei",
+   "actor": 1,
+   "word": "VORBEI!",
+   "word2": "FALSCHER BALL!",
+   "text": "Manni nimmt Anlauf, kommt ins Rollen und rollt am Ball vorbei. Manni ist im Tor, der Ball nicht! Punkt für Zora!",
+   "roll": 0.15,
+   "hit": 0.6
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Manni",
+   "loser_expr": "sad",
+   "show_score": true,
+   "text": "Ich wollte nur das Netz testen."
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Eins zu eins! Finale!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer2",
+   "art": "sauer",
+   "actor": 1,
+   "word": "SAUER!",
+   "word2": "AUGEN ZU!",
+   "word3": "TOOOR!",
+   "text": "Zora guckt so sauer, dass Manni die Augen zukneift. Der Ball rollt gemütlich rein. Tor!",
+   "sauer": 0.03,
+   "kneif": 0.3,
+   "kick": 0.55,
+   "hit": 0.88
+  },
+  {
+   "scene": "win",
+   "side": 1,
+   "text": "ZITRONEN-ZORA GEWINNT!"
+  },
+  {
+   "scene": "table",
+   "title": "HALBFINALE: TOP 4",
+   "rows": [
+    [
+     "Kevin",
+     4,
+     0
+    ],
+    [
+     "Zora",
+     4,
+     3
+    ],
+    [
+     "Manni",
+     4,
+     3
+    ],
+    [
+     "Bernd",
+     4,
+     4
+    ]
+   ],
+   "text": "Anton ist raus!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Anton",
+   "teaser": "pineapple",
+   "text": "Raus? Ich? Das kriegt ihr zurück!"
+  },
+  {
+   "scene": "cta",
+   "line1": "KEVIN VS. BERND:",
+   "line2": "RING ODER RENNEN?",
+   "text": "Halbfinale Kevin gegen Bernd: Ring oder Rennen? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Zora",
+   "line1": "KEVIN VS. BERND:",
+   "line2": "RING ODER RENNEN?",
+   "text": "Und wisst ihr, wer fast rausgeflogen wäre?"
+  }
+ ],
+ "bounds": [
+  1.22,
+  3.67,
+  6.09,
+  8.36,
+  10.0,
+  11.53,
+  12.81,
+  13.97,
+  15.63,
+  19.52,
+  20.67,
+  21.53,
+  22.99,
+  24.25,
+  27.79,
+  29.97,
+  31.07,
+  33.31,
+  34.62,
+  35.89,
+  39.28,
+  41.39,
+  42.13,
+  44.13,
+  45.77,
+  46.64,
+  47.34,
+  48.91,
+  51.16,
+  52.49,
+  53.85
+ ]
+}
