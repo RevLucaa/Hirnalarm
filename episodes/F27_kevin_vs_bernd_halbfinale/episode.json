@@ -1,0 +1,247 @@
+{
+ "episode": 27,
+ "seed": 271,
+ "arena": "bahn",
+ "bg_top": [
+  120,
+  190,
+  250
+ ],
+ "belt": true,
+ "fighters": [
+  {
+   "kind": "banana",
+   "name": "Bananen-Bernd",
+   "short": "Bernd",
+   "color": [
+    255,
+    216,
+    40
+   ]
+  },
+  {
+   "kind": "kiwi",
+   "name": "Kiwi-Kevin",
+   "short": "Kevin",
+   "color": [
+    150,
+    215,
+    70
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Gustav",
+   "color": [
+    90,
+    200,
+    150
+   ]
+  },
+  {
+   "short": "Anton",
+   "color": [
+    245,
+    175,
+    40
+   ]
+  }
+ ],
+ "tail": 1.8,
+ "segments": [
+  {
+   "scene": "intro",
+   "belt_on": 1,
+   "text": "Kevin rennt das Halbfinale mit dem Gürtel – und der ist schwerer als er!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Bernd",
+   "belt_on": 1,
+   "text": "Leg das Ding ab, haarige Kartoffel!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Kevin",
+   "belt_on": 1,
+   "text": "Niemals! Ich schlaf sogar mit dem Gürtel!"
+  },
+  {
+   "scene": "banner",
+   "label": "START!",
+   "color": [
+    60,
+    170,
+    240
+   ],
+   "belt_on": 1,
+   "text": "Start!"
+  },
+  {
+   "scene": "action",
+   "type": "dash",
+   "actor": 0,
+   "schuss": 0.55,
+   "word": "ZU SCHWER!",
+   "belt_on": 1,
+   "text": "Bernd flitzt los. Kevin schleppt den Gürtel hinterher. Punkt für Bernd!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Kevin",
+   "loser_expr": "shock",
+   "belt_on": 1,
+   "text": "Der Gürtel zieht nach links!"
+  },
+  {
+   "scene": "banner",
+   "label": "HALBZEIT!",
+   "color": [
+    240,
+    160,
+    30
+   ],
+   "belt_on": 1,
+   "text": "Halbzeit!"
+  },
+  {
+   "scene": "action",
+   "type": "propeller",
+   "actor": 1,
+   "abheben": 0.3,
+   "word": "ABFLUG!",
+   "belt_on": 1,
+   "text": "Bernd ist so schnell, seine Schale rotiert wie ein Propeller! Abflug in die Tribüne – genau auf Gustav! Punkt für Kevin!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Gustav",
+   "fan": {
+    "kind": "cucumber",
+    "short": "Gustav",
+    "x": 520,
+    "y": 800,
+    "sc": 0.6,
+    "expr": "dizzy",
+    "ball": false
+   },
+   "loser_expr": "dizzy",
+   "show_score": true,
+   "belt_on": 1,
+   "text": "Einspruch! Und der Handtuch-Wurf war auch Betrug!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUDI: ZZZ… ABGELEHNT!",
+   "color": [
+    150,
+    230,
+    90
+   ],
+   "fan": {
+    "kind": "cucumber",
+    "short": "Gustav",
+    "x": 520,
+    "y": 800,
+    "sc": 0.6,
+    "expr": "angry",
+    "ball": false
+   },
+   "belt_on": 1,
+   "text": "Kommentator Rudi schnarcht. Abgelehnt!"
+  },
+  {
+   "scene": "banner",
+   "label": "ZIELGERADE – FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "belt_on": 1,
+   "text": "Zielgerade!"
+  },
+  {
+   "scene": "action",
+   "type": "surf",
+   "actor": 1,
+   "foto": 0.86,
+   "word": "KIWI-SURF!",
+   "belt_on": 1,
+   "text": "Bernd wirft seine Schale nach hinten, der alte Trick. Doch Kevin springt drauf und surft vorbei!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Bernd",
+   "loser_expr": "angry",
+   "show_score": true,
+   "belt_on": 1,
+   "text": "Das ist MEIN Trick!"
+  },
+  {
+   "scene": "win",
+   "side": 1,
+   "text": "Zielfoto: Kiwi vorn! KIWI-KEVIN GEWINNT! Kevin steht im Finale!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Anton",
+   "teaser": "pineapple",
+   "text": "Finale ohne mich? Ich hab einen Plan. Und einen Ball."
+  },
+  {
+   "scene": "cta",
+   "line1": "HAT BERND SICH",
+   "line2": "SELBST BESIEGT?",
+   "text": "Hat Bernd sich selbst besiegt? Ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Kevin",
+   "line1": "HAT BERND SICH",
+   "line2": "SELBST BESIEGT?",
+   "belt_on": 1,
+   "text": "Wisst ihr, warum ich fast verloren hätte?"
+  }
+ ],
+ "bounds": [
+  3.98,
+  6.67,
+  7.75,
+  9.74,
+  10.68,
+  12.12,
+  13.88,
+  15.11,
+  17.05,
+  18.18,
+  21.68,
+  24.11,
+  25.18,
+  26.18,
+  28.64,
+  30.65,
+  31.66,
+  32.94,
+  35.68,
+  38.38,
+  40.02,
+  40.94,
+  41.98,
+  43.68,
+  45.31,
+  46.87,
+  48.24,
+  49.53,
+  51.44,
+  52.64,
+  54.06
+ ]
+}
