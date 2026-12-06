@@ -2,6 +2,11 @@
 
 Versionen des Renderers (`render/__init__.py` → `VERSION`). Jede Folge nennt im Release die Version, mit der sie gerendert wurde.
 
+## 1.12.0 – 06.12.2026
+- Neues Accessoire: Sonnenbrille für die Melone (`"crack": "brille"` am Fighter); ab einem Segment mit `"saft_brille": true` (Zeitpunkt `saft_u`, Standard 0.3) klebt Zitronensaft auf den Gläsern (`brille_saft`)
+- Neue Ring-Aktion `blick` (A = Punktgewinner mit Sonnenbrille): V schießt einen sauren Blick (Saftspritzer), der prallt an As Brille ab und fliegt zurück – V verzieht sich sauer (`prall`, `hit`, `word`, `word2`)
+- Folgen ohne die neuen Felder unverändert
+
 ## 1.11.0 – 04.12.2026
 - `elfer`: neue `art` `bauch` (A = Torwart und Punktgewinner): der Ball prallt von A's Bauch ab und fliegt ins Publikum, wo ein Fan ihn im Kescher fängt (`fan`, `hit`, `fang`, `word`, `word2`)
 - `elfer`: neue `art` `vorbei` (A = Torwart und Punktgewinner): V rollt beim Anlauf am Ball vorbei und landet selbst im Netz (`roll`, `hit`, `tor`, `word`, `word2`)

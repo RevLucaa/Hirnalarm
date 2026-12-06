@@ -9,18 +9,27 @@ from render.kulissen import ELFER, FLOOR, TORLINIE, W
 HOME = [300, 790]
 FIGHTERS = []           # aus der Episode
 PLASTER_T = float("inf")  # Zeitpunkt, ab dem Kalles Pflaster ab ist
+SAFT_T = float("inf")     # ab 1.12.0: Zeitpunkt, ab dem Saft auf der Sonnenbrille klebt
 
 
-def einrichten(fighters, plaster_t):
-    global FIGHTERS, PLASTER_T
+def einrichten(fighters, plaster_t, saft_t=float("inf")):
+    global FIGHTERS, PLASTER_T, SAFT_T
     FIGHTERS = fighters
     PLASTER_T = plaster_t
+    SAFT_T = saft_t
+
+
+def _crack(f, t):
+    c = f.get("crack", False)
+    if c == "plaster" and t >= PLASTER_T: return True
+    if c == "brille" and t >= SAFT_T: return "brille_saft"
+    return c
 
 
 def base_state(i, t):
     f = FIGHTERS[i]
     return dict(kind=f["kind"], x=HOME[i], y=FLOOR, sc=BASE_SC[f["kind"]], sx=1, sy=1 + 0.03 * math.sin(t * 7 + i),
-                rot=0, expr="happy" if i == 0 else "angry", look=(1, 0) if i == 0 else (-1, 0), show=True, crack=(True if (f.get("crack") == "plaster" and t >= PLASTER_T) else f.get("crack", False)))
+                rot=0, expr="happy" if i == 0 else "angry", look=(1, 0) if i == 0 else (-1, 0), show=True, crack=_crack(f, t))
 
 def act_race(u, t, A, V, ai, p, ex):
     dr = 1 if ai == 0 else -1; hA, hV = HOME[ai], HOME[1 - ai]
@@ -823,4 +832,30 @@ def act_kitzeln(u, t, A, V, ai, p, ex):
     return evs + [(fall, "boom"), (fall + 0.05, "boing")]
 
 
-ACTIONS = {"rutsch": act_rutsch, "kitzeln": act_kitzeln, "elfer2": act_elfer2, "schwindel": act_schwindel, "elfer": act_elfer, "ueberholen": act_ueberholen, "huepf": act_huepf, "handtuch": act_handtuch, "bowl": act_bowl, "catapult": act_catapult, "roots": act_roots, "drop": act_drop, "kickback": act_kickback, "race": act_race, "slam": act_slam, "post": act_post, "spin": act_spin, "headbutt": act_headbutt, "clash": act_clash, "throw": act_throw, "miss": act_miss, "dash": act_dash, "propeller": act_propeller, "surf": act_surf}
+def act_blick(u, t, A, V, ai, p, ex):
+    """Ring (ab 1.12.0): V schießt einen sauren Blick (Saftspritzer) auf A, der prallt an As Sonnenbrille ab
+    und fliegt zurück – V verzieht sich sauer. A = Punktgewinner. Parameter: hit (Rückprall trifft V), word, word2"""
+    dr = 1 if ai == 0 else -1; hA, hV = HOME[ai], HOME[1 - ai]
+    los, prall, hit = 0.12, p.get("prall", 0.36), p.get("hit", 0.58)
+    A["expr"] = "angry" if u < prall else "grin"; A["x"] = hA - dr * 30 * math.sin(clamp((u - prall) / 0.1) * math.pi)
+    V["x"] = lerp(hV, hV - dr * 80, ease_out(clamp(u / los)))
+    V["expr"] = "angry"; V["sy"] = 1 - 0.08 * math.sin(clamp(u / los) * math.pi)
+    ya, yv = FLOOR - 390, FLOOR - 290
+    for k in range(6):
+        o = k * 0.025
+        q1 = (u - los - o) / (prall - los)
+        if 0 <= q1 < 1: ex.append(("proj", lerp(hV - dr * 160, hA + dr * 70, q1), lerp(yv, ya, q1) - math.sin(q1 * math.pi) * 40 + (k - 2.5) * 14, "juice"))
+        q2 = (u - prall - o) / (hit - prall)
+        if 0 <= q2 < 1: ex.append(("proj", lerp(hA + dr * 70, hV - dr * 90, q2), lerp(ya, yv, q2) - math.sin(q2 * math.pi) * 120 + (k - 2.5) * 14, "juice"))
+    if prall <= u < prall + 0.14: ex.append(("burst", hA + dr * 60, 700, 120, p.get("word", "PLING!"), clamp((u - prall) / 0.25)))
+    if u >= hit:
+        q = clamp((u - hit) / 0.12)
+        V["expr"] = "shock" if u < hit + 0.1 else "sad"
+        V["sx"] = 1 - 0.22 * q + 0.05 * math.sin(t * 30) * (u < hit + 0.3); V["sy"] = 1 + 0.12 * q
+        V["rot"] = dr * 8 * math.sin(t * 25) * (u < hit + 0.3)
+        if u < hit + 0.08: ex.append(("shake", 16))
+        ex.append(("burst", 540, 760, 220, p.get("word2", "SAUER!"), clamp((u - hit) / 0.45)))
+    return [(los, "whoosh"), (prall, "pop"), (prall + 0.04, "boing"), (hit, "boom_s")]
+
+
+ACTIONS = {"blick": act_blick, "rutsch": act_rutsch, "kitzeln": act_kitzeln, "elfer2": act_elfer2, "schwindel": act_schwindel, "elfer": act_elfer, "ueberholen": act_ueberholen, "huepf": act_huepf, "handtuch": act_handtuch, "bowl": act_bowl, "catapult": act_catapult, "roots": act_roots, "drop": act_drop, "kickback": act_kickback, "race": act_race, "slam": act_slam, "post": act_post, "spin": act_spin, "headbutt": act_headbutt, "clash": act_clash, "throw": act_throw, "miss": act_miss, "dash": act_dash, "propeller": act_propeller, "surf": act_surf}

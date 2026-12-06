@@ -1,0 +1,206 @@
+{
+ "episode": 28,
+ "seed": 281,
+ "bg_top": [
+  80,
+  25,
+  110
+ ],
+ "mat": [
+  60,
+  170,
+  210
+ ],
+ "fighters": [
+  {
+   "kind": "lemon",
+   "name": "Zitronen-Zora",
+   "short": "Zora",
+   "color": [
+    255,
+    235,
+    60
+   ]
+  },
+  {
+   "kind": "melon",
+   "name": "Melonen-Manni",
+   "short": "Manni",
+   "color": [
+    110,
+    200,
+    80
+   ],
+   "crack": "brille"
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Anton",
+   "color": [
+    245,
+    175,
+    40
+   ]
+  }
+ ],
+ "tail": 1.8,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Melonen-Manni kommt mit Sonnenbrille ins Halbfinale! Gegen Zoras Sauer-Blick!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Zora",
+   "text": "Sonnenbrille? In der Halle? Lächerlich!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Manni",
+   "text": "Cool bleiben, Zitrone. Diesmal kneif ich nicht."
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 1: SAUER-BLICK",
+   "color": [
+    235,
+    200,
+    30
+   ],
+   "text": "Runde eins: Sauer-Blick!"
+  },
+  {
+   "scene": "action",
+   "type": "blick",
+   "actor": 1,
+   "word": "PLING!",
+   "word2": "SAUER!",
+   "prall": 0.45,
+   "hit": 0.68,
+   "text": "Zora guckt sauer. Doch der Blick prallt an der Brille ab – zurück auf Zora! Punkt für Manni!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Zora",
+   "loser_expr": "sad",
+   "text": "Iiih! Ich bin zu sauer für mich selbst!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 2: BLINDE MELONE",
+   "color": [
+    110,
+    200,
+    80
+   ],
+   "text": "Runde zwei:"
+  },
+  {
+   "scene": "action",
+   "type": "post",
+   "actor": 0,
+   "hit": 0.63,
+   "text": "Manni sieht in der Halle nichts! Er rollt los – und knutscht den Ringpfosten! Punkt für Zora!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Manni",
+   "loser_expr": "dizzy",
+   "show_score": true,
+   "text": "Wer hat das Licht ausgemacht?"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Eins zu eins! Finale!"
+  },
+  {
+   "scene": "action",
+   "type": "throw",
+   "actor": 0,
+   "proj": "juice",
+   "word": "SPRITZ!",
+   "saft_brille": true,
+   "saft_u": 0.5,
+   "text": "Zora spritzt Saft auf Mannis Brille."
+  },
+  {
+   "scene": "action",
+   "type": "bowl",
+   "actor": 1,
+   "word": "PLATT!",
+   "hit": 0.84,
+   "text": "Manni sieht nichts mehr – und rollt einfach los. Zora eiert genau in seine Bahn. Platt!"
+  },
+  {
+   "scene": "win",
+   "side": 1,
+   "text": "MELONEN-MANNI GEWINNT! Finale gegen Kevin – um seinen Gürtel!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Anton",
+   "teaser": "pineapple",
+   "text": "Spiel um Platz drei? Ich bin der Schiri. Und ich hab den Ball."
+  },
+  {
+   "scene": "cta",
+   "line1": "SONNENBRILLE =",
+   "line2": "SCHUMMELEI?",
+   "text": "War die Sonnenbrille Schummelei? Ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Manni",
+   "line1": "SONNENBRILLE =",
+   "line2": "SCHUMMELEI?",
+   "text": "Und wisst ihr, was ich heute dabeihab?"
+  }
+ ],
+ "bounds": [
+  3.06,
+  4.37,
+  5.5,
+  6.67,
+  7.86,
+  9.57,
+  11.41,
+  12.45,
+  13.64,
+  15.27,
+  18.48,
+  19.48,
+  20.0,
+  22.64,
+  23.8,
+  26.59,
+  28.65,
+  29.73,
+  31.7,
+  32.99,
+  34.21,
+  36.37,
+  38.99,
+  41.12,
+  41.87,
+  43.51,
+  46.01,
+  47.58,
+  48.86,
+  50.3,
+  52.14,
+  53.4,
+  54.69
+ ]
+}

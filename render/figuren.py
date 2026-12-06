@@ -100,7 +100,22 @@ def spr_melon(expr, look, crack=False):
     d.ellipse([c - rr, c - rr, c + rr, c + rr], outline=OC, width=10)
     d.ellipse([c - rr * 0.55, c - rr * 0.8, c - rr * 0.15, c - rr * 0.5], fill=(190, 240, 150, 160))
     face(d, c, c - 30, expr, 1.15, look)
+    if isinstance(crack, str) and crack.startswith("brille"):
+        brille(d, c, c - 30, 1.15, saft=crack.endswith("saft"))
     return im, 0
+
+def brille(d, cx, cy, s=1.0, saft=False):
+    """Sonnenbrille über den Augen (ab 1.12.0): crack = "brille" bzw. "brille_saft" (Zitronensaft auf den Gläsern)."""
+    for ex in (-1, 1):
+        x = cx + ex * int(48 * s)
+        d.rounded_rectangle([x - 46 * s, cy - 32 * s, x + 46 * s, cy + 34 * s], int(20 * s), fill=(25, 25, 35), outline=OC, width=int(7 * s))
+        d.line([x - 28 * s, cy - 18 * s, x - 8 * s, cy - 24 * s], fill=(140, 150, 180), width=int(7 * s))
+        if saft:
+            for ox, oy, r in ((-14, -6, 20), (12, 10, 16), (-4, 20, 11), (20, -16, 10)):
+                d.ellipse([x + (ox - r) * s, cy + (oy - r) * s, x + (ox + r) * s, cy + (oy + r) * s], fill=(250, 230, 60))
+    d.line([cx - 4 * s, cy - 8 * s, cx + 4 * s, cy - 8 * s], fill=OC, width=int(9 * s))
+    for ex in (-1, 1):
+        d.line([cx + ex * 94 * s, cy - 10 * s, cx + ex * 150 * s, cy - 22 * s], fill=OC, width=int(8 * s))
 
 def spr_pineapple(expr, look, crack=False):
     w, h = 420, 660

@@ -266,7 +266,8 @@ GUEST = EP.get("guest")  # {kind, name, thanks}
 GUEST_T = next((b for s, a, b in SEG if s["scene"] == "guest"), TOTAL)
 TEASE_T = next((a for s, a, b in SEG if s["scene"] in ("win", "tease")), TOTAL)
 PLASTER_T = next((a + (s.get("hit", 0.42) + 0.02) * (b - a) for s, a, b in SEG if s.get("plaster_off")), TOTAL)
-_akt.einrichten(FIGHTERS, PLASTER_T)
+SAFT_T = next((a + s.get("saft_u", 0.3) * (b - a) for s, a, b in SEG if s.get("saft_brille")), TOTAL)
+_akt.einrichten(FIGHTERS, PLASTER_T, SAFT_T)
 BALD_T = next((a + (s.get("leaves_u", 0.4) + 0.1) * (b - a) for s, a, b in SEG if s.get("leaves")), TOTAL)
 LEAVES = [(random.uniform(-200, 200), random.uniform(-80, 60), random.uniform(0.5, 1.4), random.uniform(0, 6)) for _ in range(40)]
 
