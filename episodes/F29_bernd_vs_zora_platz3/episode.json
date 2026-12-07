@@ -1,0 +1,254 @@
+{
+ "episode": 29,
+ "seed": 291,
+ "arena": "fussball",
+ "bg_top": [
+  40,
+  90,
+  150
+ ],
+ "fighters": [
+  {
+   "kind": "banana",
+   "name": "Bananen-Bernd",
+   "short": "Bernd",
+   "color": [
+    255,
+    215,
+    40
+   ]
+  },
+  {
+   "kind": "lemon",
+   "name": "Zitronen-Zora",
+   "short": "Zora",
+   "color": [
+    255,
+    235,
+    60
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Anton",
+   "color": [
+    245,
+    175,
+    40
+   ]
+  }
+ ],
+ "tail": 1.5,
+ "segments": [
+  {
+   "scene": "intro",
+   "fan": {
+    "kind": "pineapple",
+    "short": "Anton",
+    "x": 960,
+    "y": 1000,
+    "sc": 0.6,
+    "expr": "grin"
+   },
+   "text": "Spiel um Platz drei! Schiri ist ausgerechnet Anton – mit Kalles Ball im Kescher!"
+  },
+  {
+   "scene": "banner",
+   "label": "SCHIRI: ANANAS-ANTON",
+   "color": [
+    245,
+    175,
+    40
+   ],
+   "speaker": "Anton",
+   "fan": {
+    "kind": "pineapple",
+    "short": "Anton",
+    "x": 960,
+    "y": 1000,
+    "sc": 0.6,
+    "expr": "grin"
+   },
+   "text": "Mein Ball, meine Regeln. Geschossen wird, wenn ich pfeife."
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Bernd",
+   "text": "Platz drei gehört mir. Die Zitrone hält eh nix."
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Zora",
+   "text": "Ich halte alles. Sogar meinen Frust!"
+  },
+  {
+   "scene": "banner",
+   "label": "SCHUSS 1: BANANEN-RIEGEL",
+   "color": [
+    255,
+    215,
+    40
+   ],
+   "text": "Schuss eins!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer",
+   "art": "riegel",
+   "actor": 0,
+   "word": "BANANEN-RIEGEL!",
+   "word2": "WEG!",
+   "quer": 0.2,
+   "hit": 0.66,
+   "kick": 0.15,
+   "text": "Zora schießt. Bernd legt sich quer ins Tor – Gustavs Gurken-Riegel! Der Ball fliegt weg. Punkt für Bernd!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Zora",
+   "loser_expr": "angry",
+   "text": "Das ist geklaut!"
+  },
+  {
+   "scene": "banner",
+   "label": "SCHUSS 2: SCHIRI-PFIFF",
+   "color": [
+    245,
+    175,
+    40
+   ],
+   "fan": {
+    "kind": "pineapple",
+    "short": "Anton",
+    "x": 960,
+    "y": 1000,
+    "sc": 0.6,
+    "expr": "angry"
+   },
+   "text": "Schuss zwei!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer2",
+   "art": "leer",
+   "actor": 1,
+   "word": "PFIIIFF!",
+   "word2": "TOR!",
+   "weg": 0.25,
+   "kick": 0.64,
+   "hit": 0.8,
+   "text": "Anton pfeift Bernd direkt ins Ohr. Bernd kullert vor Schreck aus dem Tor. Zora schiebt ein. Punkt für Zora!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Bernd",
+   "loser_expr": "dizzy",
+   "show_score": true,
+   "text": "Mein Ohr pfeift immer noch!"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "fan": {
+    "kind": "pineapple",
+    "short": "Anton",
+    "x": 960,
+    "y": 1000,
+    "sc": 0.6,
+    "expr": "grin"
+   },
+   "text": "Eins zu eins! Finale! Anton fischt den Ball weg."
+  },
+  {
+   "scene": "action",
+   "type": "elfer",
+   "art": "selbst",
+   "actor": 0,
+   "word": "BANANEN-KANONE!",
+   "kick": 0.25,
+   "hit": 0.66,
+   "text": "Kein Ball? Bernd schießt sich einfach selbst! Bananen-Kanone!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "text": "BANANEN-BERND GEWINNT!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Anton",
+   "teaser": "melon",
+   "fan": {
+    "kind": "pineapple",
+    "short": "Anton",
+    "x": 270,
+    "y": 1010,
+    "sc": 0.55,
+    "expr": "grin"
+   },
+   "text": "Danke für den Ball. Manni, dein neuer Trainer ist da!"
+  },
+  {
+   "scene": "cta",
+   "line1": "ANTON HILFT MANNI:",
+   "line2": "ERLAUBT? JA ODER NEIN?",
+   "challenger": "melon",
+   "text": "Verrat! Anton hilft Manni im Finale gegen Kevin. Darf er das? Ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Bernd",
+   "line1": "ANTON HILFT MANNI:",
+   "line2": "ERLAUBT? JA ODER NEIN?",
+   "challenger": "melon",
+   "text": "Und wisst ihr, wer heute Schiri war?"
+  }
+ ],
+ "bounds": [
+  0.9,
+  4.66,
+  6.54,
+  8.57,
+  10.34,
+  12.12,
+  13.55,
+  15.23,
+  16.28,
+  17.38,
+  20.67,
+  21.83,
+  22.88,
+  24.46,
+  25.77,
+  28.02,
+  30.2,
+  31.45,
+  32.6,
+  34.74,
+  36.01,
+  37.18,
+  38.82,
+  39.72,
+  41.61,
+  42.98,
+  44.79,
+  46.05,
+  48.15,
+  49.11,
+  51.59,
+  52.48,
+  53.63,
+  54.93
+ ]
+}
