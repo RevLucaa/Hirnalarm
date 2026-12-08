@@ -1,0 +1,272 @@
+{
+ "episode": 30,
+ "seed": 301,
+ "bg_top": [
+  110,
+  20,
+  60
+ ],
+ "mat": [
+  230,
+  190,
+  60
+ ],
+ "belt": true,
+ "fighters": [
+  {
+   "kind": "kiwi",
+   "name": "Kiwi-Kevin",
+   "short": "Kevin",
+   "color": [
+    150,
+    215,
+    70
+   ]
+  },
+  {
+   "kind": "melon",
+   "name": "Melonen-Manni",
+   "short": "Manni",
+   "color": [
+    110,
+    200,
+    80
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Anton",
+   "color": [
+    245,
+    175,
+    40
+   ]
+  },
+  {
+   "short": "Rudi",
+   "color": [
+    235,
+    225,
+    200
+   ]
+  }
+ ],
+ "tail": 1.8,
+ "segments": [
+  {
+   "scene": "intro",
+   "fan": {
+    "kind": "pineapple",
+    "short": "Anton",
+    "x": 545,
+    "y": 1010,
+    "sc": 0.6,
+    "expr": "grin"
+   },
+   "belt_on": 0,
+   "text": "Ananas-Anton ist jetzt Mannis Trainer! Im Pokal-Finale gegen Kevin!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Kevin",
+   "belt_on": 0,
+   "text": "Ein Haar, und du kippst. Wie letztes Mal!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Manni",
+   "text": "Nicht heute. Anton hat mich die ganze Nacht gekitzelt."
+  },
+  {
+   "scene": "banner",
+   "label": "TRAINER: ANANAS-ANTON",
+   "color": [
+    245,
+    175,
+    40
+   ],
+   "speaker": "Anton",
+   "fan": {
+    "kind": "pineapple",
+    "short": "Anton",
+    "x": 545,
+    "y": 1010,
+    "sc": 0.6,
+    "expr": "grin"
+   },
+   "belt_on": 0,
+   "text": "Mit Stacheln! Jetzt ist er abgehärtet."
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 1: KITZEL-ATTACKE",
+   "color": [
+    150,
+    215,
+    70
+   ],
+   "belt_on": 0,
+   "text": "Runde eins: Kitzel-Attacke!"
+  },
+  {
+   "scene": "action",
+   "type": "slam",
+   "actor": 1,
+   "jump0": 0.2,
+   "hit": 0.5,
+   "belt_on": 0,
+   "text": "Manni gähnt nur – und springt drauf! Kiwi-Püree! Punkt für Manni!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Kevin",
+   "loser_expr": "shock",
+   "belt_on": 0,
+   "text": "Der lacht ja gar nicht! Unheimlich!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 2: TRAINER-TRICK",
+   "color": [
+    245,
+    175,
+    40
+   ],
+   "fan": {
+    "kind": "pineapple",
+    "short": "Anton",
+    "x": 545,
+    "y": 1010,
+    "sc": 0.6,
+    "expr": "grin"
+   },
+   "belt_on": 0,
+   "text": "Runde zwei: Trainer-Trick!"
+  },
+  {
+   "scene": "action",
+   "type": "kickback",
+   "actor": 0,
+   "kick": 0.5,
+   "hit": 0.7,
+   "belt_on": 0,
+   "text": "Anton reicht Manni eine Bananenschale. Kevin kickt sie zurück! Manni rutscht aus! Punkt für Kevin!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Manni",
+   "loser_expr": "dizzy",
+   "show_score": true,
+   "belt_on": 0,
+   "text": "Anton! Der Trick hat noch nie geklappt!"
+  },
+  {
+   "scene": "banner",
+   "label": "KOMMENTATOR RUDI: 1:1",
+   "color": [
+    235,
+    225,
+    200
+   ],
+   "speaker": "Rudi",
+   "fan": {
+    "kind": "birch",
+    "short": "Rudi",
+    "x": 545,
+    "y": 1010,
+    "sc": 0.5,
+    "expr": "grin",
+    "ball": false
+   },
+   "belt_on": 0,
+   "text": "Eins zu eins! Und ich bin hellwach!"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "belt_on": 0,
+   "text": "Finale!"
+  },
+  {
+   "scene": "action",
+   "type": "catapult",
+   "actor": 1,
+   "duck": 0.5,
+   "hit": 0.68,
+   "belt_on": 0,
+   "text": "Plötzlich ruft jemand: Kevin, Essen ist fertig! Kevin rast in die Seile – und fliegt aus der Halle!"
+  },
+  {
+   "scene": "win",
+   "side": 1,
+   "text": "MELONEN-MANNI HOLT GÜRTEL UND POKAL!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Anton",
+   "teaser": "pineapple",
+   "text": "Omas Stimme kann ich übrigens auch."
+  },
+  {
+   "scene": "cta",
+   "line1": "DARF MANNI DEN",
+   "line2": "POKAL BEHALTEN?",
+   "text": "Darf Manni den Pokal behalten? Ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Anton",
+   "challenger": "pineapple",
+   "line1": "DARF MANNI DEN",
+   "line2": "POKAL BEHALTEN?",
+   "text": "Und wisst ihr, wer der beste Trainer der Welt ist?"
+  }
+ ],
+ "bounds": [
+  2.0,
+  3.98,
+  6.19,
+  7.43,
+  8.68,
+  11.35,
+  12.65,
+  14.33,
+  15.34,
+  16.53,
+  19.19,
+  20.3,
+  21.33,
+  23.02,
+  24.23,
+  25.38,
+  26.36,
+  28.61,
+  30.08,
+  31.27,
+  32.4,
+  33.37,
+  35.32,
+  36.7,
+  38.21,
+  39.43,
+  40.65,
+  42.52,
+  45.53,
+  48.14,
+  50.17,
+  52.1,
+  53.3,
+  54.65
+ ]
+}
