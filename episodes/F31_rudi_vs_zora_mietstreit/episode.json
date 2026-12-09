@@ -1,0 +1,196 @@
+{
+ "episode": 31,
+ "seed": 311,
+ "arena": "bahn",
+ "bg_top": [
+  120,
+  190,
+  250
+ ],
+ "fighters": [
+  {
+   "kind": "birch",
+   "name": "Birken-Baum Rudi",
+   "short": "Rudi",
+   "color": [
+    150,
+    230,
+    90
+   ]
+  },
+  {
+   "kind": "lemon",
+   "name": "Zitronen-Zora",
+   "short": "Zora",
+   "color": [
+    255,
+    235,
+    60
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Gustav",
+   "color": [
+    90,
+    200,
+    150
+   ]
+  }
+ ],
+ "tail": 1.8,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Staffel zwei! Rudi will Rache: Zora hat sein Eichhörnchen bestochen!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Rudi",
+   "text": "Mit Haselnüssen! Mein Mieter zahlt seitdem keine Miete!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Zora",
+   "text": "Beweise, Opa Birke? Ich hab nur Zitronen!"
+  },
+  {
+   "scene": "banner",
+   "label": "START!",
+   "color": [
+    60,
+    170,
+    240
+   ],
+   "text": "Start!"
+  },
+  {
+   "scene": "action",
+   "type": "dash",
+   "actor": 0,
+   "schuss": 0.5,
+   "word": "GUMMIBAND!",
+   "text": "Rudi schlägt wieder Wurzeln – diesmal mit Absicht! Er schnalzt los wie ein Gummiband! Punkt für Rudi!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Zora",
+   "loser_expr": "angry",
+   "text": "Wurzel-Doping! Das ist verboten!"
+  },
+  {
+   "scene": "banner",
+   "label": "HALBZEIT!",
+   "color": [
+    240,
+    160,
+    30
+   ],
+   "text": "Halbzeit!"
+  },
+  {
+   "scene": "action",
+   "type": "ueberholen",
+   "actor": 1,
+   "word": "MEIN MIETER!",
+   "word2": "NUSS-TRICK!",
+   "v_expr": "shock",
+   "stopp": 0.35,
+   "text": "Zora rollt eine Haselnuss weg. Das Eichhörnchen springt hinterher – und Rudi bleibt stehen. Punkt für Zora!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Rudi",
+   "loser_expr": "sad",
+   "show_score": true,
+   "text": "Komm zurück! Du hast drei Monate Kündigungsfrist!"
+  },
+  {
+   "scene": "banner",
+   "label": "ZIELGERADE – FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Zielgerade!"
+  },
+  {
+   "scene": "action",
+   "type": "propeller",
+   "actor": 0,
+   "abheben": 0.55,
+   "word": "NUSS-KREISEL!",
+   "text": "Zora führt. Da kommt das Eichhörnchen zurück und spuckt ihr alle Nüsse vor die Füße! Zora kullert wie ein Kreisel – ab in die Tribüne!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "text": "BIRKEN-RUDI GEWINNT!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "speaker": "Rudi",
+   "text": "Mein Mieter wohnt ab heute mietfrei."
+  },
+  {
+   "scene": "tease",
+   "speaker": "Gustav",
+   "teaser": "cucumber",
+   "text": "Rudi, du hast meinen Einspruch verschlafen! Herbert, morgen im Ring!"
+  },
+  {
+   "scene": "cta",
+   "line1": "HAT DAS EICHHÖRNCHEN",
+   "line2": "ZORA VERRATEN?",
+   "text": "Hat das Eichhörnchen Zora verraten? Ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Zora",
+   "challenger": "lemon",
+   "line1": "HAT DAS EICHHÖRNCHEN",
+   "line2": "ZORA VERRATEN?",
+   "text": "Wisst ihr, wer hier wirklich wen bestochen hat?"
+  }
+ ],
+ "bounds": [
+  0.66,
+  2.12,
+  4.13,
+  5.7,
+  8.28,
+  9.99,
+  11.56,
+  12.1,
+  15.51,
+  18.01,
+  19.1,
+  20.43,
+  21.88,
+  22.85,
+  24.81,
+  28.41,
+  29.61,
+  30.68,
+  33.13,
+  34.14,
+  35.23,
+  38.61,
+  41.62,
+  43.25,
+  45.76,
+  48.37,
+  50.2,
+  52.37,
+  53.56,
+  54.86
+ ]
+}
