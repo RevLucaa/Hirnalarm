@@ -39,9 +39,9 @@
   "Gurken-Gustav": {
    "kind": "cucumber",
    "short": "Gustav",
-   "siege": 1,
+   "siege": 2,
    "niederlagen": 3,
-   "notiz": "F06 gegen Rudi, F10 gegen Kevin verloren; Gurken-Shuriken; kitzlig; hält Kevins Sieg für Glück -> will Revanche | F17 Revanche gegen Kevin verloren (Gurken-Hammer machte Kevin zum Pfannkuchen, dann Kiwi-Kegeln und Herberts Handtuch). Hält den Handtuch-Wurf für Betrug -> will gegen Herbert/Kevin klagen; immer noch sieglos | Kündigte in F21 an: 'Bernd, morgen beim Elfmeter gewinne ich!' (F22) | F22 ERSTER SIEG: Elfmeter gegen Bernd (Gurken-Riegel: legt sich quer ins Tor und wird lang; Finale per Verbeugungs-Trick). Ist jetzt nicht mehr sieglos | F27 Zuschauer auf der Tribüne: Bernd landete auf ihm; legte Einspruch ein – auch gegen den Handtuch-Wurf (F17). Kommentator Rudi schnarchte, Einspruch abgelehnt | F31 Teaser: 'Rudi, du hast meinen Einspruch verschlafen! Herbert, morgen im Ring!' -> F32 Gustav vs. Herbert Kiwi (Handtuch-Prozess)"
+   "notiz": "F06 gegen Rudi, F10 gegen Kevin verloren; Gurken-Shuriken; kitzlig; hält Kevins Sieg für Glück -> will Revanche | F17 Revanche gegen Kevin verloren (Gurken-Hammer machte Kevin zum Pfannkuchen, dann Kiwi-Kegeln und Herberts Handtuch). Hält den Handtuch-Wurf für Betrug -> will gegen Herbert/Kevin klagen; immer noch sieglos | Kündigte in F21 an: 'Bernd, morgen beim Elfmeter gewinne ich!' (F22) | F22 ERSTER SIEG: Elfmeter gegen Bernd (Gurken-Riegel: legt sich quer ins Tor und wird lang; Finale per Verbeugungs-Trick). Ist jetzt nicht mehr sieglos | F27 Zuschauer auf der Tribüne: Bernd landete auf ihm; legte Einspruch ein – auch gegen den Handtuch-Wurf (F17). Kommentator Rudi schnarchte, Einspruch abgelehnt | F31 Teaser: 'Rudi, du hast meinen Einspruch verschlafen! Herbert, morgen im Ring!' -> F32 Gustav vs. Herbert Kiwi (Handtuch-Prozess) | F32 Handtuch-Prozess im Ring gegen Herbert Kiwi GEWONNEN (2. Sieg): R1 Gurken-Nudelholz – Herbert trat zur Seite, Gustav rollte in den Ringpfosten ('Der Pfosten ist befangen!'); R2 Gurkenmaske – Herbert schlief vor Entspannung ein; Finale: warf Herbert SELBST ein Handtuch ins Gesicht und schob ihn blind aus dem Ring. 'Urteil: schuldig!' Streitfrage: Ist Gustav jetzt selbst ein Handtuch-Betrüger? Offen: Wen verklagt er als Nächstes?"
   },
   "Birken-Baum Rudi": {
    "kind": "birch",
@@ -55,7 +55,7 @@
    "short": "Kevin",
    "siege": 5,
    "niederlagen": 1,
-   "notiz": "Zuschauer-Idee von @nice-b5c6; Debüt F10: erster Sieg gegen Gustav (Kiwi-Rakete, Gustav knallt gegen Ringpfosten). Gustav nennt ihn 'haarige Kartoffel' – Fehde offen | Kündigte in F15 an: 'Auf der Rennbahn bin ich schneller als jede Ananas!' -> F16 | F16 Rennen gegen Anton gewonnen: winkte zur Halbzeit seiner Oma, holte mit Känguru-Sprüngen auf, Zielfoto um ein Haar ('Blätter zählen nicht' – Ron). F17 Ring-Revanche gegen Gustav gewonnen: Cousin Herbert Kiwi (Sekundant, Idee @SvenZapke) warf Gustav das Handtuch ins Gesicht – Streitfrage: Darf ein Sekundant das? Weiter ungeschlagen (3:0) bis zum Titelkampf F21 | F21 NEUER GÜRTEL-CHAMPION: Titelkampf gegen Manni gewonnen (R1 Melonen-Rammbock verloren, R2 Kitzel-Attacke mit einem Haar, Finale: Oma rief 'Essen ist fertig!', Kevin raste um die Halle, Manni stolperte). Streitfrage: Hat Oma geholfen? 4:0 ungeschlagen | F27 Pokal-Halbfinale 1 (Rennen) gegen Bernd gewonnen 2:1: rannte mit Gürtel ('Ich schlaf sogar mit dem Gürtel'), Start verloren (Gürtel zu schwer), surfte auf der Zielgeraden auf Bernds eigener Bananenschale ins Ziel. STEHT IM POKAL-FINALE (F30). Streitfrage: Hat Bernd sich selbst besiegt? | F30 Pokal-Finale gegen Manni VERLOREN (erste Niederlage, 5:1) – Gürtel weg: Kitzel-Attacke wirkungslos ('Der lacht ja gar nicht! Unheimlich!'), Bananenschale zurückgekickt (Punkt), im Finale fiel er auf die falsche Oma-Stimme ('Essen ist fertig!') herein und flog aus der Halle. Offen: Revanche an Anton für die Oma-Stimme; was sagt die echte Oma?"
+   "notiz": "Zuschauer-Idee von @nice-b5c6; Debüt F10: erster Sieg gegen Gustav (Kiwi-Rakete, Gustav knallt gegen Ringpfosten). Gustav nennt ihn 'haarige Kartoffel' – Fehde offen | Kündigte in F15 an: 'Auf der Rennbahn bin ich schneller als jede Ananas!' -> F16 | F16 Rennen gegen Anton gewonnen: winkte zur Halbzeit seiner Oma, holte mit Känguru-Sprüngen auf, Zielfoto um ein Haar ('Blätter zählen nicht' – Ron). F17 Ring-Revanche gegen Gustav gewonnen: Cousin Herbert Kiwi (Sekundant, Idee @SvenZapke) warf Gustav das Handtuch ins Gesicht – Streitfrage: Darf ein Sekundant das? Weiter ungeschlagen (3:0) bis zum Titelkampf F21 | F21 NEUER GÜRTEL-CHAMPION: Titelkampf gegen Manni gewonnen (R1 Melonen-Rammbock verloren, R2 Kitzel-Attacke mit einem Haar, Finale: Oma rief 'Essen ist fertig!', Kevin raste um die Halle, Manni stolperte). Streitfrage: Hat Oma geholfen? 4:0 ungeschlagen | F27 Pokal-Halbfinale 1 (Rennen) gegen Bernd gewonnen 2:1: rannte mit Gürtel ('Ich schlaf sogar mit dem Gürtel'), Start verloren (Gürtel zu schwer), surfte auf der Zielgeraden auf Bernds eigener Bananenschale ins Ziel. STEHT IM POKAL-FINALE (F30). Streitfrage: Hat Bernd sich selbst besiegt? | F30 Pokal-Finale gegen Manni VERLOREN (erste Niederlage, 5:1) – Gürtel weg: Kitzel-Attacke wirkungslos ('Der lacht ja gar nicht! Unheimlich!'), Bananenschale zurückgekickt (Punkt), im Finale fiel er auf die falsche Oma-Stimme ('Essen ist fertig!') herein und flog aus der Halle. Offen: Revanche an Anton für die Oma-Stimme; was sagt die echte Oma? | F32 Anwalt seines Cousins Herbert im Handtuch-Prozess ('Mein Mandant schweigt.'), protestiert: 'Das war doch derselbe Trick!'"
   },
   "Erdbeer-Emma": {
    "kind": "strawberry",
@@ -76,14 +76,14 @@
    "short": "Ron",
    "siege": 0,
    "niederlagen": 0,
-   "notiz": "Apfel-Schiri mit Trillerpfeife – Zuschauer-Wunsch von @Webby_3000; Gast-Schiri F11 ('Ron sieht alles'); Starter mit Startpistole in F12 (nieste beim Fehlstart)"
+   "notiz": "Apfel-Schiri mit Trillerpfeife – Zuschauer-Wunsch von @Webby_3000; Gast-Schiri F11 ('Ron sieht alles'); Starter mit Startpistole in F12 (nieste beim Fehlstart) | F32 Richter beim Handtuch-Prozess (stumm)"
   },
   "Herbert Kiwi": {
    "kind": "kiwi",
    "short": "Herbert",
    "siege": 0,
-   "niederlagen": 0,
-   "notiz": "Kevins Cousin, Zuschauer-Idee von @SvenZapke ('Herbert kiwi', Kommentar unter F07). Stummer Sekundant in F17: warf Gustav das Handtuch ins Gesicht"
+   "niederlagen": 1,
+   "notiz": "Kevins Cousin, Zuschauer-Idee von @SvenZapke ('Herbert kiwi', Kommentar unter F07). Stummer Sekundant in F17: warf Gustav das Handtuch ins Gesicht | F32 erster eigener Kampf (Ring) gegen Gustav verloren – sagt nie ein Wort; Anwalt: Cousin Kevin ('Kiwis werfen keine Handtücher!'). Gewann R1 durch Zur-Seite-Treten, schlief bei der Gurkenmaske ein, wurde im Finale mit dem Handtuch-Trick besiegt"
   }
  },
  "folgen": [
@@ -346,22 +346,18 @@
    "arena": "bahn",
    "hinweis": "Instagram eingeplant 10.12. 13:00; YouTube am 10.12. 09:06 über vidIQ hochgeladen (Veröffentlichung 13:00; publishAt vorher neu gesetzt, war im Entwurf leer). vidIQ postId 0dc8574c-96d1-4c55-924b-dd259e1cd476, YouTube-publicationId 1ac330c5-39ae-4553-a590-20b54c574d33, Instagram-publicationId af35ff46-878c-4066-a6c7-4ad8d2761801. Video: Release F31, Renderer 1.12.0, ElevenLabs 898 Credits",
    "youtube": "KDukAC7NAcg"
+  },
+  {
+   "nr": 32,
+   "duell": "Gustav vs. Herbert Kiwi – Handtuch-Prozess, Ring (Richter Ron, Anwalt Kevin; Gurken-Nudelholz in den Pfosten, Gurkenmaske lässt Herbert einschlafen, Gustav wirft selbst das Handtuch)",
+   "sieger": "Gustav",
+   "datum": "2026-12-11 13:00",
+   "hinweis": "Instagram eingeplant 11.12. 13:00; YouTube wird am 11.12. 09:05 über vidIQ hochgeladen (Veröffentlichung 13:00; Erinnerung per send_later). vidIQ postId 52a272fa-0943-4b38-8bbb-78eb256903e1, YouTube-publicationId e51c15ce-d0f4-4063-9a3c-9eeeb5733785, Instagram-publicationId 4e56fc98-d810-41c7-80f7-d0b5e51faabb. Video: Release F32, Renderer 1.12.0 (Herbert stumm, Kevin nur als Stimme/Namensschild), ElevenLabs 430 Credits"
   }
  ],
  "naechste": [
   {
-   "duell": "Staffel 2: Gustav vs. Herbert Kiwi – Gustavs Handtuch-Klage endlich vor Gericht (Ring, Schiri Ron)",
-   "kinds": [
-    "cucumber",
-    "kiwi"
-   ],
-   "folge": 32,
-   "neu": [
-    "Offen aus F17/F27: Gustav legt immer wieder Einspruch gegen den Handtuch-Wurf ein – Rudi schnarcht dabei"
-   ]
-  },
-  {
-   "duell": "Staffel 2: Emma vs. Kalle – Kalle will seinen Ball behalten (aus F26 gefangen), Emma will ihn für einen Sahne-Ball, Disziplin offen (nicht dieselbe wie die Vorfolge)",
+   "duell": "Staffel 2: Emma vs. Kalle – Kalle will seinen Ball behalten (aus F26 gefangen), Emma will ihn für einen Sahne-Ball – Fußball/Elfmeter (Vorfolge F32 war Ring)",
    "kinds": [
     "strawberry",
     "coconut"
@@ -406,6 +402,18 @@
    "neu": [
     "Offen aus F18/F29: Hat Zora Kalles Pflaster noch?",
     "Offen aus F31: Wer hat wen bestochen – Zora oder das Eichhörnchen?"
+   ]
+  },
+  {
+   "duell": "Staffel 2: Gurken-Gustav vs. Birken-Baum Rudi – Gustav verklagt Rudi fürs Verschlafen seines Einspruchs (F27/F31), Disziplin: Ring oder Rennen je nach Vorfolge",
+   "kinds": [
+    "cucumber",
+    "birch"
+   ],
+   "folge": 37,
+   "neu": [
+    "Offen aus F32: 'Wisst ihr, wen ich als Nächstes verklage?'",
+    "Ist Gustav selbst ein Handtuch-Betrüger?"
    ]
   }
  ],
