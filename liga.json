@@ -344,7 +344,8 @@
    "sieger": "Rudi",
    "datum": "2026-12-10 13:00",
    "arena": "bahn",
-   "hinweis": "Instagram eingeplant 10.12. 13:00; YouTube wird am 10.12. um 09:05 über vidIQ veröffentlicht (Upload-Kontingent). vidIQ postId 0dc8574c-96d1-4c55-924b-dd259e1cd476, YouTube-publicationId 1ac330c5-39ae-4553-a590-20b54c574d33, Instagram-publicationId af35ff46-878c-4066-a6c7-4ad8d2761801. Video: Release F31, Renderer 1.12.0, ElevenLabs 898 Credits. YouTube noch offen"
+   "hinweis": "Instagram eingeplant 10.12. 13:00; YouTube am 10.12. 09:06 über vidIQ hochgeladen (Veröffentlichung 13:00; publishAt vorher neu gesetzt, war im Entwurf leer). vidIQ postId 0dc8574c-96d1-4c55-924b-dd259e1cd476, YouTube-publicationId 1ac330c5-39ae-4553-a590-20b54c574d33, Instagram-publicationId af35ff46-878c-4066-a6c7-4ad8d2761801. Video: Release F31, Renderer 1.12.0, ElevenLabs 898 Credits",
+   "youtube": "KDukAC7NAcg"
   }
  ],
  "naechste": [
