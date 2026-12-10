@@ -1,0 +1,234 @@
+{
+ "episode": 32,
+ "seed": 321,
+ "bg_top": [
+  60,
+  35,
+  30
+ ],
+ "mat": [
+  170,
+  120,
+  70
+ ],
+ "guest": {
+  "kind": "apple",
+  "name": "Richter Ron der Apfel",
+  "thanks": "RICHTER RON|Idee: @Webby_3000"
+ },
+ "fighters": [
+  {
+   "kind": "cucumber",
+   "name": "Gurken-Gustav",
+   "short": "Gustav",
+   "color": [
+    90,
+    200,
+    150
+   ]
+  },
+  {
+   "kind": "kiwi",
+   "name": "Herbert Kiwi",
+   "short": "Herbert",
+   "color": [
+    185,
+    140,
+    80
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Kevin",
+   "color": [
+    150,
+    215,
+    70
+   ]
+  }
+ ],
+ "tail": 1.4,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Gustav verklagt ein Handtuch! Heute steht Herbert Kiwi vor Gericht – im Ring!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Gustav",
+   "text": "Du hast mir das Handtuch ins Gesicht geworfen. Gestehe!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "text": "Herbert sagt nie was."
+  },
+  {
+   "scene": "guest",
+   "text": "Richter: Schiri Ron."
+  },
+  {
+   "scene": "banner",
+   "label": "ANWALT: COUSIN KEVIN",
+   "color": [
+    150,
+    215,
+    70
+   ],
+   "text": "Anwalt: Cousin Kevin!"
+  },
+  {
+   "scene": "banner",
+   "label": "ANWALT: COUSIN KEVIN",
+   "color": [
+    150,
+    215,
+    70
+   ],
+   "speaker": "Kevin",
+   "text": "Mein Mandant schweigt. Kiwis werfen keine Handtücher!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 1: GURKEN-NUDELHOLZ",
+   "color": [
+    90,
+    200,
+    150
+   ],
+   "text": "Runde eins: Gurken-Nudelholz!"
+  },
+  {
+   "scene": "action",
+   "type": "post",
+   "actor": 1,
+   "hit": 0.52,
+   "text": "Gustav rollt los – Herbert tritt zur Seite. Bonk, Ringpfosten! Punkt für Herbert!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Gustav",
+   "loser_expr": "angry",
+   "text": "Einspruch! Der Pfosten ist befangen!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 2: GURKENMASKE",
+   "color": [
+    90,
+    200,
+    150
+   ],
+   "text": "Runde zwei: Gurkenmaske!"
+  },
+  {
+   "scene": "action",
+   "type": "throw",
+   "actor": 0,
+   "proj": "slice",
+   "word": "GURKENMASKE!",
+   "text": "Herbert entspannt sich so sehr, dass er einschläft! Punkt für Gustav!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Kevin",
+   "loser_expr": "sad",
+   "show_score": true,
+   "text": "Herbert, aufwachen! Das ist kein Wellness-Tag!"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Finale!"
+  },
+  {
+   "scene": "action",
+   "type": "handtuch",
+   "actor": 0,
+   "von_x": 300,
+   "word": "WO BIN ICH?",
+   "word2": "RAUS!",
+   "text": "Gustav wirft Herbert ein Handtuch ins Gesicht und schiebt ihn blind aus dem Ring!",
+   "wurf": 0.1,
+   "kleb": 0.4,
+   "hit": 0.68
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "text": "GURKEN-GUSTAV GEWINNT!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "speaker": "Gustav",
+   "text": "Urteil: schuldig!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Kevin",
+   "teaser": "kiwi",
+   "text": "Moment! Das war doch derselbe Trick!"
+  },
+  {
+   "scene": "cta",
+   "line1": "IST GUSTAV JETZT",
+   "line2": "HANDTUCH-BETRÜGER?",
+   "text": "Ist Gustav jetzt selbst ein Handtuch-Betrüger? Ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Gustav",
+   "challenger": "kiwi",
+   "line1": "IST GUSTAV JETZT",
+   "line2": "HANDTUCH-BETRÜGER?",
+   "text": "Und wisst ihr, wen ich als Nächstes verklage?"
+  }
+ ],
+ "bounds": [
+  1.58,
+  4.45,
+  6.72,
+  7.5,
+  9.22,
+  9.97,
+  11.06,
+  11.83,
+  12.96,
+  14.66,
+  16.87,
+  17.92,
+  19.46,
+  22.21,
+  23.86,
+  24.94,
+  25.86,
+  27.61,
+  28.83,
+  29.84,
+  32.9,
+  33.99,
+  35.62,
+  37.67,
+  38.73,
+  43.17,
+  45.25,
+  46.09,
+  47.19,
+  48.11,
+  50.08,
+  52.63,
+  53.82,
+  55.14
+ ]
+}
