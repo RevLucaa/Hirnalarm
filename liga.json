@@ -352,7 +352,8 @@
    "duell": "Gustav vs. Herbert Kiwi – Handtuch-Prozess, Ring (Richter Ron, Anwalt Kevin; Gurken-Nudelholz in den Pfosten, Gurkenmaske lässt Herbert einschlafen, Gustav wirft selbst das Handtuch)",
    "sieger": "Gustav",
    "datum": "2026-12-11 13:00",
-   "hinweis": "Instagram eingeplant 11.12. 13:00; YouTube wird am 11.12. 09:05 über vidIQ hochgeladen (Veröffentlichung 13:00; Erinnerung per send_later). vidIQ postId 52a272fa-0943-4b38-8bbb-78eb256903e1, YouTube-publicationId e51c15ce-d0f4-4063-9a3c-9eeeb5733785, Instagram-publicationId 4e56fc98-d810-41c7-80f7-d0b5e51faabb. Video: Release F32, Renderer 1.12.0 (Herbert stumm, Kevin nur als Stimme/Namensschild), ElevenLabs 430 Credits"
+   "hinweis": "Instagram eingeplant 11.12. 13:00; YouTube am 11.12. 09:06 über vidIQ hochgeladen (Veröffentlichung 13:00; publishAt vorher neu gesetzt, war im Entwurf leer). vidIQ postId 52a272fa-0943-4b38-8bbb-78eb256903e1, YouTube-publicationId e51c15ce-d0f4-4063-9a3c-9eeeb5733785, Instagram-publicationId 4e56fc98-d810-41c7-80f7-d0b5e51faabb. Video: Release F32, Renderer 1.12.0 (Herbert stumm, Kevin nur als Stimme/Namensschild), ElevenLabs 430 Credits",
+   "youtube": "hIFq7TnpnOE"
   }
  ],
  "naechste": [
