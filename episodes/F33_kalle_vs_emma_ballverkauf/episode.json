@@ -1,0 +1,233 @@
+{
+ "episode": 33,
+ "seed": 331,
+ "arena": "fussball",
+ "bg_top": [
+  30,
+  80,
+  140
+ ],
+ "fighters": [
+  {
+   "kind": "coconut",
+   "name": "Kokos-Kalle",
+   "short": "Kalle",
+   "color": [
+    200,
+    140,
+    90
+   ],
+   "crack": true
+  },
+  {
+   "kind": "strawberry",
+   "name": "Erdbeer-Emma",
+   "short": "Emma",
+   "color": [
+    255,
+    90,
+    110
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Manni",
+   "color": [
+    110,
+    200,
+    80
+   ]
+  }
+ ],
+ "tail": 1.5,
+ "segments": [
+  {
+   "scene": "intro",
+   "fan": {
+    "kind": "pineapple",
+    "short": "Anton",
+    "x": 960,
+    "y": 1000,
+    "sc": 0.6,
+    "expr": "grin"
+   },
+   "text": "Anton hat Kalles Ball verkauft – an Emma! Heute schießt Kalle um sein Eigentum!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Kalle",
+   "text": "Gib ihn her, Erdbeere. Das ist mein Ball!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Emma",
+   "text": "Ich hab bezahlt. Drei Erdbeeren!"
+  },
+  {
+   "scene": "banner",
+   "label": "ACHTUNG: SAHNE-BALL!",
+   "color": [
+    255,
+    90,
+    110
+   ],
+   "text": "Und gefüllt hat sie ihn mit Sahne. Anpfiff!"
+  },
+  {
+   "scene": "banner",
+   "label": "SCHUSS 1: SCHWAPP-BALL",
+   "color": [
+    200,
+    140,
+    90
+   ],
+   "text": "Schuss eins!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer2",
+   "art": "eiern",
+   "actor": 0,
+   "word": "SCHWAPP-BALL!",
+   "kick": 0.11,
+   "hit": 0.8,
+   "text": "Kalle schießt. Die Sahne schwappt im Ball hin und her! Emma springt dreimal in die falsche Ecke. Punkt für Kalle!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Emma",
+   "loser_expr": "angry",
+   "text": "Die Sahne ist verrutscht!"
+  },
+  {
+   "scene": "banner",
+   "label": "SCHUSS 2: DER KNICKS",
+   "color": [
+    255,
+    90,
+    110
+   ],
+   "text": "Schuss zwei!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer2",
+   "art": "diener",
+   "actor": 1,
+   "word": "KNICKS!",
+   "word2": "TOOOR!",
+   "verb": 0.03,
+   "verb2": 0.35,
+   "kick": 0.7,
+   "hit": 0.84,
+   "text": "Emma macht einen süßen Knicks. Kalle verbeugt sich zurück – und Emma schießt. Punkt für Emma!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Kalle",
+   "loser_expr": "sad",
+   "show_score": true,
+   "text": "Ich war doch nur höflich!"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Eins zu eins! Finale!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer",
+   "art": "kopf",
+   "actor": 0,
+   "word": "SAHNE!",
+   "kick": 0.28,
+   "hit": 0.44,
+   "back": 0.66,
+   "text": "Emma zielt auf Kalles Riss. Kalle köpft den Ball zurück – Sahne mitten in Emmas Gesicht!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "text": "KOKOS-KALLE GEWINNT!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "speaker": "Kalle",
+   "text": "Endlich! Mein Ball!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Manni",
+   "teaser": "pineapple",
+   "fan": {
+    "kind": "melon",
+    "short": "Manni",
+    "x": 270,
+    "y": 1010,
+    "sc": 0.55,
+    "expr": "angry"
+   },
+   "text": "Anton hat auch meinen Pokal verkauft! Anton, morgen im Ring!"
+  },
+  {
+   "scene": "cta",
+   "line1": "WEM GEHÖRT DER BALL?",
+   "line2": "KALLE ODER EMMA?",
+   "challenger": "pineapple",
+   "text": "Emma hat bezahlt, Kalle hat gewonnen. Wem gehört der Ball? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Kalle",
+   "line1": "WEM GEHÖRT DER BALL?",
+   "line2": "KALLE ODER EMMA?",
+   "challenger": "pineapple",
+   "text": "Und wisst ihr, wer ihn verkauft hat?"
+  }
+ ],
+ "bounds": [
+  2.71,
+  4.83,
+  6.45,
+  7.69,
+  8.92,
+  10.47,
+  12.84,
+  13.65,
+  14.62,
+  15.45,
+  18.14,
+  20.31,
+  21.49,
+  23.58,
+  24.87,
+  26.94,
+  29.91,
+  31.01,
+  32.84,
+  34.21,
+  35.41,
+  37.09,
+  40.75,
+  42.58,
+  43.49,
+  44.59,
+  47.27,
+  49.33,
+  51.77,
+  52.97,
+  54.64
+ ]
+}
