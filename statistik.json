@@ -1,19 +1,28 @@
 {
- "stand": "2026-12-11T08:59:59+00:00",
+ "stand": "2026-12-12T05:29:55+00:00",
  "kanal": {
-  "viewCount": "36807",
-  "subscriberCount": "48",
+  "viewCount": "37953",
+  "subscriberCount": "51",
   "hiddenSubscriberCount": false,
-  "videoCount": "32"
+  "videoCount": "33"
  },
  "videos": [
+  {
+   "id": "hIFq7TnpnOE",
+   "titel": "Gurke vs. Kiwi 🥒🥝 Gustav verklagt ein Handtuch?! #shorts",
+   "veroeffentlicht": "2026-12-11T12:00:35Z",
+   "dauer": "PT1M",
+   "aufrufe": 1092,
+   "likes": 19,
+   "kommentare": 1
+  },
   {
    "id": "KDukAC7NAcg",
    "titel": "Birke vs. Zitrone 🌳🍋 Das bestochene Eichhörnchen?! #shorts",
    "veroeffentlicht": "2026-12-10T12:00:37Z",
    "dauer": "PT1M",
-   "aufrufe": 887,
-   "likes": 8,
+   "aufrufe": 883,
+   "likes": 9,
    "kommentare": 0
   },
   {
@@ -21,7 +30,7 @@
    "titel": "Kiwi vs. Melone 🥝🍉 Pokal-Finale mit Verräter-Trainer?! #shorts",
    "veroeffentlicht": "2026-12-09T12:00:37Z",
    "dauer": "PT1M",
-   "aufrufe": 852,
+   "aufrufe": 881,
    "likes": 7,
    "kommentare": 0
   },
@@ -30,7 +39,7 @@
    "titel": "Bernd vs. Zora 🍌🍋 Spiel um Platz 3 – und Schiri Anton verrät alle! #shorts",
    "veroeffentlicht": "2026-12-08T12:00:16Z",
    "dauer": "PT59S",
-   "aufrufe": 1013,
+   "aufrufe": 1014,
    "likes": 12,
    "kommentare": 0
   },
@@ -165,7 +174,7 @@
    "titel": "Ananas vs. Kiwi 🍍🥝 Zielfoto um EIN HAAR! #shorts",
    "veroeffentlicht": "2026-11-24T12:00:07Z",
    "dauer": "PT59S",
-   "aufrufe": 888,
+   "aufrufe": 889,
    "likes": 8,
    "kommentare": 1
   },
