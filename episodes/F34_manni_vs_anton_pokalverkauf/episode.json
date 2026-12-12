@@ -1,0 +1,234 @@
+{
+ "episode": 34,
+ "seed": 341,
+ "bg_top": [
+  40,
+  30,
+  90
+ ],
+ "mat": [
+  200,
+  80,
+  70
+ ],
+ "belt": true,
+ "fighters": [
+  {
+   "kind": "melon",
+   "name": "Melonen-Manni",
+   "short": "Manni",
+   "color": [
+    110,
+    200,
+    80
+   ]
+  },
+  {
+   "kind": "pineapple",
+   "name": "Ananas-Anton",
+   "short": "Anton",
+   "color": [
+    245,
+    175,
+    40
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Kevin",
+   "color": [
+    150,
+    215,
+    70
+   ]
+  }
+ ],
+ "tail": 1.6,
+ "segments": [
+  {
+   "scene": "intro",
+   "belt_on": 0,
+   "text": "Anton hat Mannis Pokal verkauft! Heute holt Manni ihn sich zurück – im Ring!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Manni",
+   "belt_on": 0,
+   "text": "Anton! Wo ist mein Pokal?"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Anton",
+   "belt_on": 0,
+   "text": "Verkauft. Trainer kriegen Provision!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 1: PREISSCHILD",
+   "color": [
+    245,
+    175,
+    40
+   ],
+   "belt_on": 0,
+   "text": "Runde eins: Preisschild!"
+  },
+  {
+   "scene": "banner",
+   "label": "SONDERANGEBOT!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "belt_on": 0,
+   "text": "Anton klebt Manni ein Schild auf den Bauch: Sonderangebot!"
+  },
+  {
+   "scene": "action",
+   "type": "headbutt",
+   "actor": 1,
+   "word": "STACHEL!",
+   "belt_on": 0,
+   "text": "Manni guckt runter – Stachel-Kopfnuss! Punkt für Anton!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Manni",
+   "loser_expr": "angry",
+   "belt_on": 0,
+   "text": "Ich bin doch kein Sonderangebot!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 2: KEIN UMTAUSCH",
+   "color": [
+    110,
+    200,
+    80
+   ],
+   "belt_on": 0,
+   "text": "Runde zwei: Kein Umtausch!"
+  },
+  {
+   "scene": "action",
+   "type": "slam",
+   "actor": 0,
+   "jump0": 0.15,
+   "hit": 0.44,
+   "belt_on": 0,
+   "text": "Manni nimmt Anlauf – und springt drauf. Ananas-Pfannkuchen! Punkt für Manni!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Anton",
+   "loser_expr": "dizzy",
+   "show_score": true,
+   "belt_on": 0,
+   "text": "Reklamation! Ich bin zerknittert!"
+  },
+  {
+   "scene": "banner",
+   "label": "1:1",
+   "color": [
+    235,
+    225,
+    200
+   ],
+   "belt_on": 0,
+   "text": "Eins zu eins!"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "belt_on": 0,
+   "text": "Finale!"
+  },
+  {
+   "scene": "action",
+   "type": "miss",
+   "actor": 0,
+   "j0": 0.3,
+   "hit": 0.78,
+   "word": "AUSVERKAUFT!",
+   "belt_on": 0,
+   "text": "Anton springt und ruft: Alles muss raus! Manni rollt zur Seite – Anton steckt kopfüber im Ringboden!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "text": "MELONEN-MANNI GEWINNT!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "speaker": "Manni",
+   "text": "So. Und wer hat jetzt meinen Pokal?"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Kevin",
+   "teaser": "kiwi",
+   "text": "Ich! Mit Omas Taschengeld. Und Anton – morgen auf der Bahn!"
+  },
+  {
+   "scene": "cta",
+   "line1": "WEM GEHÖRT DER POKAL:",
+   "line2": "MANNI ODER KEVIN?",
+   "text": "Wem gehört der Pokal jetzt – Manni oder Kevin? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Manni",
+   "line1": "WEM GEHÖRT DER POKAL:",
+   "line2": "MANNI ODER KEVIN?",
+   "text": "Und wisst ihr, was Anton gemacht hat?"
+  }
+ ],
+ "bounds": [
+  1.94,
+  4.46,
+  5.39,
+  6.86,
+  7.83,
+  9.56,
+  10.6,
+  11.72,
+  15.42,
+  16.68,
+  18.11,
+  19.2,
+  21.5,
+  22.71,
+  23.97,
+  26.51,
+  27.94,
+  29.04,
+  30.35,
+  31.88,
+  33.19,
+  34.38,
+  36.0,
+  37.19,
+  40.57,
+  42.5,
+  43.25,
+  45.58,
+  46.23,
+  47.66,
+  50.1,
+  52.92,
+  54.29
+ ]
+}
