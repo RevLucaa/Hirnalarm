@@ -1,0 +1,197 @@
+{
+ "episode": 35,
+ "seed": 351,
+ "arena": "bahn",
+ "bg_top": [
+  120,
+  190,
+  250
+ ],
+ "fighters": [
+  {
+   "kind": "kiwi",
+   "name": "Kiwi-Kevin",
+   "short": "Kevin",
+   "color": [
+    150,
+    215,
+    70
+   ]
+  },
+  {
+   "kind": "pineapple",
+   "name": "Ananas-Anton",
+   "short": "Anton",
+   "color": [
+    245,
+    175,
+    40
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Kalle",
+   "color": [
+    200,
+    140,
+    90
+   ]
+  }
+ ],
+ "tail": 1.6,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Anton hat Kevin mit Omas Stimme reingelegt! Heute rächt sich Kevin – auf der Bahn!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Kevin",
+   "text": "Du hast Oma nachgemacht! Betrug!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Anton",
+   "text": "Und du kaufst Pokale mit Omas Geld!"
+  },
+  {
+   "scene": "banner",
+   "label": "START!",
+   "color": [
+    60,
+    170,
+    240
+   ],
+   "text": "Start!"
+  },
+  {
+   "scene": "action",
+   "type": "dash",
+   "actor": 0,
+   "schuss": 0.58,
+   "word": "OHRSTÖPSEL!",
+   "text": "Anton ruft mit Omas Stimme: Kevin, Jacke an! Doch Kevin hat Ohrstöpsel drin – aus Kiwi-Haaren! Punkt für Kevin!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Anton",
+   "loser_expr": "angry",
+   "text": "Hallo? Ich bin's, Oma!"
+  },
+  {
+   "scene": "banner",
+   "label": "HALBZEIT!",
+   "color": [
+    240,
+    160,
+    30
+   ],
+   "text": "Halbzeit!"
+  },
+  {
+   "scene": "action",
+   "type": "ueberholen",
+   "actor": 1,
+   "stopp": 0.44,
+   "word": "RÜCKGABE?!",
+   "word2": "KLEINGEDRUCKT!",
+   "text": "Anton hält ein Schild hoch: Pokal-Rückgabe! Kevin bleibt stehen und liest das Kleingedruckte. Punkt für Anton!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Kevin",
+   "loser_expr": "sad",
+   "show_score": true,
+   "text": "Da steht nur: Reingefallen!"
+  },
+  {
+   "scene": "banner",
+   "label": "ZIELGERADE – FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Eins zu eins! Zielgerade!"
+  },
+  {
+   "scene": "action",
+   "type": "propeller",
+   "actor": 0,
+   "abheben": 0.47,
+   "word": "AUF KALLE!",
+   "text": "Anton ruft wieder: Essen ist fertig! Da brüllt die echte Oma: Anton, wo ist mein Geld? Anton dreht sich wie ein Propeller – und landet auf Kalle!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "text": "KIWI-KEVIN GEWINNT!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "speaker": "Kevin",
+   "text": "Danke, Oma! Der Pokal bleibt in der Familie!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Kalle",
+   "teaser": "coconut",
+   "text": "Mein Pflaster ist ab! Zora, gib meins zurück – morgen im Ring!"
+  },
+  {
+   "scene": "cta",
+   "line1": "WAR DAS DIE",
+   "line2": "ECHTE OMA?",
+   "text": "War das die echte Oma – ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Kevin",
+   "line1": "WAR DAS DIE",
+   "line2": "ECHTE OMA?",
+   "text": "Und wisst ihr noch, wer mich reingelegt hat?"
+  }
+ ],
+ "bounds": [
+  2.35,
+  4.64,
+  6.52,
+  7.52,
+  10.36,
+  10.78,
+  12.88,
+  14.33,
+  17.57,
+  18.61,
+  19.31,
+  20.76,
+  21.66,
+  22.74,
+  24.22,
+  26.62,
+  27.68,
+  28.77,
+  30.12,
+  31.49,
+  32.58,
+  33.68,
+  34.91,
+  36.49,
+  38.24,
+  41.54,
+  43.13,
+  44.1,
+  46.26,
+  47.78,
+  50.33,
+  52.99,
+  54.26
+ ]
+}
