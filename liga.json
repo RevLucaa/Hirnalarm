@@ -369,7 +369,8 @@
    "duell": "Manni vs. Anton – Pokal-Verkauf, Ring (Preisschild 'Sonderangebot' + Stachel-Kopfnuss, Ananas-Pfannkuchen bei 'Kein Umtausch', Finale 'Alles muss raus!' – Anton kopfüber im Ringboden; Kevin hat den Pokal mit Omas Taschengeld gekauft)",
    "sieger": "Manni",
    "datum": "2026-12-13 13:00",
-   "hinweis": "Instagram eingeplant 13.12. 13:00; YouTube wird am 13.12. 09:05 über vidIQ veröffentlicht (Upload-Kontingent; publishAt im Entwurf leer, wird dann gesetzt). vidIQ postId 34b02638-f3c8-41f3-9ef6-b57414800840, YouTube-publicationId 94b39fe6-b486-4b35-9568-fe2aa7198114, Instagram-publicationId 15607880-3827-4957-9418-474da4c85aa0. Video: Release F34, Renderer 1.12.0, ElevenLabs 409 Credits (Kontostand vorher/nachher; Schätzung 827)"
+   "hinweis": "Instagram eingeplant 13.12. 13:00; YouTube am 13.12. 09:06 über vidIQ hochgeladen (Veröffentlichung 13:00; publishAt vorher neu gesetzt, war im Entwurf leer; 1. Versuch rateLimitExceeded, vidIQ-Wiederholung erfolgreich). vidIQ postId 34b02638-f3c8-41f3-9ef6-b57414800840, YouTube-publicationId 94b39fe6-b486-4b35-9568-fe2aa7198114, Instagram-publicationId 15607880-3827-4957-9418-474da4c85aa0. Video: Release F34, Renderer 1.12.0, ElevenLabs 409 Credits (Kontostand vorher/nachher; Schätzung 827)",
+   "youtube": "G_isnGHlmQQ"
   }
  ],
  "naechste": [
