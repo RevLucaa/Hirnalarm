@@ -1,0 +1,240 @@
+{
+ "episode": 36,
+ "seed": 361,
+ "bg_top": [
+  30,
+  70,
+  60
+ ],
+ "mat": [
+  90,
+  150,
+  200
+ ],
+ "fighters": [
+  {
+   "kind": "coconut",
+   "name": "Kokos-Kalle",
+   "short": "Kalle",
+   "color": [
+    200,
+    140,
+    90
+   ],
+   "crack": true
+  },
+  {
+   "kind": "lemon",
+   "name": "Zitronen-Zora",
+   "short": "Zora",
+   "color": [
+    255,
+    235,
+    60
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Gustav",
+   "color": [
+    90,
+    200,
+    150
+   ]
+  }
+ ],
+ "tail": 2.0,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Zora hat Kalles Pflaster seit achtzehn Folgen! Heute ist Zahltag – im Ring!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Kalle",
+   "text": "Mein Riss zieht! Pflaster her!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Zora",
+   "text": "Das ist mein Glücksbringer. Kauf dir ein neues!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 1: DER KÖDER",
+   "color": [
+    255,
+    235,
+    60
+   ],
+   "text": "Runde eins: Der Köder!"
+  },
+  {
+   "scene": "banner",
+   "label": "PFLASTER-KÖDER!",
+   "color": [
+    240,
+    195,
+    150
+   ],
+   "text": "Zora wedelt mit dem Pflaster."
+  },
+  {
+   "scene": "action",
+   "type": "catapult",
+   "actor": 1,
+   "duck": 0.25,
+   "hit": 0.42,
+   "word": "AUS DER HALLE!",
+   "text": "Kalle stürmt los – Zora duckt sich, das Seil schleudert Kalle aus der Halle! Punkt für Zora!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Kalle",
+   "loser_expr": "angry",
+   "text": "Nicht schon wieder das Seil!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 2: KOKOSMILCH",
+   "color": [
+    200,
+    140,
+    90
+   ],
+   "text": "Runde zwei: Kokosmilch!"
+  },
+  {
+   "scene": "action",
+   "type": "throw",
+   "actor": 0,
+   "proj": "cream",
+   "cherry": 5,
+   "word": "KOKOSMILCH!",
+   "text": "Kalle schüttelt sich und spritzt Zora voll. Jetzt ist sie gar nicht mehr sauer! Punkt für Kalle!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Zora",
+   "loser_expr": "happy",
+   "show_score": true,
+   "text": "Hilfe! Ich schmecke nach Urlaub!"
+  },
+  {
+   "scene": "banner",
+   "label": "1:1",
+   "color": [
+    235,
+    225,
+    200
+   ],
+   "text": "Eins zu eins!"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Finale!"
+  },
+  {
+   "scene": "banner",
+   "label": "AUSGERUTSCHT!",
+   "color": [
+    245,
+    240,
+    225
+   ],
+   "shake": true,
+   "text": "Zora will eiern – und rutscht auf der Kokosmilch aus."
+  },
+  {
+   "scene": "action",
+   "type": "bowl",
+   "actor": 0,
+   "hit": 0.55,
+   "word": "STRIKE!",
+   "text": "Kalle rollt hinterher: Strike!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "text": "KOKOS-KALLE GEWINNT!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "speaker": "Zora",
+   "text": "Hier, dein Pflaster. Kurz abgeleckt!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "speaker": "Kalle",
+   "text": "Aua! Das brennt!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Gustav",
+   "teaser": "cucumber",
+   "text": "Rudi, du Schlafmütze! Morgen Elfmeter!"
+  },
+  {
+   "scene": "cta",
+   "line1": "KOKOSMILCH IM RING:",
+   "line2": "ERLAUBT – JA ODER NEIN?",
+   "text": "Ist Kokosmilch im Ring erlaubt – ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Kalle",
+   "line1": "KOKOSMILCH IM RING:",
+   "line2": "ERLAUBT – JA ODER NEIN?",
+   "text": "Und wisst ihr, wie lange ich gewartet hab?"
+  }
+ ],
+ "bounds": [
+  2.7,
+  4.49,
+  5.73,
+  6.99,
+  8.6,
+  9.99,
+  11.1,
+  12.23,
+  14.1,
+  18.53,
+  19.65,
+  21.62,
+  22.76,
+  23.88,
+  26.41,
+  28.24,
+  29.27,
+  30.1,
+  32.08,
+  33.45,
+  34.6,
+  37.91,
+  39.21,
+  40.11,
+  41.66,
+  43.36,
+  44.8,
+  45.58,
+  46.67,
+  48.43,
+  49.65,
+  52.91,
+  54.27
+ ]
+}
