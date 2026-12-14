@@ -378,7 +378,8 @@
    "sieger": "Kevin",
    "datum": "2026-12-14 13:00",
    "arena": "bahn",
-   "hinweis": "Instagram eingeplant 14.12. 13:00; YouTube wird am 14.12. 09:05 über vidIQ hochgeladen (send_later trig_01YCJBhz2pmLRaZBznk5Jhbn). vidIQ postId 6b67722e-7c15-407a-81e2-eb776570afd9, YouTube-publicationId ee852b88-f28f-47e5-b2a5-b3891b57a40a, Instagram-publicationId 0196538f-6f5a-4b74-b0ee-d749b78370f5. Video: Release F35, Renderer 1.12.0, ElevenLabs 479 Credits (Kontostand vorher/nachher; Schätzung 962; Sprechpausen in den Teilen auf 0,18 s gekürzt statt neu zu erzeugen)"
+   "hinweis": "Instagram eingeplant 14.12. 13:00; YouTube am 14.12. 09:06 über vidIQ hochgeladen (Veröffentlichung 13:00; publishAt vorher neu gesetzt, war im Entwurf leer; 1. Versuch rateLimitExceeded, vidIQ-Wiederholung erfolgreich). vidIQ postId 6b67722e-7c15-407a-81e2-eb776570afd9, YouTube-publicationId ee852b88-f28f-47e5-b2a5-b3891b57a40a, Instagram-publicationId 0196538f-6f5a-4b74-b0ee-d749b78370f5. Video: Release F35, Renderer 1.12.0, ElevenLabs 479 Credits (Kontostand vorher/nachher; Schätzung 962; Sprechpausen in den Teilen auf 0,18 s gekürzt statt neu zu erzeugen)",
+   "youtube": "g1RcbJX1pe4"
   }
  ],
  "naechste": [
