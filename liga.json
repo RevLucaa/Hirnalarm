@@ -40,15 +40,15 @@
    "kind": "cucumber",
    "short": "Gustav",
    "siege": 2,
-   "niederlagen": 3,
-   "notiz": "F06 gegen Rudi, F10 gegen Kevin verloren; Gurken-Shuriken; kitzlig; hält Kevins Sieg für Glück -> will Revanche | F17 Revanche gegen Kevin verloren (Gurken-Hammer machte Kevin zum Pfannkuchen, dann Kiwi-Kegeln und Herberts Handtuch). Hält den Handtuch-Wurf für Betrug -> will gegen Herbert/Kevin klagen; immer noch sieglos | Kündigte in F21 an: 'Bernd, morgen beim Elfmeter gewinne ich!' (F22) | F22 ERSTER SIEG: Elfmeter gegen Bernd (Gurken-Riegel: legt sich quer ins Tor und wird lang; Finale per Verbeugungs-Trick). Ist jetzt nicht mehr sieglos | F27 Zuschauer auf der Tribüne: Bernd landete auf ihm; legte Einspruch ein – auch gegen den Handtuch-Wurf (F17). Kommentator Rudi schnarchte, Einspruch abgelehnt | F31 Teaser: 'Rudi, du hast meinen Einspruch verschlafen! Herbert, morgen im Ring!' -> F32 Gustav vs. Herbert Kiwi (Handtuch-Prozess) | F32 Handtuch-Prozess im Ring gegen Herbert Kiwi GEWONNEN (2. Sieg): R1 Gurken-Nudelholz – Herbert trat zur Seite, Gustav rollte in den Ringpfosten ('Der Pfosten ist befangen!'); R2 Gurkenmaske – Herbert schlief vor Entspannung ein; Finale: warf Herbert SELBST ein Handtuch ins Gesicht und schob ihn blind aus dem Ring. 'Urteil: schuldig!' Streitfrage: Ist Gustav jetzt selbst ein Handtuch-Betrüger? Offen: Wen verklagt er als Nächstes? | F36-Teaser: 'Rudi, du Schlafmütze! Morgen Elfmeter!' (F37, Fußball)"
+   "niederlagen": 4,
+   "notiz": "F06 gegen Rudi, F10 gegen Kevin verloren; Gurken-Shuriken; kitzlig; hält Kevins Sieg für Glück -> will Revanche | F17 Revanche gegen Kevin verloren (Gurken-Hammer machte Kevin zum Pfannkuchen, dann Kiwi-Kegeln und Herberts Handtuch). Hält den Handtuch-Wurf für Betrug -> will gegen Herbert/Kevin klagen; immer noch sieglos | Kündigte in F21 an: 'Bernd, morgen beim Elfmeter gewinne ich!' (F22) | F22 ERSTER SIEG: Elfmeter gegen Bernd (Gurken-Riegel: legt sich quer ins Tor und wird lang; Finale per Verbeugungs-Trick). Ist jetzt nicht mehr sieglos | F27 Zuschauer auf der Tribüne: Bernd landete auf ihm; legte Einspruch ein – auch gegen den Handtuch-Wurf (F17). Kommentator Rudi schnarchte, Einspruch abgelehnt | F31 Teaser: 'Rudi, du hast meinen Einspruch verschlafen! Herbert, morgen im Ring!' -> F32 Gustav vs. Herbert Kiwi (Handtuch-Prozess) | F32 Handtuch-Prozess im Ring gegen Herbert Kiwi GEWONNEN (2. Sieg): R1 Gurken-Nudelholz – Herbert trat zur Seite, Gustav rollte in den Ringpfosten ('Der Pfosten ist befangen!'); R2 Gurkenmaske – Herbert schlief vor Entspannung ein; Finale: warf Herbert SELBST ein Handtuch ins Gesicht und schob ihn blind aus dem Ring. 'Urteil: schuldig!' Streitfrage: Ist Gustav jetzt selbst ein Handtuch-Betrüger? Offen: Wen verklagt er als Nächstes? | F36-Teaser: 'Rudi, du Schlafmütze! Morgen Elfmeter!' (F37, Fußball) | F37 Elfmeter gegen Rudi VERLOREN ('Schlaf-Prozess', verklagte Rudi fürs Verschlafen seines Einspruchs): Schuss 1 prallte vom Rindenbauch des schnarchenden Rudi ins Publikum, Herbert fing ihn ('Einspruch! Der Torwart schläft doch!'); Schuss 2 köpfte er Rudi auf die Nase; Finale: stolperte über seine eigene Klageschrift und rollte am Ball vorbei ins eigene Netz. Streitfrage: Darf ein Torwart im Tor schlafen? Offen: 'Und wisst ihr, wen ich jetzt verklage?'"
   },
   "Birken-Baum Rudi": {
    "kind": "birch",
    "short": "Rudi",
-   "siege": 3,
+   "siege": 4,
    "niederlagen": 1,
-   "notiz": "Zuschauer-Idee von @danielmooser3757; Gast-Schiri in F04, erster Sieg in F06 (Blätter nur halb nachgewachsen) | Beschwerte sich in F22: 'Ungeschlagen und nicht in der Tabelle? Emma, morgen im Ring!' (F23) | F23 Ring gegen Emma gewonnen (2:0 ungeschlagen): R1 Emmas Specht-Attacke ('Ich bin doch kein Vogelhaus!'), R2 Krone federt wie ein Trampolin, Finale: schlief im Stehen ein (schnarchte), kippte genau auf Emma. Streitfrage: Hat Rudi wirklich geschlafen? Zora fordert ihn auf der Rennbahn: 'Bäume können gar nicht rennen!' (F24) | F24 ERSTE NIEDERLAGE: Rennen gegen Zora (Wurzeln am Start, Krone als Segel, dann bremste er für ein Eichhörnchen – 'Oh, ein Mieter! Herzlich willkommen!'). Hat jetzt ein Eichhörnchen als Untermieter in der Krone | F30 Kommentator beim Pokal-Finale: 'Eins zu eins! Und ich bin hellwach!' (diesmal kein Schnarchen) | F31 (Staffel-2-Auftakt) Rennen-Revanche gegen Zora GEWONNEN: warf ihr vor, das Eichhörnchen mit Haselnüssen bestochen zu haben ('Mein Mieter zahlt seitdem keine Miete!'); Start: schlug absichtlich Wurzeln und schnalzte los wie ein Gummiband ('Wurzel-Doping' – Zora); Halbzeit: blieb für das Eichhörnchen stehen ('Du hast drei Monate Kündigungsfrist!'); Zielgerade: Eichhörnchen spuckte Zora alle Nüsse vor die Füße, Zora kullerte in die Tribüne. Mieter wohnt jetzt mietfrei. Streitfrage: Hat das Eichhörnchen Zora verraten?"
+   "notiz": "Zuschauer-Idee von @danielmooser3757; Gast-Schiri in F04, erster Sieg in F06 (Blätter nur halb nachgewachsen) | Beschwerte sich in F22: 'Ungeschlagen und nicht in der Tabelle? Emma, morgen im Ring!' (F23) | F23 Ring gegen Emma gewonnen (2:0 ungeschlagen): R1 Emmas Specht-Attacke ('Ich bin doch kein Vogelhaus!'), R2 Krone federt wie ein Trampolin, Finale: schlief im Stehen ein (schnarchte), kippte genau auf Emma. Streitfrage: Hat Rudi wirklich geschlafen? Zora fordert ihn auf der Rennbahn: 'Bäume können gar nicht rennen!' (F24) | F24 ERSTE NIEDERLAGE: Rennen gegen Zora (Wurzeln am Start, Krone als Segel, dann bremste er für ein Eichhörnchen – 'Oh, ein Mieter! Herzlich willkommen!'). Hat jetzt ein Eichhörnchen als Untermieter in der Krone | F30 Kommentator beim Pokal-Finale: 'Eins zu eins! Und ich bin hellwach!' (diesmal kein Schnarchen) | F31 (Staffel-2-Auftakt) Rennen-Revanche gegen Zora GEWONNEN: warf ihr vor, das Eichhörnchen mit Haselnüssen bestochen zu haben ('Mein Mieter zahlt seitdem keine Miete!'); Start: schlug absichtlich Wurzeln und schnalzte los wie ein Gummiband ('Wurzel-Doping' – Zora); Halbzeit: blieb für das Eichhörnchen stehen ('Du hast drei Monate Kündigungsfrist!'); Zielgerade: Eichhörnchen spuckte Zora alle Nüsse vor die Füße, Zora kullerte in die Tribüne. Mieter wohnt jetzt mietfrei. Streitfrage: Hat das Eichhörnchen Zora verraten? | F37 Elfmeter gegen Gustav GEWONNEN – im Schlaf ('Ich hab nicht mal hingeguckt.'): Schnarch-Parade mit dem Rindenbauch, kassierte einen Kopfball auf die Nase ('Mein Eichhörnchen hat Kopfweh!'), Gustav schoss sich selbst ins Netz"
   },
   "Kiwi-Kevin": {
    "kind": "kiwi",
@@ -62,7 +62,7 @@
    "short": "Emma",
    "siege": 2,
    "niederlagen": 4,
-   "notiz": "Debüt F09 (verloren, kopfüber im Ringboden). F13 Revanche gewonnen: heimliche Sahne-Pfütze, Zora rutschte gegen den Ringpfosten. Streitfrage: Ist Sahne im Ring erlaubt? Kündigte an: Kalle wartet im Tor auf Anton | Kündigte in F17 an: 'Zora, morgen Elfmeter – diesmal ohne Sahne. Vielleicht.' (F18) | F18 Elfmeter gegen Zora gewonnen: Ron fand bei der Kontrolle keine Sahne – die Sahne war IM Ball (platzte in Zoras Gesicht). Streitfrage: Ist ein Sahne-Ball erlaubt? Anton fordert sie auf der Rennbahn (F20) und bringt einen 'Sahne-Detektor' mit | F20 Rennen gegen Anton verloren: hatte doch eine geheime Sahnedose dabei (Antons falsches 'Piep' hat sie verraten), rutschte auf der eigenen Sahne aus. Nennt Anton 'gemeiner Pieper' | F23 Ring gegen Rudi verloren (Specht-Attacke traf, Erdbeer-Bombe prallte von Rudis Krone ab, vom umkippenden 'schlafenden' Rudi plattgedrückt). Glaubt nicht, dass Rudi wirklich geschlafen hat ('Ein Baum, der nie verliert? Pah!') | F33 Elfmeter gegen Kalle verloren: hatte Kalles Ball von Anton gekauft ('Drei Erdbeeren!') und mit Sahne gefüllt – die Sahne verrutschte ('Die Sahne ist verrutscht!'); Knicks-Trick traf einmal, im Finale bekam sie ihren eigenen Sahne-Ball per Kopfball ins Gesicht. Offen: Will sie ihre drei Erdbeeren von Anton zurück?"
+   "notiz": "Debüt F09 (verloren, kopfüber im Ringboden). F13 Revanche gewonnen: heimliche Sahne-Pfütze, Zora rutschte gegen den Ringpfosten. Streitfrage: Ist Sahne im Ring erlaubt? Kündigte an: Kalle wartet im Tor auf Anton | Kündigte in F17 an: 'Zora, morgen Elfmeter – diesmal ohne Sahne. Vielleicht.' (F18) | F18 Elfmeter gegen Zora gewonnen: Ron fand bei der Kontrolle keine Sahne – die Sahne war IM Ball (platzte in Zoras Gesicht). Streitfrage: Ist ein Sahne-Ball erlaubt? Anton fordert sie auf der Rennbahn (F20) und bringt einen 'Sahne-Detektor' mit | F20 Rennen gegen Anton verloren: hatte doch eine geheime Sahnedose dabei (Antons falsches 'Piep' hat sie verraten), rutschte auf der eigenen Sahne aus. Nennt Anton 'gemeiner Pieper' | F23 Ring gegen Rudi verloren (Specht-Attacke traf, Erdbeer-Bombe prallte von Rudis Krone ab, vom umkippenden 'schlafenden' Rudi plattgedrückt). Glaubt nicht, dass Rudi wirklich geschlafen hat ('Ein Baum, der nie verliert? Pah!') | F33 Elfmeter gegen Kalle verloren: hatte Kalles Ball von Anton gekauft ('Drei Erdbeeren!') und mit Sahne gefüllt – die Sahne verrutschte ('Die Sahne ist verrutscht!'); Knicks-Trick traf einmal, im Finale bekam sie ihren eigenen Sahne-Ball per Kopfball ins Gesicht. Offen: Will sie ihre drei Erdbeeren von Anton zurück? | F37-Teaser: 'Anton, du schuldest mir drei Erdbeeren! Morgen im Ring!' (F38, Ring)"
   },
   "Prinzessin Belen": {
    "kind": "cat",
@@ -83,7 +83,7 @@
    "short": "Herbert",
    "siege": 0,
    "niederlagen": 1,
-   "notiz": "Kevins Cousin, Zuschauer-Idee von @SvenZapke ('Herbert kiwi', Kommentar unter F07). Stummer Sekundant in F17: warf Gustav das Handtuch ins Gesicht | F32 erster eigener Kampf (Ring) gegen Gustav verloren – sagt nie ein Wort; Anwalt: Cousin Kevin ('Kiwis werfen keine Handtücher!'). Gewann R1 durch Zur-Seite-Treten, schlief bei der Gurkenmaske ein, wurde im Finale mit dem Handtuch-Trick besiegt"
+   "notiz": "Kevins Cousin, Zuschauer-Idee von @SvenZapke ('Herbert kiwi', Kommentar unter F07). Stummer Sekundant in F17: warf Gustav das Handtuch ins Gesicht | F32 erster eigener Kampf (Ring) gegen Gustav verloren – sagt nie ein Wort; Anwalt: Cousin Kevin ('Kiwis werfen keine Handtücher!'). Gewann R1 durch Zur-Seite-Treten, schlief bei der Gurkenmaske ein, wurde im Finale mit dem Handtuch-Trick besiegt | F37 Zuschauer: fing Gustavs Ball nach Rudis Bauch-Abpraller (wieder stumm)"
   }
  },
  "folgen": [
@@ -388,23 +388,19 @@
    "datum": "2026-12-15 13:00",
    "hinweis": "Instagram eingeplant 15.12. 13:00; YouTube am 15.12. 09:06 über vidIQ hochgeladen (Veröffentlichung 13:00; publishAt vorher neu gesetzt, war im Entwurf leer; 1. Versuch rateLimitExceeded, vidIQ-Wiederholung erfolgreich). vidIQ postId d2395e24-e20d-40ac-9435-a77afc34bcc4, YouTube-publicationId 7583486b-8992-4ad2-8620-ccf4c29125ff, Instagram-publicationId dc3cd0b9-9a96-4739-b060-04b88d2a5d96. Video: Release F36, Renderer 1.12.0, ElevenLabs 499 Credits (Kontostand vorher/nachher; Schätzung 1005).",
    "youtube": "3hWdRaXg5Jo"
+  },
+  {
+   "nr": 37,
+   "duell": "Gustav vs. Rudi – Schlaf-Prozess, Fußball/Elfmeter (Rudi schnarcht im Tor, Ball prallt vom Rindenbauch ins Publikum – Herbert fängt; Gustav köpft auf Rudis Nase; Finale: Gustav stolpert über seine Klageschrift und rollt am Ball vorbei ins eigene Netz)",
+   "sieger": "Rudi",
+   "datum": "2026-12-16 13:00",
+   "arena": "fussball",
+   "hinweis": "Instagram eingeplant 16.12. 13:00; YouTube wird am 16.12. um 09:05 über vidIQ veröffentlicht (Upload-Kontingent; Veröffentlichung 13:00). vidIQ postId 667c3c60-08d7-4a82-8976-8ef0538909dc, YouTube-publicationId 5a51ce62-2643-4bd5-b4bc-fba354de245e, Instagram-publicationId e71843ea-9eb3-4542-ac22-52adffc15811. Video: Release F37, ElevenLabs 451 Credits (Kontostand vorher/nachher; Schätzung 912). YouTube noch offen bis 09:05."
   }
  ],
  "naechste": [
   {
-   "duell": "Staffel 2: Gurken-Gustav vs. Birken-Baum Rudi – Gustav verklagt Rudi fürs Verschlafen seines Einspruchs (F27/F31), Disziplin: Fußball/Elfmeter (in F36 angekündigt: 'Rudi, du Schlafmütze! Morgen Elfmeter!')",
-   "kinds": [
-    "cucumber",
-    "birch"
-   ],
-   "folge": 37,
-   "neu": [
-    "Offen aus F32: 'Wisst ihr, wen ich als Nächstes verklage?'",
-    "Ist Gustav selbst ein Handtuch-Betrüger?"
-   ]
-  },
-  {
-   "duell": "Staffel 2: Erdbeer-Emma vs. Ananas-Anton – Emma will ihre drei Erdbeeren zurück (Kalles Ball war gar nicht Antons), Disziplin je nach Vorfolge (Rennen oder Fußball)",
+   "duell": "Staffel 2: Erdbeer-Emma vs. Ananas-Anton – Emma will ihre drei Erdbeeren zurück (Kalles Ball war gar nicht Antons), Disziplin: Ring (in F37 angekündigt: 'Anton, du schuldest mir drei Erdbeeren! Morgen im Ring!')",
    "kinds": [
     "strawberry",
     "pineapple"
@@ -449,6 +445,18 @@
    "neu": [
     "Offen aus F36: Ist Kokosmilch im Ring erlaubt?",
     "Zora ohne Glücksbringer – klappt ihr Eier-Trick noch?"
+   ]
+  },
+  {
+   "duell": "Staffel 2: Gurken-Gustav vs. Kiwi-Kevin – Gustav verklagt als Nächstes Kevin ('haarige Kartoffel'-Fehde seit F10; Cousin Herbert fing in F37 seinen Ball) – Disziplin je nach Vorfolge",
+   "kinds": [
+    "cucumber",
+    "kiwi"
+   ],
+   "folge": 42,
+   "neu": [
+    "Offen aus F37: 'Und wisst ihr, wen ich jetzt verklage?'",
+    "Darf ein Torwart im Tor schlafen?"
    ]
   }
  ],
