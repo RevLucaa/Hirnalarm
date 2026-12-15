@@ -1,0 +1,229 @@
+{
+ "episode": 37,
+ "seed": 371,
+ "arena": "fussball",
+ "bg_top": [
+  30,
+  80,
+  140
+ ],
+ "fighters": [
+  {
+   "kind": "cucumber",
+   "name": "Gurken-Gustav",
+   "short": "Gustav",
+   "color": [
+    90,
+    200,
+    150
+   ]
+  },
+  {
+   "kind": "birch",
+   "name": "Birken-Baum Rudi",
+   "short": "Rudi",
+   "color": [
+    150,
+    230,
+    90
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Emma",
+   "color": [
+    255,
+    90,
+    110
+   ]
+  }
+ ],
+ "tail": 1.8,
+ "segments": [
+  {
+   "scene": "intro",
+   "fan": {
+    "kind": "kiwi",
+    "short": "Herbert",
+    "x": 960,
+    "y": 1000,
+    "sc": 0.55,
+    "expr": "grin"
+   },
+   "text": "Gustav verklagt Rudi! Der Baum hat seinen Einspruch verschlafen. Heute urteilt der Elfmeterpunkt!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Gustav",
+   "text": "Paragraph eins: Wer schläft, verliert!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Rudi",
+   "text": "Hä? Ist schon Morgen?"
+  },
+  {
+   "scene": "banner",
+   "label": "SCHUSS 1: SCHNARCH-PARADE",
+   "color": [
+    150,
+    230,
+    90
+   ],
+   "text": "Schuss eins!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer",
+   "art": "bauch",
+   "actor": 1,
+   "fan": {
+    "kind": "kiwi",
+    "short": "Herbert",
+    "x": 975,
+    "y": 800,
+    "sc": 0.6,
+    "expr": "grin"
+   },
+   "word": "RINDEN-BOING!",
+   "word2": "GEFANGEN!",
+   "kick": 0.24,
+   "hit": 0.47,
+   "fang": 0.69,
+   "text": "Rudi schnarcht im Tor. Der Ball knallt an seinen Rindenbauch und fliegt ins Publikum. Herbert fängt ihn! Punkt für Rudi!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Gustav",
+   "loser_expr": "angry",
+   "text": "Einspruch! Der Torwart schläft doch!"
+  },
+  {
+   "scene": "banner",
+   "label": "SCHUSS 2: WURZELKRAFT",
+   "color": [
+    90,
+    200,
+    150
+   ],
+   "text": "Schuss zwei!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer",
+   "art": "kopf",
+   "actor": 0,
+   "word": "NASE!",
+   "kick": 0.12,
+   "hit": 0.46,
+   "back": 0.68,
+   "text": "Rudi schießt mit voller Wurzelkraft. Gustav köpft zurück – auf Rudis Nase! Punkt für Gustav!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Rudi",
+   "loser_expr": "sad",
+   "show_score": true,
+   "text": "Aua! Mein Eichhörnchen hat Kopfweh!"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Eins zu eins! Finale!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer",
+   "art": "vorbei",
+   "actor": 1,
+   "word": "STOLPER!",
+   "word2": "SELBST-TOR!",
+   "roll": 0.22,
+   "hit": 0.78,
+   "text": "Gustav nimmt Anlauf, stolpert über seine Klageschrift und rollt am Ball vorbei – selbst ins Netz!"
+  },
+  {
+   "scene": "win",
+   "side": 1,
+   "text": "BIRKEN-RUDI GEWINNT!"
+  },
+  {
+   "scene": "win",
+   "side": 1,
+   "speaker": "Rudi",
+   "text": "Ich hab nicht mal hingeguckt."
+  },
+  {
+   "scene": "tease",
+   "speaker": "Emma",
+   "teaser": "pineapple",
+   "fan": {
+    "kind": "strawberry",
+    "short": "Emma",
+    "x": 270,
+    "y": 1010,
+    "sc": 0.55,
+    "expr": "angry"
+   },
+   "text": "Anton, du schuldest mir drei Erdbeeren! Morgen im Ring!"
+  },
+  {
+   "scene": "cta",
+   "line1": "DARF EIN TORWART SCHLAFEN?",
+   "line2": "JA ODER NEIN?",
+   "challenger": "pineapple",
+   "text": "Darf ein Torwart im Tor schlafen? Ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Gustav",
+   "line1": "DARF EIN TORWART SCHLAFEN?",
+   "line2": "JA ODER NEIN?",
+   "challenger": "pineapple",
+   "text": "Und wisst ihr, wen ich jetzt verklage?"
+  }
+ ],
+ "bounds": [
+  1.24,
+  3.37,
+  5.35,
+  6.72,
+  8.57,
+  9.3,
+  10.61,
+  11.8,
+  13.55,
+  16.92,
+  18.15,
+  19.25,
+  20.29,
+  22.08,
+  23.32,
+  25.71,
+  28.5,
+  29.82,
+  30.82,
+  33.05,
+  34.37,
+  35.55,
+  41.37,
+  43.21,
+  45.18,
+  48.12,
+  49.23,
+  51.51,
+  52.69,
+  54.11
+ ]
+}
