@@ -1,19 +1,28 @@
 {
- "stand": "2026-12-14T07:30:41+00:00",
+ "stand": "2026-12-15T09:47:08+00:00",
  "kanal": {
-  "viewCount": "39781",
-  "subscriberCount": "54",
+  "viewCount": "40518",
+  "subscriberCount": "55",
   "hiddenSubscriberCount": false,
-  "videoCount": "35"
+  "videoCount": "36"
  },
  "videos": [
+  {
+   "id": "g1RcbJX1pe4",
+   "titel": "Kiwi vs. Ananas 🥝🍍 Die echte Oma ruft?! #shorts",
+   "veroeffentlicht": "2026-12-14T12:00:08Z",
+   "dauer": "PT59S",
+   "aufrufe": 528,
+   "likes": 4,
+   "kommentare": 0
+  },
   {
    "id": "G_isnGHlmQQ",
    "titel": "Melone vs. Ananas 🍉🍍 Anton hat Mannis Pokal verkauft?! #shorts",
    "veroeffentlicht": "2026-12-13T12:00:12Z",
    "dauer": "PT59S",
-   "aufrufe": 518,
-   "likes": 5,
+   "aufrufe": 747,
+   "likes": 7,
    "kommentare": 0
   },
   {
@@ -21,8 +30,8 @@
    "titel": "Kalle vs. Emma 🥥🍓 Anton hat Kalles Ball verkauft! #shorts",
    "veroeffentlicht": "2026-12-12T12:00:16Z",
    "dauer": "PT59S",
-   "aufrufe": 1099,
-   "likes": 8,
+   "aufrufe": 1105,
+   "likes": 9,
    "kommentare": 0
   },
   {
@@ -30,8 +39,8 @@
    "titel": "Gurke vs. Kiwi 🥒🥝 Gustav verklagt ein Handtuch?! #shorts",
    "veroeffentlicht": "2026-12-11T12:00:35Z",
    "dauer": "PT1M",
-   "aufrufe": 1115,
-   "likes": 20,
+   "aufrufe": 1125,
+   "likes": 22,
    "kommentare": 1
   },
   {
@@ -39,7 +48,7 @@
    "titel": "Birke vs. Zitrone 🌳🍋 Das bestochene Eichhörnchen?! #shorts",
    "veroeffentlicht": "2026-12-10T12:00:37Z",
    "dauer": "PT1M",
-   "aufrufe": 1059,
+   "aufrufe": 1060,
    "likes": 11,
    "kommentare": 0
   },
@@ -66,7 +75,7 @@
    "titel": "Zitrone vs. Melone 🍋🍉 Sonnenbrille gegen Sauer-Blick?! #shorts",
    "veroeffentlicht": "2026-12-07T12:00:31Z",
    "dauer": "PT59S",
-   "aufrufe": 1022,
+   "aufrufe": 1023,
    "likes": 8,
    "kommentare": 1
   },
@@ -318,7 +327,7 @@
    "titel": "Banane vs. Melone 🍌🍉 Wer gewinnt den Kampf? #shorts",
    "veroeffentlicht": "2026-11-16T21:22:29Z",
    "dauer": "PT1M",
-   "aufrufe": 1118,
+   "aufrufe": 1119,
    "likes": 16,
    "kommentare": 0
   }
