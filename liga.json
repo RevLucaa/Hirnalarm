@@ -386,7 +386,8 @@
    "duell": "Kalle vs. Zora – Pflaster-Zahltag, Ring (Pflaster-Köder am Seil – Kalle fliegt aus der Halle, Kokosmilch-Dusche macht Zora mild, Finale: Zora rutscht auf Kokosmilch aus, Kokos-Bowling-Strike; Pflaster zurück, aber abgeleckt)",
    "sieger": "Kalle",
    "datum": "2026-12-15 13:00",
-   "hinweis": "Instagram eingeplant 15.12. 13:00; YouTube wird am 15.12. 09:05 über vidIQ veröffentlicht (Veröffentlichung 13:00). vidIQ postId d2395e24-e20d-40ac-9435-a77afc34bcc4, YouTube-publicationId 7583486b-8992-4ad2-8620-ccf4c29125ff, Instagram-publicationId dc3cd0b9-9a96-4739-b060-04b88d2a5d96. Video: Release F36, Renderer 1.12.0, ElevenLabs 499 Credits (Kontostand vorher/nachher; Schätzung 1005). YouTube noch offen bis 09:05."
+   "hinweis": "Instagram eingeplant 15.12. 13:00; YouTube am 15.12. 09:06 über vidIQ hochgeladen (Veröffentlichung 13:00; publishAt vorher neu gesetzt, war im Entwurf leer; 1. Versuch rateLimitExceeded, vidIQ-Wiederholung erfolgreich). vidIQ postId d2395e24-e20d-40ac-9435-a77afc34bcc4, YouTube-publicationId 7583486b-8992-4ad2-8620-ccf4c29125ff, Instagram-publicationId dc3cd0b9-9a96-4739-b060-04b88d2a5d96. Video: Release F36, Renderer 1.12.0, ElevenLabs 499 Credits (Kontostand vorher/nachher; Schätzung 1005).",
+   "youtube": "3hWdRaXg5Jo"
   }
  ],
  "naechste": [
