@@ -1,0 +1,244 @@
+{
+ "episode": 38,
+ "seed": 381,
+ "bg_top": [
+  120,
+  30,
+  60
+ ],
+ "mat": [
+  70,
+  160,
+  120
+ ],
+ "fighters": [
+  {
+   "kind": "strawberry",
+   "name": "Erdbeer-Emma",
+   "short": "Emma",
+   "color": [
+    255,
+    90,
+    110
+   ]
+  },
+  {
+   "kind": "pineapple",
+   "name": "Ananas-Anton",
+   "short": "Anton",
+   "color": [
+    245,
+    175,
+    40
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Manni",
+   "color": [
+    110,
+    200,
+    80
+   ]
+  }
+ ],
+ "tail": 2.0,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Anton hat Emma einen geklauten Ball verkauft. Für drei Erdbeeren! Heute treibt sie die Schulden ein!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Emma",
+   "text": "Drei Erdbeeren. Sofort!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Anton",
+   "text": "Hab ich gegessen. Waren lecker!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 1: RATENZAHLUNG",
+   "color": [
+    245,
+    175,
+    40
+   ],
+   "text": "Runde eins: Ratenzahlung!"
+  },
+  {
+   "scene": "action",
+   "type": "throw",
+   "actor": 1,
+   "proj": "juice",
+   "word": "ANANAS-RATEN!",
+   "text": "Anton zahlt mit Ananasscheiben – mitten ins Gesicht! Punkt für Anton!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Emma",
+   "loser_expr": "angry",
+   "text": "Ich wollte Erdbeeren, keine Ananas!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 2: OHNE SAHNE",
+   "color": [
+    255,
+    90,
+    110
+   ],
+   "text": "Runde zwei: Emmas neuer Trick, ohne Sahne!"
+  },
+  {
+   "scene": "banner",
+   "label": "GRATIS-ERDBEEREN!",
+   "color": [
+    255,
+    225,
+    120
+   ],
+   "shake": true,
+   "text": "Sie ruft: Gratis-Erdbeeren!"
+  },
+  {
+   "scene": "action",
+   "type": "headbutt",
+   "actor": 0,
+   "word": "KOPFNUSS!",
+   "text": "Anton dreht sich um – Erdbeer-Kopfnuss! Punkt für Emma!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Anton",
+   "loser_expr": "dizzy",
+   "show_score": true,
+   "text": "Gratis gibt's nicht! Weiß doch jeder!"
+  },
+  {
+   "scene": "banner",
+   "label": "1:1",
+   "color": [
+    235,
+    225,
+    200
+   ],
+   "text": "Eins zu eins!"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Finale!"
+  },
+  {
+   "scene": "banner",
+   "label": "RING ZU VERKAUFEN!",
+   "color": [
+    245,
+    175,
+    40
+   ],
+   "shake": true,
+   "text": "Anton hält ein Schild hoch: Ring zu verkaufen!"
+  },
+  {
+   "scene": "action",
+   "type": "post",
+   "actor": 0,
+   "hit": 0.6,
+   "text": "Emma kauft nicht – sie schleudert ihn gegen den Ringpfosten!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "text": "ERDBEER-EMMA GEWINNT!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "speaker": "Anton",
+   "text": "Okay! Hier, drei Erdbeeren."
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "speaker": "Emma",
+   "text": "Die sind ja aus Plastik!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Manni",
+   "teaser": "kiwi",
+   "fan": {
+    "kind": "melon",
+    "short": "Manni",
+    "x": 270,
+    "y": 1010,
+    "sc": 0.55,
+    "expr": "angry"
+   },
+   "text": "Kevin, gib meinen Pokal her! Morgen auf der Rennbahn!"
+  },
+  {
+   "scene": "cta",
+   "line1": "MUSS ANTON",
+   "line2": "NOCHMAL ZAHLEN?",
+   "text": "Muss Anton nochmal zahlen – ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Anton",
+   "line1": "MUSS ANTON",
+   "line2": "NOCHMAL ZAHLEN?",
+   "text": "Und wisst ihr, was ich als Nächstes verkaufe?"
+  }
+ ],
+ "bounds": [
+  2.42,
+  3.86,
+  5.6,
+  6.92,
+  7.92,
+  9.0,
+  10.12,
+  11.25,
+  12.49,
+  15.79,
+  16.88,
+  19.89,
+  20.97,
+  23.27,
+  23.99,
+  25.33,
+  27.69,
+  28.74,
+  30.23,
+  31.47,
+  32.76,
+  33.94,
+  35.61,
+  36.97,
+  40.21,
+  41.99,
+  42.74,
+  44.48,
+  46.34,
+  48.49,
+  50.02,
+  52.91,
+  54.32
+ ]
+}
