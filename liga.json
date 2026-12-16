@@ -395,7 +395,8 @@
    "sieger": "Rudi",
    "datum": "2026-12-16 13:00",
    "arena": "fussball",
-   "hinweis": "Instagram eingeplant 16.12. 13:00; YouTube wird am 16.12. um 09:05 über vidIQ veröffentlicht (Upload-Kontingent; Veröffentlichung 13:00). vidIQ postId 667c3c60-08d7-4a82-8976-8ef0538909dc, YouTube-publicationId 5a51ce62-2643-4bd5-b4bc-fba354de245e, Instagram-publicationId e71843ea-9eb3-4542-ac22-52adffc15811. Video: Release F37, ElevenLabs 451 Credits (Kontostand vorher/nachher; Schätzung 912). YouTube noch offen bis 09:05."
+   "hinweis": "Instagram eingeplant 16.12. 13:00; YouTube am 16.12. 09:06 über vidIQ hochgeladen (Veröffentlichung 13:00; publishAt vorher neu gesetzt, war im Entwurf leer; 1. Versuch rateLimitExceeded, vidIQ-Wiederholung erfolgreich). vidIQ postId 667c3c60-08d7-4a82-8976-8ef0538909dc, YouTube-publicationId 5a51ce62-2643-4bd5-b4bc-fba354de245e, Instagram-publicationId e71843ea-9eb3-4542-ac22-52adffc15811. Video: Release F37, Renderer 1.12.0, ElevenLabs 451 Credits (Kontostand vorher/nachher; Schätzung 912).",
+   "youtube": "fjVKmCDUFE8"
   }
  ],
  "naechste": [
