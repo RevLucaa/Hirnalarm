@@ -1,18 +1,27 @@
 {
- "stand": "2026-12-17T05:10:45+00:00",
+ "stand": "2026-12-17T12:39:18+00:00",
  "kanal": {
   "viewCount": "42289",
-  "subscriberCount": "56",
+  "subscriberCount": "57",
   "hiddenSubscriberCount": false,
-  "videoCount": "38"
+  "videoCount": "39"
  },
  "videos": [
+  {
+   "id": "TMh-bjp49Wg",
+   "titel": "Emma vs. Anton 🍓🍍 Die Erdbeer-Schulden! #shorts",
+   "veroeffentlicht": "2026-12-17T12:00:36Z",
+   "dauer": "PT59S",
+   "aufrufe": 0,
+   "likes": 0,
+   "kommentare": 0
+  },
   {
    "id": "fjVKmCDUFE8",
    "titel": "Gustav vs. Rudi 🥒🌳 Der Schlaf-Prozess beim Elfmeter! #shorts",
    "veroeffentlicht": "2026-12-16T12:00:12Z",
    "dauer": "PT59S",
-   "aufrufe": 644,
+   "aufrufe": 670,
    "likes": 8,
    "kommentare": 0
   },
@@ -21,8 +30,8 @@
    "titel": "Kokos-Kalle vs. Zitronen-Zora 🥥🍋 Pflaster-Zahltag im Ring! #shorts",
    "veroeffentlicht": "2026-12-15T12:00:16Z",
    "dauer": "PT59S",
-   "aufrufe": 857,
-   "likes": 8,
+   "aufrufe": 970,
+   "likes": 9,
    "kommentare": 0
   },
   {
@@ -300,7 +309,7 @@
    "titel": "Baum vs. Gurke 🌳🥒 Rudis erster Kampf! #shorts",
    "veroeffentlicht": "2026-11-19T12:00:08Z",
    "dauer": "PT1M",
-   "aufrufe": 1269,
+   "aufrufe": 1270,
    "likes": 20,
    "kommentare": 2
   },
