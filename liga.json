@@ -403,7 +403,8 @@
    "duell": "Emma vs. Anton – Erdbeer-Schulden, Ring (Ananas-Raten ins Gesicht, Emmas Trick ohne Sahne: 'Gratis-Erdbeeren!' -> Kopfnuss; Finale: 'Ring zu verkaufen!' -> Ringpfosten; Bezahlung in Plastik-Erdbeeren)",
    "sieger": "Emma",
    "datum": "2026-12-17 13:00",
-   "hinweis": "Instagram eingeplant 17.12. 13:00; YouTube wird am 17.12. 09:05 über vidIQ veröffentlicht (send_later, publishAt 13:00). vidIQ postId a061af76-f347-410a-9b18-aa4ceb98abfa, YouTube-publicationId a0d6b939-c48e-40be-a58a-a3b15ca5243c, Instagram-publicationId a061028e-dd51-4432-96c1-bf795d7e990a. Video: Release F38, ElevenLabs 474 Credits (Kontostand vorher/nachher; Schätzung 964). YouTube noch offen"
+   "hinweis": "Instagram eingeplant 17.12. 13:00; YouTube am 17.12. 09:07 über vidIQ hochgeladen (Veröffentlichung 13:00; publishAt vorher neu gesetzt, war im Entwurf leer; 1. Versuch rateLimitExceeded, vidIQ-Wiederholung erfolgreich). vidIQ postId a061af76-f347-410a-9b18-aa4ceb98abfa, YouTube-publicationId a0d6b939-c48e-40be-a58a-a3b15ca5243c, Instagram-publicationId a061028e-dd51-4432-96c1-bf795d7e990a. Video: Release F38, ElevenLabs 474 Credits (Kontostand vorher/nachher; Schätzung 964)",
+   "youtube": "TMh-bjp49Wg"
   }
  ],
  "naechste": [
