@@ -1,0 +1,203 @@
+{
+ "episode": 39,
+ "seed": 391,
+ "arena": "bahn",
+ "bg_top": [
+  120,
+  190,
+  250
+ ],
+ "fighters": [
+  {
+   "kind": "melon",
+   "name": "Melonen-Manni",
+   "short": "Manni",
+   "color": [
+    110,
+    200,
+    80
+   ]
+  },
+  {
+   "kind": "kiwi",
+   "name": "Kiwi-Kevin",
+   "short": "Kevin",
+   "color": [
+    150,
+    215,
+    70
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Kalle",
+   "color": [
+    200,
+    140,
+    90
+   ]
+  }
+ ],
+ "tail": 1.6,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Kevin hat Mannis Pokal gekauft – mit Omas Taschengeld! Heute holt Manni ihn zurück – auf der Bahn!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Manni",
+   "text": "Der Pokal gehört mir. Gib ihn her!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Kevin",
+   "text": "Gekauft ist gekauft! Er läuft sogar mit!"
+  },
+  {
+   "scene": "banner",
+   "label": "START!",
+   "color": [
+    60,
+    170,
+    240
+   ],
+   "text": "Start!"
+  },
+  {
+   "scene": "action",
+   "type": "dash",
+   "actor": 1,
+   "schuss": 0.8,
+   "word": "ZU GEMÜTLICH!",
+   "text": "Ron ruft: Auf die Plätze! Manni setzt sich gemütlich hin. Kevin ist weg! Punkt für Kevin!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Manni",
+   "loser_expr": "angry",
+   "text": "Er hat doch Plätze gesagt!"
+  },
+  {
+   "scene": "banner",
+   "label": "HALBZEIT!",
+   "color": [
+    240,
+    160,
+    30
+   ],
+   "text": "Halbzeit!"
+  },
+  {
+   "scene": "action",
+   "type": "ueberholen",
+   "actor": 0,
+   "stopp": 0.25,
+   "word": "SO SCHÖN!",
+   "word2": "ROLL!",
+   "text": "Kevin bewundert sich im Pokal und bleibt stehen. Manni rollt vorbei! Punkt für Manni!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Kevin",
+   "loser_expr": "grin",
+   "show_score": true,
+   "text": "Ich seh in Gold so gut aus!"
+  },
+  {
+   "scene": "banner",
+   "label": "ZIELGERADE – FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Eins zu eins! Zielgerade!"
+  },
+  {
+   "scene": "action",
+   "type": "propeller",
+   "actor": 0,
+   "abheben": 0.48,
+   "word": "OMAS SCHOSS!",
+   "text": "Kevin dreht schon die Siegerrunde, Pokal überm Kopf! Er dreht sich wie ein Propeller – und fliegt Oma auf den Schoß!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "text": "MELONEN-MANNI GEWINNT!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "speaker": "Manni",
+   "text": "Endlich! Mein Pokal!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "loser_expr": "angry",
+   "text": "Doch Oma behält ihn. Erst will sie ihr Geld zurück!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Kalle",
+   "teaser": "coconut",
+   "text": "Das Geld hat Anton! Und meinen Ball! Morgen im Ring!"
+  },
+  {
+   "scene": "cta",
+   "line1": "WEM GEHÖRT DER",
+   "line2": "POKAL JETZT?",
+   "text": "Wem gehört der Pokal jetzt – Manni oder Oma? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Kevin",
+   "line1": "WEM GEHÖRT DER",
+   "line2": "POKAL JETZT?",
+   "text": "Oma, gib her! Ich hab ihn doch gekauft!"
+  }
+ ],
+ "bounds": [
+  3.24,
+  5.7,
+  7.33,
+  8.36,
+  9.98,
+  11.37,
+  12.23,
+  13.21,
+  14.32,
+  16.32,
+  17.49,
+  18.58,
+  20.49,
+  21.51,
+  23.96,
+  25.46,
+  26.53,
+  29.3,
+  30.55,
+  31.65,
+  34.42,
+  37.75,
+  39.78,
+  40.77,
+  42.23,
+  43.73,
+  45.48,
+  47.1,
+  48.13,
+  49.3,
+  52.29,
+  53.72,
+  55.23
+ ]
+}
