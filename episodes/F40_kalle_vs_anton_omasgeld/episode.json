@@ -1,0 +1,243 @@
+{
+ "episode": 40,
+ "seed": 401,
+ "bg_top": [
+  40,
+  60,
+  130
+ ],
+ "mat": [
+  150,
+  90,
+  200
+ ],
+ "fighters": [
+  {
+   "kind": "coconut",
+   "name": "Kokos-Kalle",
+   "short": "Kalle",
+   "color": [
+    200,
+    140,
+    90
+   ]
+  },
+  {
+   "kind": "pineapple",
+   "name": "Ananas-Anton",
+   "short": "Anton",
+   "color": [
+    245,
+    175,
+    40
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Zora",
+   "color": [
+    255,
+    235,
+    60
+   ]
+  }
+ ],
+ "tail": 1.6,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Anton hat Omas Taschengeld. Und Kalles Ball! Heute holt Kalle sich beides zurück!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Kalle",
+   "text": "Ball her. Und Omas Geld!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Anton",
+   "text": "Welches Geld? Ich bin pleite!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 1: KASSENSTURZ",
+   "color": [
+    200,
+    140,
+    90
+   ],
+   "text": "Runde eins: Kassensturz!"
+  },
+  {
+   "scene": "banner",
+   "label": "KLING! KLIMPER!",
+   "color": [
+    255,
+    215,
+    60
+   ],
+   "shake": true,
+   "text": "Kalle schüttelt Anton. Aus der Krone klimpern Münzen!"
+  },
+  {
+   "scene": "action",
+   "type": "spin",
+   "actor": 1,
+   "word": "STACHEL-WIRBEL!",
+   "text": "Doch Anton kreiselt los – Stachel-Wirbel! Punkt für Anton!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Kalle",
+   "loser_expr": "angry",
+   "text": "Aua! Pleite und stachelig!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 2: HOL IHN DIR!",
+   "color": [
+    245,
+    175,
+    40
+   ],
+   "text": "Runde zwei: Anton hält Kalles Ball hoch: Hol ihn dir!"
+  },
+  {
+   "scene": "action",
+   "type": "clash",
+   "actor": 0,
+   "word": "HARTE NUSS!",
+   "text": "Kalle springt nicht. Kokos-Kopf gegen Ananas-Kopf! Punkt für Kalle!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Anton",
+   "loser_expr": "dizzy",
+   "show_score": true,
+   "text": "Meine Frisur! Die war teuer!"
+  },
+  {
+   "scene": "banner",
+   "label": "1:1",
+   "color": [
+    235,
+    225,
+    200
+   ],
+   "text": "Eins zu eins!"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Finale!"
+  },
+  {
+   "scene": "action",
+   "type": "catapult",
+   "actor": 0,
+   "word": "TSCHÜSS ANTON!",
+   "text": "Anton nimmt Anlauf. Kalle duckt sich. Die Seile schleudern Anton aus der Halle!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "text": "KOKOS-KALLE GEWINNT!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "speaker": "Kalle",
+   "text": "Diesmal fliegt der andere!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "fan": {
+    "kind": "kiwi",
+    "short": "Kevin",
+    "x": 810,
+    "y": 1010,
+    "sc": 0.55,
+    "expr": "grin"
+   },
+   "text": "Omas Geld regnet vom Himmel – in Kevins Mütze!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Zora",
+   "teaser": "banana",
+   "fan": {
+    "kind": "lemon",
+    "short": "Zora",
+    "x": 270,
+    "y": 1010,
+    "sc": 0.55,
+    "expr": "angry"
+   },
+   "text": "Bernd, ich brauch einen Glücksbringer. Deinen Riegel! Morgen beim Elfmeter!"
+  },
+  {
+   "scene": "cta",
+   "line1": "DARF KEVIN DAS",
+   "line2": "GELD BEHALTEN?",
+   "text": "Darf Kevin das Geld behalten – ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Anton",
+   "line1": "DARF KEVIN DAS",
+   "line2": "GELD BEHALTEN?",
+   "text": "Moment. Wer hat jetzt eigentlich Omas Geld?"
+  }
+ ],
+ "bounds": [
+  1.75,
+  2.59,
+  4.9,
+  5.79,
+  7.04,
+  8.27,
+  9.49,
+  10.61,
+  11.65,
+  12.98,
+  14.88,
+  17.6,
+  18.74,
+  19.52,
+  21.29,
+  22.38,
+  23.92,
+  24.78,
+  26.0,
+  27.87,
+  28.99,
+  30.28,
+  31.55,
+  32.84,
+  33.81,
+  34.99,
+  35.92,
+  38.14,
+  39.81,
+  41.59,
+  45.03,
+  47.32,
+  48.33,
+  49.88,
+  52.81,
+  54.09,
+  54.85
+ ]
+}
