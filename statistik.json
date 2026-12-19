@@ -1,18 +1,27 @@
 {
- "stand": "2026-12-19T11:41:22+00:00",
+ "stand": "2026-12-19T16:44:47+00:00",
  "kanal": {
   "viewCount": "44292",
   "subscriberCount": "59",
   "hiddenSubscriberCount": false,
-  "videoCount": "40"
+  "videoCount": "41"
  },
  "videos": [
+  {
+   "id": "NYTdlS8d7xQ",
+   "titel": "Kokosnuss vs. Ananas 🥥🍍 Wo ist Omas Geld?! #shorts",
+   "veroeffentlicht": "2026-12-19T12:00:03Z",
+   "dauer": "PT59S",
+   "aufrufe": 371,
+   "likes": 6,
+   "kommentare": 0
+  },
   {
    "id": "pWX3XtaU_pU",
    "titel": "Melone vs. Kiwi 🍉🥝 Wer kriegt den Pokal?! #shorts",
    "veroeffentlicht": "2026-12-18T12:00:33Z",
    "dauer": "PT59S",
-   "aufrufe": 882,
+   "aufrufe": 879,
    "likes": 7,
    "kommentare": 0
   },
@@ -21,7 +30,7 @@
    "titel": "Emma vs. Anton 🍓🍍 Die Erdbeer-Schulden! #shorts",
    "veroeffentlicht": "2026-12-17T12:00:36Z",
    "dauer": "PT59S",
-   "aufrufe": 979,
+   "aufrufe": 980,
    "likes": 6,
    "kommentare": 0
   },
@@ -30,7 +39,7 @@
    "titel": "Gustav vs. Rudi 🥒🌳 Der Schlaf-Prozess beim Elfmeter! #shorts",
    "veroeffentlicht": "2026-12-16T12:00:12Z",
    "dauer": "PT59S",
-   "aufrufe": 796,
+   "aufrufe": 798,
    "likes": 12,
    "kommentare": 0
   },
