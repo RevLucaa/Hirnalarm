@@ -1,0 +1,218 @@
+{
+ "episode": 41,
+ "seed": 411,
+ "arena": "fussball",
+ "bg_top": [
+  35,
+  85,
+  145
+ ],
+ "fighters": [
+  {
+   "kind": "lemon",
+   "name": "Zitronen-Zora",
+   "short": "Zora",
+   "color": [
+    255,
+    235,
+    60
+   ]
+  },
+  {
+   "kind": "banana",
+   "name": "Bananen-Bernd",
+   "short": "Bernd",
+   "color": [
+    255,
+    215,
+    40
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Gustav",
+   "color": [
+    90,
+    200,
+    150
+   ]
+  }
+ ],
+ "tail": 1.5,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Zora will Bernds Bananen-Riegel. Als Glücksbringer! Heute schießt sie ihn sich – beim Elfmeter!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Zora",
+   "text": "Ohne Glücksbringer bin ich nur sauer. Her damit!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Bernd",
+   "text": "Mein Riegel? Nur über meine Schale!"
+  },
+  {
+   "scene": "banner",
+   "label": "SCHUSS 1: TOR-RIEGEL",
+   "color": [
+    255,
+    215,
+    40
+   ],
+   "text": "Schuss eins!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer",
+   "art": "riegel",
+   "actor": 1,
+   "word": "TOR-RIEGEL!",
+   "word2": "WEG!",
+   "quer": 0.05,
+   "kick": 0.2,
+   "hit": 0.42,
+   "text": "Bernd legt sich quer ins Tor. Der Ball prallt ab und fliegt aus dem Stadion! Punkt für Bernd!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Zora",
+   "loser_expr": "angry",
+   "text": "Ich wollte einen Riegel, keinen Torriegel!"
+  },
+  {
+   "scene": "banner",
+   "label": "SCHUSS 2: EIER-BALL",
+   "color": [
+    255,
+    235,
+    60
+   ],
+   "text": "Schuss zwei!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer2",
+   "art": "eiern",
+   "actor": 0,
+   "word": "EIER-BALL!",
+   "kick": 0.12,
+   "hit": 0.87,
+   "text": "Zora eiert an, der Ball eiert mit. Bernd springt links, rechts, links. Drin!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "show_score": true,
+   "loser_expr": "dizzy",
+   "text": "Punkt für Zora!"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Eins zu eins! Finale!"
+  },
+  {
+   "scene": "action",
+   "type": "elfer",
+   "art": "selbst",
+   "actor": 0,
+   "word": "ZITRONEN-KANONE!",
+   "kick": 0.5,
+   "hit": 0.9,
+   "text": "Zora zeigt in die Ecke: Da liegt ein Riegel! Bernd hechtet hin. Zora rollt sich selbst ins Tor!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "text": "ZITRONEN-ZORA GEWINNT!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "speaker": "Bernd",
+   "text": "Das ist MEIN Trick!"
+  },
+  {
+   "scene": "tease",
+   "teaser": "cucumber",
+   "text": "Bernd rückt den Riegel raus. Das ist Gustavs Gurke!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Gustav",
+   "teaser": "kiwi",
+   "fan": {
+    "kind": "cucumber",
+    "short": "Gustav",
+    "x": 270,
+    "y": 1010,
+    "sc": 0.55,
+    "expr": "angry"
+   },
+   "text": "Mein Gurken-Riegel! Bernd, du kriegst Post vom Anwalt. Kevin, morgen im Ring!"
+  },
+  {
+   "scene": "cta",
+   "line1": "ZORAS RIEGEL-TRICK:",
+   "line2": "BETRUG? JA ODER NEIN?",
+   "challenger": "kiwi",
+   "text": "War Zoras Riegel-Trick Betrug? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Bernd",
+   "line1": "ZORAS RIEGEL-TRICK:",
+   "line2": "BETRUG? JA ODER NEIN?",
+   "challenger": "kiwi",
+   "text": "Moment. Wer klaut eigentlich ständig meine Riegel?"
+  }
+ ],
+ "bounds": [
+  1.83,
+  2.91,
+  5.27,
+  7.81,
+  8.72,
+  9.77,
+  11.52,
+  12.74,
+  14.52,
+  17.08,
+  18.18,
+  21.52,
+  22.68,
+  25.05,
+  27.36,
+  28.06,
+  29.32,
+  30.68,
+  31.84,
+  33.25,
+  34.38,
+  35.51,
+  37.27,
+  39.35,
+  40.96,
+  42.6,
+  44.24,
+  45.68,
+  47.87,
+  49.66,
+  51.84,
+  53.15,
+  54.05
+ ]
+}
