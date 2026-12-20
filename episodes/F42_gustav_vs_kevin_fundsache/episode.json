@@ -1,0 +1,235 @@
+{
+ "episode": 42,
+ "seed": 421,
+ "bg_top": [
+  30,
+  70,
+  60
+ ],
+ "mat": [
+  70,
+  110,
+  190
+ ],
+ "fighters": [
+  {
+   "kind": "cucumber",
+   "name": "Gurken-Gustav",
+   "short": "Gustav",
+   "color": [
+    90,
+    200,
+    150
+   ]
+  },
+  {
+   "kind": "kiwi",
+   "name": "Kiwi-Kevin",
+   "short": "Kevin",
+   "color": [
+    150,
+    215,
+    70
+   ]
+  }
+ ],
+ "nebenrollen": [
+  {
+   "short": "Anton",
+   "color": [
+    245,
+    175,
+    40
+   ]
+  }
+ ],
+ "tail": 1.5,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Fundsache! Sagt Gustav. Kevin hat Omas Geld in der Mütze – heute klagt Gustav es ein. Im Ring!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Gustav",
+   "text": "Paragraph zwei: Fundsachen gehören der Gurke. Mütze her!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Kevin",
+   "text": "Das Geld gehört Oma! Die Mütze gehört mir!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 1: BEWEISAUFNAHME",
+   "color": [
+    90,
+    200,
+    150
+   ],
+   "text": "Runde eins: Beweisaufnahme!"
+  },
+  {
+   "scene": "action",
+   "type": "kitzeln",
+   "actor": 1,
+   "hit": 0.72,
+   "word": "HIHIHI!",
+   "word2": "PLUMPS!",
+   "text": "Kevin zupft sich ein Haar und kitzelt Gustav am Bauch. Punkt für Kevin!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Gustav",
+   "loser_expr": "grin",
+   "text": "[laugh] Einspruch! Kitzeln steht nicht im Gesetz!"
+  },
+  {
+   "scene": "banner",
+   "label": "RUNDE 2: URTEILSSPRUCH",
+   "color": [
+    150,
+    215,
+    70
+   ],
+   "text": "Runde zwei: Urteilsspruch!"
+  },
+  {
+   "scene": "action",
+   "type": "slam",
+   "actor": 0,
+   "jump0": 0.15,
+   "hit": 0.5,
+   "text": "Gustav fällt wie ein Richterhammer – der Länge nach auf Kevin! Punkt für Gustav!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Kevin",
+   "loser_expr": "dizzy",
+   "show_score": true,
+   "text": "Autsch! Ich bin plattgeklagt!"
+  },
+  {
+   "scene": "banner",
+   "label": "1:1",
+   "color": [
+    235,
+    225,
+    200
+   ],
+   "text": "Eins zu eins!"
+  },
+  {
+   "scene": "banner",
+   "label": "FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Finale!"
+  },
+  {
+   "scene": "action",
+   "type": "schwindel",
+   "actor": 1,
+   "hit": 0.9,
+   "word": "GRÜN IM GESICHT!",
+   "word2": "PLUMPS!",
+   "text": "Kevin rennt Kreise um Gustav. Gustav wird grün im Gesicht. Moment – der ist ja immer grün! Plumps!"
+  },
+  {
+   "scene": "win",
+   "side": 1,
+   "text": "KIWI-KEVIN GEWINNT!"
+  },
+  {
+   "scene": "win",
+   "side": 1,
+   "speaker": "Kevin",
+   "text": "Die Verhandlung ist geschlossen!"
+  },
+  {
+   "scene": "win",
+   "side": 1,
+   "fan": {
+    "kind": "melon",
+    "short": "Manni",
+    "x": 810,
+    "y": 1010,
+    "sc": 0.55,
+    "expr": "grin"
+   },
+   "text": "Omas Münzen kullern zu Manni!"
+  },
+  {
+   "scene": "tease",
+   "speaker": "Anton",
+   "teaser": "birch",
+   "fan": {
+    "kind": "pineapple",
+    "short": "Anton",
+    "x": 270,
+    "y": 1010,
+    "sc": 0.55,
+    "expr": "grin"
+   },
+   "text": "Rudi, ich verkauf dich. Morgen auf der Rennbahn!"
+  },
+  {
+   "scene": "cta",
+   "line1": "WAR DER KITZEL-",
+   "line2": "TRICK ERLAUBT?",
+   "text": "War Kevins Kitzel-Trick erlaubt – ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Gustav",
+   "line1": "WAR DER KITZEL-",
+   "line2": "TRICK ERLAUBT?",
+   "text": "Und das Geld? Für mich ist das immer noch eine…"
+  }
+ ],
+ "bounds": [
+  0.93,
+  1.81,
+  5.26,
+  6.01,
+  7.13,
+  8.84,
+  9.67,
+  11.33,
+  12.98,
+  13.85,
+  15.16,
+  18.1,
+  19.25,
+  20.95,
+  22.82,
+  23.89,
+  24.87,
+  28.51,
+  29.72,
+  30.27,
+  32.39,
+  33.79,
+  34.9,
+  36.88,
+  38.71,
+  40.22,
+  40.55,
+  42.23,
+  44.33,
+  46.36,
+  47.96,
+  49.49,
+  52.67,
+  53.95,
+  55.02
+ ]
+}
