@@ -1,23 +1,47 @@
 {
   "hinweis": "Einstellungen für den Trend-Radar (tools/trend_radar.py, Action trend-radar.yml). Suchbegriffe pro Kanal hier anpassen.",
   "tage": 3,
-  "top": 12,
-  "chart_regionen": ["DE", "US"],
+  "top": 10,
+  "chart_regionen": [
+    "DE",
+    "US"
+  ],
   "kanaele": {
     "hirnalarm": {
       "region": "DE",
       "sprache": "de",
-      "suchbegriffe": ["brainrot deutsch", "obst kampf", "frucht battle", "italian brainrot", "animation lustig", "wer gewinnt"]
+      "suchbegriffe": [
+        "brainrot deutsch",
+        "obst kampf",
+        "frucht battle",
+        "italian brainrot deutsch",
+        "animation lustig deutsch",
+        "wer gewinnt deutsch"
+      ]
     },
     "klartech": {
       "region": "DE",
       "sprache": "de",
-      "suchbegriffe": ["handy trick", "iphone trick", "android tipps", "technik tipps", "whatsapp trick", "ki tool"]
+      "suchbegriffe": [
+        "handy trick",
+        "iphone trick",
+        "android tipps",
+        "technik tipps",
+        "whatsapp trick",
+        "ki tool"
+      ]
     },
     "gruselgeschichten": {
       "region": "DE",
       "sprache": "de",
-      "suchbegriffe": ["gruselgeschichte", "horror geschichte", "creepypasta deutsch", "gruselig wahre geschichte", "unheimlich"]
+      "suchbegriffe": [
+        "gruselgeschichte",
+        "horror geschichte",
+        "creepypasta deutsch",
+        "gruselig wahre geschichte",
+        "unheimlich"
+      ]
     }
-  }
+  },
+  "top_international": 6
 }

@@ -85,8 +85,22 @@ def details(ids):
             "abonnenten": abo,
             "pro_stunde": round(aufrufe / stunden),
             "ausreisser": round(aufrufe / max(abo, 100), 1) if abo is not None else None,
+            "deutsch": ist_deutsch(v["snippet"]),
         })
     return ergebnis
+
+
+DE_WOERTER = set("der die das und nicht ist ein eine mit auf für dich du wenn wer wie was nie niemals mama papa schule handy"
+                 " geschichte gruselig unheimlich wieder einfach sofort deutsch kein keine immer".split())
+
+
+def ist_deutsch(sn):
+    sprache = (sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "").lower()
+    if sprache:
+        return sprache.startswith("de")
+    titel = sn.get("title", "").lower()
+    worte = set(re.findall(r"[a-zäöüß]+", titel))
+    return bool(re.search(r"[äöüß]", titel)) or len(worte & DE_WOERTER) >= 2
 
 
 def suche(begriff, tage, region, sprache):
@@ -128,8 +142,10 @@ def main():
             ids += suche(begriff, tage, k.get("region", "DE"), k.get("sprache", "de"))
         videos = {v["id"]: v for v in details(list(dict.fromkeys(ids)))}.values()
         videos = sorted(videos, key=hype_score, reverse=True)
-        top = videos[:cfg.get("top", 12)]
-        bericht["kanaele"][name] = {"suchbegriffe": k["suchbegriffe"], "hype": top, "trend_woerter": woerter(videos[:30])}
+        de = [v for v in videos if v["deutsch"]][:cfg.get("top", 10)]
+        welt = [v for v in videos if not v["deutsch"]][:cfg.get("top_international", 6)]
+        bericht["kanaele"][name] = {"suchbegriffe": k["suchbegriffe"], "hype": de, "international": welt,
+                                    "trend_woerter": woerter(de or videos[:30])}
 
     # Allgemeine Charts (kostet je 1 Einheit): was in DE und den USA gerade an Shorts beliebt ist
     for region in cfg.get("chart_regionen", ["DE", "US"]):
@@ -160,12 +176,17 @@ def markdown(b, tage):
         z += [f"## {name.capitalize()}", "", "Suchbegriffe: " + ", ".join(k["suchbegriffe"]), ""]
         if k["trend_woerter"]:
             z += ["Häufige Wörter in Hype-Titeln: **" + ", ".join(k["trend_woerter"]) + "**", ""]
-        z += ["| # | Titel | Kanal | Aufrufe | pro Std. | Ausreißer | Alter |", "|---|---|---|---|---|---|---|"]
-        for i, v in enumerate(k["hype"], 1):
-            t = v["titel"].replace("|", "/")[:70]
-            aus = f"{v['ausreisser']}×" if v["ausreisser"] is not None else "–"
-            z.append(f"| {i} | [{t}]({v['url']}) | {v['kanal'][:24]} | {zahl(v['aufrufe'])} | {zahl(v['pro_stunde'])} | {aus} | {v['alter_h']} h |")
-        z.append("")
+        for titel, liste in (("Deutschsprachig", k["hype"]), ("International (Format-Ideen, kommt oft später nach DE)", k["international"])):
+            z += [f"**{titel}**", ""]
+            if not liste:
+                z += ["_keine Treffer_", ""]
+                continue
+            z += ["| # | Titel | Kanal | Aufrufe | pro Std. | Ausreißer | Alter |", "|---|---|---|---|---|---|---|"]
+            for i, v in enumerate(liste, 1):
+                t = v["titel"].replace("|", "/")[:70]
+                aus = f"{v['ausreisser']}×" if v["ausreisser"] is not None else "–"
+                z.append(f"| {i} | [{t}]({v['url']}) | {v['kanal'][:24]} | {zahl(v['aufrufe'])} | {zahl(v['pro_stunde'])} | {aus} | {v['alter_h']} h |")
+            z.append("")
     for region, liste in b.get("charts", {}).items():
         z += [f"## Allgemeine Shorts-Charts {region}", "", "| Titel | Kanal | Aufrufe | pro Std. |", "|---|---|---|---|"]
         for v in liste:
