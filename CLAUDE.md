@@ -31,6 +31,7 @@ Festgelegt von Luca (20.11.2026). Steht irgendwo unten etwas anderes, gilt diese
 - `render/aktionen.py` – Aktionen (Schlag, Wurf, Rennen …), `render/kulissen.py` – Hintergründe/Arenen (neue Arenen hier), `render/__init__.py` – `VERSION`
 - `tools/bildtest.py` + `tests/referenz/` – Bild-Test gegen Referenzbilder (läuft in „Prüfen“)
 - `tools/pruefen.py` – prüft Episoden + Liga; **vor jedem Push ausführen**, muss „0 Fehler“ melden
+- `tools/qualitaet.py` – Qualitäts-Prüfer (Hook, Neueinsteiger-Regel, Länge, Titel-Formel, Ähnlichkeit) – vor den Stimmen, siehe Schritt 2b
 - Übersicht für Menschen: `README.md`
 
 ## Ablauf pro Lauf (bereitet die 2 Videos für MORGEN vor)
@@ -42,6 +43,18 @@ Festgelegt von Luca (20.11.2026). Steht irgendwo unten etwas anderes, gilt diese
    Aufbau: Hook → Vorstellung Gegner → 2–3 Runden (`Runde eins: X!`) mit „Punkt für …!“ und Zwischenstand → `Finale!` → `NAME GEWINNT!` → Story-Teaser → „Schreib's in die Kommentare!“.
    Jede Folge braucht eine eigene Story und andere Aktionen/Gags (YouTube „inauthentic content“ – keine Kopien!). Bilanz/Storyline aus `liga.json` weiterführen.
    Tags erlaubt: `[excited]` am Anfang, `[laughs]`, `[dramatic]` vor Finale, `[shouting]` beim Sieger.
+   **Neueinsteiger-Regel (Luca, 20.12.2026):** Die meisten Zuschauer sehen Hirnalarm zum ersten Mal. Jede Folge muss in den ersten 3 Sekunden
+   **ohne Vorwissen** verständlich sein: Wer kämpft gegen wen, und worum geht es sichtbar? Storyline aus früheren Folgen nur als Bonus weiter hinten –
+   nie im Hook und nie im Titel (Daten: Folgen mit „Omas Geld“, „Pokal verkauft“, „die echte Oma“ liefen am schlechtesten).
+   **Schlussfrage = einfache Abstimmung** mit zwei Optionen, die jeder beantworten kann: „Banane oder Kokosnuss? 🍌🥥 Schreib's in die Kommentare!“
+   **Titel-Formel** (nach den Top-Folgen): `Obst vs. Obst <2 Emojis> <sichtbarer Einsatz>! #shorts`, max. 70 Zeichen, z. B.
+   „Zitrone vs. Kokosnuss 🍋🥥 Der Schwindel-Trick im Ring! #shorts“ – keine Namen/Ereignisse, die man nur mit Vorwissen versteht.
+2b. **Qualitäts-Prüfer – vor den Stimmen, damit keine ElevenLabs-Credits verschwendet werden:**
+   (1) `python3 tools/qualitaet.py episodes/FNN_slug --titel "<Titel>"` (bei Kurz-Folgen zusätzlich `--kurz`) → muss **BESTANDEN** melden.
+   (2) **Unabhängiger Prüfer-Durchlauf:** einen Subagenten starten, der nur `skript.txt` und den Titel bekommt (keine Liga, keine Vorfolgen) und als
+   Neueinsteiger beantwortet: Verstehe ich in 3 s, wer gegen wen und warum? Ist es lustig, gibt es einen klaren Gag? Ist die Schlussfrage ohne Vorwissen
+   beantwortbar? Ist der Titel klar und neugierig machend? Ergebnis BESTANDEN/DURCHGEFALLEN mit Gründen.
+   Bei DURCHGEFALLEN überarbeiten und erneut prüfen (max. 2 Runden). Danach immer noch durchgefallen → Folge nicht produzieren, Luca melden.
 3. **Stimmen** (ElevenLabs): `python3 tools/stimme_bauen.py bloecke episodes/FNN_slug` → Liste der Sprecher-Blöcke mit voice_id und Credits
    (Exit 1 über 2.000 → Skript kürzen). Pro Block **genau einmal** `creative_generate_speech` (`model_id=eleven_v4`, voice_id aus der Liste,
    `generations_count=1`, `flow_id=hMLY5a8Lk2A1cOWhQmuf`; alle Blöcke einer Folge parallel starten). Dann `creative_get_generations` → `full_res_url`
@@ -77,7 +90,12 @@ Festgelegt von Luca (20.11.2026). Steht irgendwo unten etwas anderes, gilt diese
    Dann `vidiq_social_post_publish` (alle Ziele). Mit `vidiq_social_post_status` (kostenlos) prüfen, dass YouTube und Instagram `scheduled` sind und die Uhrzeit stimmt.
    Hirnalarm-TikTok („BrainrotLab“) ist noch nicht mit vidIQ verbunden – sobald es in `vidiq_social_account_list` auftaucht, ebenfalls als Ziel aufnehmen
    (privacyLevel PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true, isAiGenerated false).
-9. `liga.json` aktualisieren (Bilanz, `folgen` inkl. YouTube-ID, `naechste` um 2 kürzen und neue Duelle hinten anhängen – dabei den **Trend-Radar** lesen (`git show FETCH_HEAD:trends/aktuell.md` nach `git fetch -q origin daten`, Abschnitt „Hirnalarm“) und passende Hype-Formate, Hooks oder Titel-Muster aufgreifen, nie Inhalte kopieren; gern Kommentarwünsche aus `kommentare.json` (Branch `daten`) und offene Issues mit Label `idee`/`zuschauerwunsch` aufgreifen – vorher `git pull`).
+9. **48-Stunden-Kontrolle:** in `statistik.json` (Branch `daten`) alle Folgen, die 2–7 Tage alt sind, mit dem Median aller Folgen vergleichen.
+   Liegt eine Folge über 150 % oder unter 70 % des Medians: in `liga.json` → `lernen` (Liste, ggf. anlegen) eintragen:
+   `{"folge": NN, "aufrufe": X, "median": M, "vermutung": "<warum – Hook, Titel, Thema, Länge, Format>"}` (keine Folge doppelt).
+   Die letzten 10 `lernen`-Einträge bei jedem neuen Skript und Titel berücksichtigen.
+   Dann `liga.json` aktualisieren (Bilanz, `folgen` inkl. YouTube-ID, `naechste` um 2 kürzen und neue Duelle hinten anhängen – dabei den **Trend-Radar** lesen (`git show FETCH_HEAD:trends/aktuell.md` nach `git fetch -q origin daten`, Abschnitt „Hirnalarm“) und passende Hype-Formate, Hooks oder Titel-Muster aufgreifen, nie Inhalte kopieren. **Trend-Vorrang:** Steht dort ein deutschsprachiges Short mit
+   Ausreißer-Faktor ≥ 50×, dessen Format zu Hirnalarm passt, kommt eine passende Folge bzw. ein Trend-Special **an den Anfang** von `naechste`; gern Kommentarwünsche aus `kommentare.json` (Branch `daten`) und offene Issues mit Label `idee`/`zuschauerwunsch` aufgreifen – vorher `git pull`).
    `liga.json` committen und pushen (`git -c push.negotiate=true push`); die Action „Prüfen“ muss grün sein.
 10. Kurze Zusammenfassung an Luca: Titel, Uhrzeiten, YouTube-Links, verbrauchte ElevenLabs-Credits.
 
@@ -99,6 +117,25 @@ Ursprüngliche Planung:
 Sport-Skript: Hook → Grund für das Duell → 2–3 Abschnitte (Rennen: `Start!`, `Halbzeit!`, `Zielgerade!`; Fußball: `Schuss eins!` …) statt Runden → `NAME GEWINNT!` → Cliffhanger → Frage.
 Jede Episode, die außerhalb dieses Ablaufs entsteht, ebenfalls in `liga.json` → `folgen` eintragen (Nummer `S<n>`).
 
+## Trend-Specials (Wunsch von Luca, 20.12.2026)
+Neben den Obst-Duellen laufen **Trend-Specials**: andere kurze Geschichten im gleichen 2D-Brainrot-Stil, die gerade im Trend sind.
+- **Wann:** montags, mittwochs und freitags ersetzt ein Trend-Special die Sport-Folge (Ring-Folge bleibt täglich). Nummer `S<n>`, Eintrag in `liga.json` → `folgen`.
+  Gilt zusätzlich zur Sportarten-Regel unten; für Specials gilt die Einschränkung auf `themen_pool` nicht.
+- **Was:** ein Format aus dem Trend-Radar (Abschnitt „Hirnalarm“, deutschsprachig und international), z. B. „X versucht, Y zu verstecken“, Ranglisten,
+  Verwandlungen, Reaktions-Memes, „Wer gewinnt?“-Fragen, kleine Alltags-Sketche. **Nur das Format übernehmen**, Story und Gags selbst schreiben.
+- **Figuren:** die eigenen Obst-Liga-Figuren oder neue eigene Figuren in `render/figuren.py`. **Keine fremden Figuren, Marken oder Spiele**
+  (keine Italian-Brainrot-Figuren, kein Minecraft/Roblox, keine Anime-/Cartoon-Charaktere, keine echten Personen) – auch nicht nachgezeichnet.
+- **Umsetzung:** neue Kulissen/Aktionen in `render/kulissen.py`/`render/aktionen.py` erlaubt (Regeln unter „Renderer ändern“: VERSION, CHANGELOG, Bildtest,
+  Cloud-Test). Schafft der Renderer das Format in diesem Lauf nicht sauber: stattdessen die normale Sport-Folge produzieren und das Format als Aufgabe
+  in `liga.json` → `trend_ideen` notieren.
+- Qualitäts-Prüfer (Schritt 2b), Neueinsteiger-Regel, Länge, ElevenLabs-Grenze und alle Grundregeln gelten genauso. Titel: klares Thema + 2 Emojis + `#shorts`.
+- In der 48-Stunden-Kontrolle Specials getrennt betrachten; nach 2 Wochen Ergebnis (Specials vs. Duelle) an Luca melden.
+
+## Längen-Test (22.–28.12.2026)
+In dieser Woche ist die **17:30-Folge eine Kurz-Folge**: Skript 450–550 Zeichen (≈ 30–40 s), Qualitäts-Prüfer mit `--kurz`, zusammenfügen mit
+`python3 tools/stimme_bauen.py zusammenfuegen episodes/FNN_slug --ohne-tempo`, `tail` so, dass die Gesamtlänge 32–42 s beträgt. In `liga.json` → `folgen`
+das Feld `"laenge": "kurz"` setzen. Am 30.12. die Aufrufe nach 48 h von kurz vs. lang vergleichen und Luca das Ergebnis melden – danach gilt wieder Schritt 4, bis Luca entscheidet.
+
 ## Staffel 1 – Der Obst-Liga-Pokal (Plan von Luca, 20.11.2026)
 Der Bogen bis F30 steht in `liga.json` → `staffel_1` (Punkte, Halbfinale F27–28, Finale F30). Jede neue Folge und jeder neue Eintrag in `naechste`
 muss in diesen Bogen passen. **Qualitätsmaßstab ist F11** (`episodes/F11_ananas_vs_melone_titelkampf/skript.txt`): Konflikt im ersten Satz,
@@ -106,11 +143,11 @@ kurze Figurensätze, ein Schummel-/Story-Gag, konkrete Streitfrage, Loop-Ende �
 
 ## Hook und Drama (gilt für jede Folge, ab F10)
 - **Erster Satz = Konflikt, mitten drin**, keine Vorstellung: „Kalle hat Mannis Gürtel geklaut. Heute holt er ihn zurück!“ statt „Neu in der Obst-Liga: …“. Grund des Duells kommt aus der Storyline (Revanche, Verrat, Schummelei).
-- Folgenübergreifendes Drama: jede Folge greift ein offenes Ereignis der Vorfolgen auf und legt ein neues an (in `liga.json` → Charakter-`notiz` festhalten).
+- Folgenübergreifendes Drama (geändert 20.12.2026): eine Folge **darf** ein offenes Ereignis der Vorfolgen aufgreifen und ein neues anlegen (in `liga.json` → Charakter-`notiz` festhalten) – aber nur als Bonus nach dem Hook; die Neueinsteiger-Regel (Schritt 2) geht vor.
 - **Loop-Ende:** Der letzte gesprochene Satz endet so, dass er nahtlos in den ersten Satz der Folge übergeht (z. B. Ende: „Wisst ihr, was ich jetzt mache?“ → Anfang: „Skandal! Kalle hat Mannis Gürtel geklaut!“). Kurzer `tail` (≈ 1–2 s), damit der Übergang sitzt.
 - **Erstes Bild = Action:** In den ersten 0,5 s ist schon etwas los (Figur mitten in der Bewegung, Schlag, Grimasse) – kein ruhiges Standbild.
 - Mundbewegung, Namensschild, Publikum und Soundeffekte macht der Renderer automatisch, sobald Segmente ein `speaker`-Feld haben.
-- Schluss: statt allgemein „Wer soll als Nächstes …?“ eine **konkrete Streitfrage**, die man nur im Kommentar beantworten kann (z. B. „Hat Anton geschummelt – ja oder nein?“). Die Frage im Video sprechen und als Text einblenden.
+- Schluss (geändert 20.12.2026): eine **einfache Abstimmung mit zwei Optionen**, die jeder ohne Vorwissen beantworten kann (z. B. „Banane oder Kokosnuss? 🍌🥥“, „Hat Anton geschummelt – ja oder nein?“). Die Frage im Video sprechen und als Text einblenden.
 
 ## Kostenlose Daten statt vidIQ-Credits
 vidIQ-Credits sind knapp (150/Monat). Hochladen, Entwurf, Einplanen, `social_post_list` und `social_post_status` kosten 0 Credits und bleiben erlaubt.
