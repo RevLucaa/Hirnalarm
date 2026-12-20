@@ -109,6 +109,13 @@ def main():
         st = statistik(cid)
         if st:
             json.dump(st, open(os.path.join(ordner, "statistik.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            verlauf = os.path.join(ordner, "verlauf.csv")
+            neu = not os.path.exists(verlauf)
+            with open(verlauf, "a", encoding="utf-8") as fh:
+                if neu:
+                    fh.write("zeit,abonnenten,aufrufe,videos\n")
+                k = st["kanal"]
+                fh.write(f"{JETZT.isoformat(timespec='minutes')},{k.get('subscriberCount', 0)},{k.get('viewCount', 0)},{k.get('videoCount', 0)}\n")
         th = kommentare(cid)
         json.dump(th, open(os.path.join(ordner, "kommentare.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         of = offen(th, cid)

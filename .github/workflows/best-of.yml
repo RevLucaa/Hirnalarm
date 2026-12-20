@@ -1,0 +1,60 @@
+name: Best of der Woche
+
+# Jeden Sonntag: die letzten 7 Folgen zu einem langen „Best of“-Video schneiden (bringt Watchtime und Abonnenten).
+# Steht posten.json auf "api": direkt auf YouTube hochladen, geplant für Sonntag 18:00 (Europe/Berlin).
+# Sonst: das Video als Release „bestof-kwNN“ ablegen – Luca kann es mit einem Klick in YouTube Studio hochladen.
+on:
+  schedule:
+    - cron: "13 7 * * 0"
+  workflow_dispatch:
+    inputs:
+      hochladen:
+        description: "Auch hochladen, wenn posten.json nicht auf api steht (privat, zum Testen)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  bestof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          ref: daten
+          path: daten-zweig
+      - name: Werkzeuge
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q google-api-python-client google-auth google-auth-httplib2
+      - name: Best of schneiden
+        env:
+          DATEN_DIR: daten-zweig
+        run: python3 tools/best_of_woche.py
+      - name: Hochladen oder als Release ablegen
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN_HIRNALARM }}
+          GH_TOKEN: ${{ github.token }}
+          TEST: ${{ inputs.hochladen }}
+        run: |
+          set -euo pipefail
+          TITEL=$(python3 -c "import json;print(json.load(open('bestof/meta.json'))['titel'])")
+          KW=$(python3 -c "import json;print(json.load(open('bestof/meta.json'))['kw'])")
+          MODUS=$(python3 -c "import json;print(json.load(open('posten.json')).get('youtube','vidiq'))")
+          if [ "$MODUS" = "api" ]; then
+            SONNTAG=$(TZ=Europe/Berlin date -d "today 18:00" +%Y-%m-%dT%H:%M:%S%:z)
+            python3 tools/youtube_posten.py --kanal hirnalarm --video bestof/bestof.mp4 --titel "$TITEL" \
+              --beschreibung-datei bestof/beschreibung.txt --tags "Hirnalarm,Obst Duell,Brainrot,Animation,lustig" \
+              --kategorie 23 --publish-at "$SONNTAG" --ergebnis bestof/ergebnis.json
+          elif [ "$TEST" = "true" ]; then
+            python3 tools/youtube_posten.py --kanal hirnalarm --video bestof/bestof.mp4 --titel "$TITEL" \
+              --beschreibung-datei bestof/beschreibung.txt --kategorie 23 --test --ergebnis bestof/ergebnis.json
+          else
+            gh release create "bestof-kw$KW" bestof/bestof.mp4 bestof/beschreibung.txt \
+              --title "$TITEL" --notes "Best of KW $KW – noch nicht hochgeladen (YouTube läuft noch über vidIQ). In YouTube Studio hochladen, Titel und beschreibung.txt übernehmen." \
+              --prerelease || gh release upload "bestof-kw$KW" bestof/bestof.mp4 bestof/beschreibung.txt --clobber
+          fi
+          { echo "### Best of KW $KW"; echo; cat bestof/kapitel.txt; } >> "$GITHUB_STEP_SUMMARY"

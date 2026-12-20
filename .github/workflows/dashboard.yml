@@ -1,0 +1,43 @@
+name: Dashboard
+
+# Baut das Kanal-Dashboard (Hirnalarm, Klartech, Gruselgeschichten) aus dem Branch „daten“
+# und veröffentlicht es über GitHub Pages – nach jedem Lauf von „Kanal-Daten“ und „Trend-Radar“.
+# Einmalig nötig: Repo-Einstellungen → Pages → Source: „GitHub Actions“.
+on:
+  workflow_run:
+    workflows: ["Kanal-Daten (alle Kanäle)", "Trend-Radar"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          ref: daten
+          path: daten-zweig
+      - name: Dashboard bauen
+        env:
+          DATEN_DIR: daten-zweig
+        run: python3 tools/dashboard.py site/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
