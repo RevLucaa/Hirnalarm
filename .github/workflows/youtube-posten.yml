@@ -1,0 +1,124 @@
+name: YouTube posten
+
+# Lädt ein fertiges Short direkt über die YouTube Data API hoch (Ersatz für vidIQ).
+# Start: aus dem Runbook per API (workflow_dispatch) oder von Hand unter „Actions“.
+# Zugang: GitHub-Secret YT_TOKEN_<KANAL> (Inhalt von YT-Agenten/config/youtube_token_<kanal>.json).
+# Ergebnis: Job-Zusammenfassung + Datei auf dem Branch „posten-log“ (youtube/<datum>_<kanal>_<video-id>.json).
+on:
+  workflow_dispatch:
+    inputs:
+      kanal:
+        description: "Kanal"
+        type: choice
+        options: [hirnalarm]
+        required: true
+      quelle:
+        description: "Video: https-URL (z. B. Release-Asset) oder <branch>:<pfad> in diesem Repo"
+        required: true
+      titel:
+        description: "Titel (max. 100 Zeichen)"
+        required: true
+      beschreibung:
+        description: "Beschreibung (\\n für Zeilenumbruch)"
+        required: false
+        default: ""
+      tags:
+        description: "Tags, mit Komma getrennt"
+        required: false
+        default: ""
+      kategorie:
+        description: "YouTube-Kategorie (23 Comedy, 24 Unterhaltung, 28 Wissenschaft & Technik)"
+        required: false
+        default: "24"
+      publish_at:
+        description: "Geplante Veröffentlichung, z. B. 2026-12-21T13:00:00+01:00 (leer = sofort)"
+        required: false
+        default: ""
+      ki:
+        description: "Als KI-generiert/verändert kennzeichnen"
+        type: boolean
+        default: true
+      test:
+        description: "Test: privat hochladen, ohne Termin"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-posten-${{ inputs.kanal }}
+  cancel-in-progress: false
+
+jobs:
+  posten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      - name: Python-Pakete
+        run: pip install -q google-api-python-client google-auth google-auth-httplib2
+
+      - name: Video holen
+        env:
+          QUELLE: ${{ inputs.quelle }}
+        run: |
+          set -euo pipefail
+          if [[ "$QUELLE" == https://* ]]; then
+            curl -sSLf -o video.mp4 "$QUELLE"
+          elif [[ "$QUELLE" == *:* ]]; then
+            ZWEIG="${QUELLE%%:*}"; PFAD="${QUELLE#*:}"
+            git fetch -q --depth 1 origin "$ZWEIG"
+            git show "FETCH_HEAD:$PFAD" > video.mp4
+          else
+            echo "Quelle muss https://… oder <branch>:<pfad> sein"; exit 1
+          fi
+          ls -l video.mp4
+
+      - name: Hochladen
+        id: upload
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN_HIRNALARM }}
+          KANAL: ${{ inputs.kanal }}
+          TITEL: ${{ inputs.titel }}
+          BESCHREIBUNG: ${{ inputs.beschreibung }}
+          TAGS: ${{ inputs.tags }}
+          KATEGORIE: ${{ inputs.kategorie }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
+          KI: ${{ inputs.ki }}
+          TEST: ${{ inputs.test }}
+        run: |
+          set -euo pipefail
+          printf '%b' "$BESCHREIBUNG" > beschreibung.txt
+          ARGS=(--kanal "$KANAL" --video video.mp4 --titel "$TITEL" --beschreibung-datei beschreibung.txt
+                --tags "$TAGS" --kategorie "$KATEGORIE" --ergebnis ergebnis.json)
+          [[ -n "$PUBLISH_AT" ]] && ARGS+=(--publish-at "$PUBLISH_AT")
+          [[ "$KI" == "true" ]] && ARGS+=(--ki)
+          [[ "$TEST" == "true" ]] && ARGS+=(--test)
+          python3 tools/youtube_posten.py "${ARGS[@]}"
+          {
+            echo "### YouTube ($KANAL)"
+            echo '```json'; cat ergebnis.json; echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Ergebnis auf Branch „posten-log“ speichern
+        env:
+          KANAL: ${{ inputs.kanal }}
+          VID: ${{ steps.upload.outputs.video_id }}
+        run: |
+          set -euo pipefail
+          git config user.name "posten-bot"
+          git config user.email "posten-bot@users.noreply.github.com"
+          DATEI="youtube/$(date -u +%Y-%m-%d)_${KANAL}_${VID}.json"
+          if git fetch -q --depth 1 origin posten-log; then
+            git worktree add -q /tmp/log FETCH_HEAD
+          else
+            git worktree add -q --orphan -b posten-log /tmp/log
+          fi
+          mkdir -p "/tmp/log/youtube" && cp ergebnis.json "/tmp/log/$DATEI"
+          cd /tmp/log && git add -A && git commit -qm "YouTube: $KANAL $VID"
+          for i in 1 2 3; do git push -q origin HEAD:posten-log && exit 0; git pull -q --rebase origin posten-log || true; sleep 5; done
+          exit 1

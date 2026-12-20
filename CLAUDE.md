@@ -62,7 +62,14 @@ Festgelegt von Luca (20.11.2026). Steht irgendwo unten etwas anderes, gilt diese
    Neu rendern: `gh api -X POST repos/RevLucaa/Hirnalarm/actions/workflows/rendern.yml/dispatches -f ref=main -f "inputs[folgen]=FNN_slug"`.
    Öffentliche URL: `https://github.com/RevLucaa/Hirnalarm/releases/download/FNN/FNN.mp4` (prüfen mit `curl -sL -r 0-0 -o /dev/null -w '%{http_code}' URL` → 206 oder 200; `curl -I` meldet fälschlich 401). Vorschau-JPG `…/FNN/FNN_vorschau.jpg` herunterladen und ansehen.
    Schlägt die Action fehl: Log lesen, Ursache beheben, einmal neu starten. Klappt es dann nicht → abbrechen und Luca melden (Grundregel 4). Kein lokales Rendern als Ersatz.
-8. **Upload**: `vidiq_video_upload` mit `url` = Release-URL → `uploadId`. `vidiq_social_post_draft_create` mit
+8. **Upload** – zuerst `posten.json` lesen. Steht dort `"youtube": "api"` → **8a**, sonst wie bisher **8b** (vidIQ).
+   **8a. YouTube über die eigene Action (ohne vidIQ):**
+   `gh api -X POST repos/RevLucaa/Hirnalarm/actions/workflows/youtube-posten.yml/dispatches -f ref=main -f "inputs[kanal]=hirnalarm" -f "inputs[quelle]=https://github.com/RevLucaa/Hirnalarm/releases/download/FNN/FNN.mp4" -f "inputs[titel]=<Titel wie unten>" -f "inputs[beschreibung]=<Beschreibung, Zeilen mit \n trennen>" -f "inputs[tags]=<~10 Tags mit Komma>" -f "inputs[kategorie]=23" -f "inputs[publish_at]=<morgen 13:00 bzw. 17:30 mit Offset>" -f "inputs[ki]=false"`.
+   Status: `gh api "repos/RevLucaa/Hirnalarm/actions/workflows/youtube-posten.yml/runs?per_page=2" --jq '.workflow_runs[]|[.status,.conclusion,.html_url]|@tsv'` (dauert 1–3 min).
+   Ergebnis: `git fetch -q origin posten-log && git ls-tree --name-only FETCH_HEAD youtube/ | grep "_hirnalarm_"` → neueste Datei mit `git show FETCH_HEAD:<datei>` lesen (`video_id`, `publish_at`). `publish_at` muss gesetzt sein; steht dort `privacy_locked`, ist die Google-Prüfung noch nicht durch → Luca melden.
+   Schlägt die Action fehl: **nicht** zusätzlich über vidIQ hochladen (keine Doppel-Uploads), Lauf abbrechen und Luca melden.
+   Instagram läuft bis auf Weiteres über vidIQ: `vidiq_video_upload` + `vidiq_social_post_draft_create` **nur mit dem Instagram-Ziel** (Werte wie in 8b), dann `vidiq_social_post_publish` (0 Credits).
+   **8b. Upload über vidIQ (Standard, solange `posten.json` nicht auf `api` steht):** `vidiq_video_upload` mit `url` = Release-URL → `uploadId`. `vidiq_social_post_draft_create` mit
    YouTube-Ziel `UCmLDHEd4GKLvHuW58FarfCQ`, `privacyStatus: public`, `categoryId: 23`, Titel `X vs. Y 🍌🍉 … #shorts`,
    Beschreibung mit „Folge NN“, Kommentar-Frage und Hashtags, ~10 Tags, `publishAt` = morgen 13:00 bzw. 17:30 `+01:00` (Sommerzeit `+02:00`).
    **Im selben Draft zusätzlich Instagram** als zweites Ziel: `platform: INSTAGRAM`, `platformAccountId: 29785569181129808` (@hirnalarm),

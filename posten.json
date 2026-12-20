@@ -1,0 +1,4 @@
+{
+  "youtube": "vidiq",
+  "hinweis": "Auf \"api\" stellen, sobald Google die YouTube-Prüfung bestätigt hat und die Secrets angelegt sind. Dann lädt die Action „YouTube posten“ (youtube-posten.yml) hoch statt vidIQ."
+}
