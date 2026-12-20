@@ -77,7 +77,7 @@ Festgelegt von Luca (20.11.2026). Steht irgendwo unten etwas anderes, gilt diese
    Dann `vidiq_social_post_publish` (alle Ziele). Mit `vidiq_social_post_status` (kostenlos) prüfen, dass YouTube und Instagram `scheduled` sind und die Uhrzeit stimmt.
    Hirnalarm-TikTok („BrainrotLab“) ist noch nicht mit vidIQ verbunden – sobald es in `vidiq_social_account_list` auftaucht, ebenfalls als Ziel aufnehmen
    (privacyLevel PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true, isAiGenerated false).
-9. `liga.json` aktualisieren (Bilanz, `folgen` inkl. YouTube-ID, `naechste` um 2 kürzen und neue Duelle hinten anhängen, gern Kommentarwünsche aus `kommentare.json` (Branch `daten`) und offene Issues mit Label `idee`/`zuschauerwunsch` aufgreifen – vorher `git pull`).
+9. `liga.json` aktualisieren (Bilanz, `folgen` inkl. YouTube-ID, `naechste` um 2 kürzen und neue Duelle hinten anhängen – dabei den **Trend-Radar** lesen (`git show FETCH_HEAD:trends/aktuell.md` nach `git fetch -q origin daten`, Abschnitt „Hirnalarm“) und passende Hype-Formate, Hooks oder Titel-Muster aufgreifen, nie Inhalte kopieren; gern Kommentarwünsche aus `kommentare.json` (Branch `daten`) und offene Issues mit Label `idee`/`zuschauerwunsch` aufgreifen – vorher `git pull`).
    `liga.json` committen und pushen (`git -c push.negotiate=true push`); die Action „Prüfen“ muss grün sein.
 10. Kurze Zusammenfassung an Luca: Titel, Uhrzeiten, YouTube-Links, verbrauchte ElevenLabs-Credits.
 
@@ -119,6 +119,7 @@ Kommentare und Aufrufzahlen holt stattdessen die GitHub Action `youtube-daten.ym
 und legt sie auf dem **Branch `daten`** ab (nicht auf `main`). Lesen im Lauf:
 `git fetch -q origin daten && git show FETCH_HEAD:kommentare.json` (ebenso `statistik.json`, `verlauf.csv`, `berichte/<Jahr>-KW<NN>.md`).
 Fehlen die Dateien oder sind sie älter als 2 Tage, Luca kurz Bescheid geben und ohne Kommentarwünsche weitermachen.
+**Trend-Radar** (`trend-radar.yml`, täglich ~05:17 UTC): `trends/aktuell.md` / `trends/aktuell.json` auf demselben Branch – Shorts, die gerade durch die Decke gehen, für Hirnalarm, Klartech und Gruselgeschichten (Suchbegriffe in `trend_radar.json`). Ki-Videos liest denselben Bericht.
 
 ## Ideen und Wünsche (Issues)
 Luca kann Ideen als GitHub-Issue anlegen (Vorlagen „Idee“ und „Zuschauerwunsch“, Labels `idee` / `zuschauerwunsch`).

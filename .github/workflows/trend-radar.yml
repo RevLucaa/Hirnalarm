@@ -1,0 +1,44 @@
+name: Trend-Radar
+
+# Sucht jeden Morgen auf YouTube nach Shorts, die gerade durch die Decke gehen (Hirnalarm, Klartech,
+# Gruselgeschichten) und legt die Übersicht auf dem Branch „daten“ ab: trends/aktuell.md + aktuell.json.
+# Kostenlos über die YouTube Data API (Secret YT_API_KEY), ohne vidIQ.
+on:
+  schedule:
+    - cron: "17 4 * * *"   # täglich ca. 05:17 / 06:17 Uhr deutscher Zeit
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daten-branch
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          ref: daten
+          path: daten-zweig
+      - name: Trends suchen
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          DATEN_DIR: daten-zweig
+        run: python3 tools/trend_radar.py
+      - name: Auf Branch „daten“ speichern
+        working-directory: daten-zweig
+        run: |
+          git config user.name "hirnalarm-bot"
+          git config user.email "hirnalarm-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -qm "Trend-Radar aktualisiert"
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin daten && git push origin HEAD:daten && exit 0; sleep 5; done
+          exit 1
+      - name: Zusammenfassung
+        run: cat daten-zweig/trends/aktuell.md >> "$GITHUB_STEP_SUMMARY"
