@@ -68,7 +68,7 @@ Festgelegt von Luca (20.11.2026). Steht irgendwo unten etwas anderes, gilt diese
    Status: `gh api "repos/RevLucaa/Hirnalarm/actions/workflows/youtube-posten.yml/runs?per_page=2" --jq '.workflow_runs[]|[.status,.conclusion,.html_url]|@tsv'` (dauert 1–3 min).
    Ergebnis: `git fetch -q origin posten-log && git ls-tree --name-only FETCH_HEAD youtube/ | grep "_hirnalarm_"` → neueste Datei mit `git show FETCH_HEAD:<datei>` lesen (`video_id`, `publish_at`). `publish_at` muss gesetzt sein; steht dort `privacy_locked`, ist die Google-Prüfung noch nicht durch → Luca melden.
    Schlägt die Action fehl: **nicht** zusätzlich über vidIQ hochladen (keine Doppel-Uploads), Lauf abbrechen und Luca melden.
-   Instagram läuft bis auf Weiteres über vidIQ: `vidiq_video_upload` + `vidiq_social_post_draft_create` **nur mit dem Instagram-Ziel** (Werte wie in 8b), dann `vidiq_social_post_publish` (0 Credits).
+   Instagram und TikTok laufen weiter über vidIQ (0 Credits; TikTok erlaubt für private Tools keine eigene Schnittstelle): `vidiq_video_upload` + `vidiq_social_post_draft_create` **ohne YouTube-Ziel**, nur mit Instagram und – sobald in `vidiq_social_account_list` verbunden – TikTok „BrainrotLab“ (Werte wie in 8b), dann `vidiq_social_post_publish`.
    **8b. Upload über vidIQ (Standard, solange `posten.json` nicht auf `api` steht):** `vidiq_video_upload` mit `url` = Release-URL → `uploadId`. `vidiq_social_post_draft_create` mit
    YouTube-Ziel `UCmLDHEd4GKLvHuW58FarfCQ`, `privacyStatus: public`, `categoryId: 23`, Titel `X vs. Y 🍌🍉 … #shorts`,
    Beschreibung mit „Folge NN“, Kommentar-Frage und Hashtags, ~10 Tags, `publishAt` = morgen 13:00 bzw. 17:30 `+01:00` (Sommerzeit `+02:00`).
