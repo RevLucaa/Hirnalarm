@@ -119,7 +119,7 @@ Jede Episode, die außerhalb dieses Ablaufs entsteht, ebenfalls in `liga.json` �
 
 ## Trend-Specials (Wunsch von Luca, 20.12.2026)
 Neben den Obst-Duellen laufen **Trend-Specials**: andere kurze Geschichten im gleichen 2D-Brainrot-Stil, die gerade im Trend sind.
-- **Wann:** montags, mittwochs und freitags ersetzt ein Trend-Special die Sport-Folge (Ring-Folge bleibt täglich). Nummer `S<n>`, Eintrag in `liga.json` → `folgen`.
+- **Wann:** montags, mittwochs und freitags ist die Tagesfolge ein Trend-Special statt eines Duells (Takt laut Aufgaben-Prompt: aktuell 1 Video/Tag um 13:00). Nummer `S<n>`, Eintrag in `liga.json` → `folgen`.
   Gilt zusätzlich zur Sportarten-Regel unten; für Specials gilt die Einschränkung auf `themen_pool` nicht.
 - **Was:** ein Format aus dem Trend-Radar (Abschnitt „Hirnalarm“, deutschsprachig und international), z. B. „X versucht, Y zu verstecken“, Ranglisten,
   Verwandlungen, Reaktions-Memes, „Wer gewinnt?“-Fragen, kleine Alltags-Sketche. **Nur das Format übernehmen**, Story und Gags selbst schreiben.
@@ -132,7 +132,7 @@ Neben den Obst-Duellen laufen **Trend-Specials**: andere kurze Geschichten im gl
 - In der 48-Stunden-Kontrolle Specials getrennt betrachten; nach 2 Wochen Ergebnis (Specials vs. Duelle) an Luca melden.
 
 ## Längen-Test (22.–28.12.2026)
-In dieser Woche ist die **17:30-Folge eine Kurz-Folge**: Skript 450–550 Zeichen (≈ 30–40 s), Qualitäts-Prüfer mit `--kurz`, zusammenfügen mit
+An den Tagen **22., 24., 26. und 28.12.** ist die Tagesfolge eine **Kurz-Folge** (an den anderen Tagen normal lang, zum Vergleich): Skript 450–550 Zeichen (≈ 30–40 s), Qualitäts-Prüfer mit `--kurz`, zusammenfügen mit
 `python3 tools/stimme_bauen.py zusammenfuegen episodes/FNN_slug --ohne-tempo`, `tail` so, dass die Gesamtlänge 32–42 s beträgt. In `liga.json` → `folgen`
 das Feld `"laenge": "kurz"` setzen. Am 30.12. die Aufrufe nach 48 h von kurz vs. lang vergleichen und Luca das Ergebnis melden – danach gilt wieder Schritt 4, bis Luca entscheidet.
 
