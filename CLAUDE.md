@@ -15,7 +15,7 @@ Festgelegt von Luca (20.11.2026). Steht irgendwo unten etwas anderes, gilt diese
 4. **Immer in der Cloud rendern.** Das fertige Video entsteht ausschließlich über die GitHub Action „Video rendern“ (Release `FNN`).
    Lokal nur Vorschau-Einzelbilder (`preview`). Schlägt die Action fehl: einmal neu starten; klappt es dann nicht, abbrechen und melden – nichts lokal Gerendertes posten.
 5. **Nie posten, wenn etwas fehlschlägt.** `tools/pruefen.py` muss 0 Fehler melden, die Action „Prüfen“ grün sein und das Vorschau-JPG angesehen werden.
-6. **Nichts doppelt einplanen.** Vor jedem Lauf mit `vidiq_social_post_list` prüfen, was schon geplant ist. Eingeplante Posts nicht verändern.
+6. **Nichts doppelt einplanen.** Vor jedem Lauf prüfen, was schon geplant ist: YouTube mit `python3 tools/youtube_belegt.py --kanal hirnalarm --datum <JJJJ-MM-TT>` **und** `vidiq_social_post_list` (Instagram, ältere YouTube-Posts). Eingeplante Posts nicht verändern.
 7. **Jede Folge ist neu.** Eigene Story, eigene Gags, keine Kopien alter Skripte (YouTube „inauthentic content“). Bilanz und Storyline in `liga.json` pflegen.
 8. **Keine Geheimnisse ins Repo oder in den Chat.** API-Schlüssel nur als GitHub-Secret.
 9. **Am Ende immer kurz an Luca berichten:** Titel, Uhrzeiten, Links, verbrauchte ElevenLabs-Credits (pro Folge).
@@ -36,7 +36,7 @@ Festgelegt von Luca (20.11.2026). Steht irgendwo unten etwas anderes, gilt diese
 
 ## Ablauf pro Lauf (bereitet die 2 Videos für MORGEN vor)
 1. `liga.json` lesen. Die nächsten zwei Einträge aus `naechste` nehmen (Slot 13:00 und 17:30).
-   Vorher mit `vidiq_social_post_list` (kostenlos; `statuses: ["scheduled"]`, `platforms: ["YOUTUBE"]`) prüfen, ob für morgen schon Videos eingeplant sind – dann nichts doppelt machen.
+   Vorher mit `python3 tools/youtube_belegt.py --kanal hirnalarm --datum <morgen>` (eigene Uploads) und `vidiq_social_post_list` (kostenlos; `statuses: ["scheduled"]`) prüfen, ob für morgen schon Videos eingeplant sind – dann nichts doppelt machen.
 2. **Skript** je Folge auf Deutsch schreiben: 740–830 Zeichen (≈ 120 Wörter). **Mit Figurenstimmen** (ab F10): eine Zeile pro Wortbeitrag im Format
    `Sprecher: Text` (Sprecher = Kurzname aus `stimmen.json` oder `Erzähler`). Der Erzähler trägt die Folge (Runden, Punkte, Sieger),
    die zwei Kämpfer haben je 2–4 kurze Sätze (Sprüche, Drohungen, Reaktionen – max. ~12 Wörter pro Satz), Gäste/Schiri gelegentlich einen.
@@ -79,10 +79,10 @@ Festgelegt von Luca (20.11.2026). Steht irgendwo unten etwas anderes, gilt diese
    **8a. YouTube über die eigene Action (ohne vidIQ):**
    `gh api -X POST repos/RevLucaa/Hirnalarm/actions/workflows/youtube-posten.yml/dispatches -f ref=main -f "inputs[kanal]=hirnalarm" -f "inputs[quelle]=https://github.com/RevLucaa/Hirnalarm/releases/download/FNN/FNN.mp4" -f "inputs[titel]=<Titel wie unten>" -f "inputs[beschreibung]=<Beschreibung, Zeilen mit \n trennen>" -f "inputs[tags]=<~10 Tags mit Komma>" -f "inputs[kategorie]=23" -f "inputs[publish_at]=<morgen 13:00 bzw. 17:30 mit Offset>" -f "inputs[ki]=false"`.
    Status: `gh api "repos/RevLucaa/Hirnalarm/actions/workflows/youtube-posten.yml/runs?per_page=2" --jq '.workflow_runs[]|[.status,.conclusion,.html_url]|@tsv'` (dauert 1–3 min).
-   Ergebnis: `git fetch -q origin posten-log && git ls-tree --name-only FETCH_HEAD youtube/ | grep "_hirnalarm_"` → neueste Datei mit `git show FETCH_HEAD:<datei>` lesen (`video_id`, `publish_at`). `publish_at` muss gesetzt sein; steht dort `privacy_locked`, ist die Google-Prüfung noch nicht durch → Luca melden.
+   Ergebnis: `git fetch -q origin posten-log && git ls-tree --name-only FETCH_HEAD youtube/ | grep "_hirnalarm_"` → neueste Datei mit `git show FETCH_HEAD:<datei>` lesen (`video_id`, `publish_at`). `publish_at` muss gesetzt sein; `privacy_locked` = Video ist privat ohne Termin → Luca melden, nicht erneut hochladen. Meldet die Action „DOPPELT“, ist das Video oder der Termin schon belegt: nicht erneut starten, Luca melden.
    Schlägt die Action fehl: **nicht** zusätzlich über vidIQ hochladen (keine Doppel-Uploads), Lauf abbrechen und Luca melden.
    Instagram und TikTok laufen weiter über vidIQ (0 Credits; TikTok erlaubt für private Tools keine eigene Schnittstelle): `vidiq_video_upload` + `vidiq_social_post_draft_create` **ohne YouTube-Ziel**, nur mit Instagram und – sobald in `vidiq_social_account_list` verbunden – TikTok „BrainrotLab“ (Werte wie in 8b), dann `vidiq_social_post_publish`.
-   **8b. Upload über vidIQ (Standard, solange `posten.json` nicht auf `api` steht):** `vidiq_video_upload` mit `url` = Release-URL → `uploadId`. `vidiq_social_post_draft_create` mit
+   **8b. Upload über vidIQ (nur falls `posten.json` auf `vidiq` steht):** `vidiq_video_upload` mit `url` = Release-URL → `uploadId`. `vidiq_social_post_draft_create` mit
    YouTube-Ziel `UCmLDHEd4GKLvHuW58FarfCQ`, `privacyStatus: public`, `categoryId: 23`, Titel `X vs. Y 🍌🍉 … #shorts`,
    Beschreibung mit „Folge NN“, Kommentar-Frage und Hashtags, ~10 Tags, `publishAt` = morgen 13:00 bzw. 17:30 `+01:00` (Sommerzeit `+02:00`).
    **Im selben Draft zusätzlich Instagram** als zweites Ziel: `platform: INSTAGRAM`, `platformAccountId: 29785569181129808` (@hirnalarm),

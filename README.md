@@ -13,7 +13,7 @@ Zwei Folgen pro Tag (13:00 und 17:30) auf YouTube und Instagram, erstellt von Cl
 ```
 liga.json (Warteschlange)  →  skript.txt  →  stimme.mp3 (ElevenLabs)  →  episode.json
         →  Push  →  GitHub Action „Prüfen“ + „Video rendern“  →  Release FNN (Video + Vorschau)
-        →  vidIQ: Upload & Einplanen (YouTube + Instagram)  →  liga.json aktualisieren
+        →  Action „YouTube posten“ (YouTube) + vidIQ (Instagram)  →  liga.json aktualisieren
 ```
 
 Der genaue Ablauf für Claude steht in [`CLAUDE.md`](CLAUDE.md) – ganz oben die **Grundregeln**, die immer gelten

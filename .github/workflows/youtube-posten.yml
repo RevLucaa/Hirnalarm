@@ -42,6 +42,10 @@ on:
         description: "Test: privat hochladen, ohne Termin"
         type: boolean
         default: false
+      nur_pruefen:
+        description: "Nur Anmeldung und Doppel-Schutz prüfen, nichts hochladen"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -63,6 +67,7 @@ jobs:
         run: pip install -q google-api-python-client google-auth google-auth-httplib2
 
       - name: Video holen
+        if: ${{ !inputs.nur_pruefen }}
         env:
           QUELLE: ${{ inputs.quelle }}
         run: |
@@ -90,6 +95,7 @@ jobs:
           PUBLISH_AT: ${{ inputs.publish_at }}
           KI: ${{ inputs.ki }}
           TEST: ${{ inputs.test }}
+          NUR_PRUEFEN: ${{ inputs.nur_pruefen }}
         run: |
           set -euo pipefail
           printf '%b' "$BESCHREIBUNG" > beschreibung.txt
@@ -98,13 +104,16 @@ jobs:
           [[ -n "$PUBLISH_AT" ]] && ARGS+=(--publish-at "$PUBLISH_AT")
           [[ "$KI" == "true" ]] && ARGS+=(--ki)
           [[ "$TEST" == "true" ]] && ARGS+=(--test)
+          [[ "$NUR_PRUEFEN" == "true" ]] && ARGS+=(--nur-pruefen)
           python3 tools/youtube_posten.py "${ARGS[@]}"
+          [[ "$NUR_PRUEFEN" == "true" ]] && exit 0
           {
             echo "### YouTube ($KANAL)"
             echo '```json'; cat ergebnis.json; echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Ergebnis auf Branch „posten-log“ speichern
+        if: ${{ !inputs.nur_pruefen }}
         env:
           KANAL: ${{ inputs.kanal }}
           VID: ${{ steps.upload.outputs.video_id }}

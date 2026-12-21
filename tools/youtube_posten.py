@@ -14,8 +14,12 @@ Aufruf:
 
   --publish-at  geplante Veröffentlichung (ISO 8601 mit Offset). Ohne: sofort öffentlich.
   --test        immer privat, ohne Termin (zum Prüfen der Strecke).
-Solange das Google-Projekt die YouTube-Prüfung nicht bestanden hat, sperrt YouTube jeden API-Upload auf
-„privat“ – das Skript meldet das im Ergebnis (privacy_locked).
+  --nur-pruefen nur Anmeldung und Doppel-Schutz prüfen, nichts hochladen (--video entfällt).
+
+Doppel-Schutz: Vor jedem echten Upload werden die letzten 50 Uploads des Kanals direkt bei YouTube gelesen (auch die
+von vidIQ). Gibt es dort schon denselben Titel oder ein Video mit Termin ±30 Minuten, bricht das Skript ab.
+Seit 02.11.2026 sperrt YouTube Uploads ungeprüfter Projekte nicht mehr auf „privat“. Bleibt ein Video trotzdem
+privat ohne Termin, meldet das Skript das im Ergebnis (privacy_locked).
 """
 from __future__ import annotations
 
@@ -23,6 +27,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import sys
 import time
 
@@ -73,10 +78,38 @@ def pruefe_termin(wert: str) -> str:
     return zeit.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def norm_titel(titel: str) -> str:
+    """Titel ohne Hashtags, Emojis, Satzzeichen und Groß-/Kleinschreibung."""
+    return re.sub(r"[\W_]+", " ", re.sub(r"#\w+", " ", titel.lower())).strip()
+
+
+def finde_doppelte(videos: list[dict], titel: str, termin: dt.datetime) -> list[str]:
+    """Gründe, warum der Upload ein Doppel wäre. videos = Antwort von videos.list (snippet,status)."""
+    gruende = []
+    for v in videos:
+        sn, st = v["snippet"], v["status"]
+        if st.get("uploadStatus") in ("failed", "rejected", "deleted"):
+            continue
+        if norm_titel(sn["title"]) and norm_titel(sn["title"]) == norm_titel(titel):
+            gruende.append(f"gleicher Titel: {v['id']} „{sn['title']}“ ({st.get('privacyStatus')})")
+            continue
+        wann = st.get("publishAt") or (sn.get("publishedAt") if st.get("privacyStatus") == "public" else None)
+        if wann and abs(dt.datetime.fromisoformat(wann.replace("Z", "+00:00")) - termin) <= dt.timedelta(minutes=30):
+            gruende.append(f"Termin schon belegt: {v['id']} „{sn['title']}“ ({wann})")
+    return gruende
+
+
+def letzte_uploads(yt, kanal: dict) -> list[dict]:
+    liste = kanal["contentDetails"]["relatedPlaylists"]["uploads"]
+    eintraege = yt.playlistItems().list(part="contentDetails", playlistId=liste, maxResults=50).execute().get("items", [])
+    ids = [e["contentDetails"]["videoId"] for e in eintraege]
+    return yt.videos().list(part="snippet,status", id=",".join(ids)).execute().get("items", []) if ids else []
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--kanal", required=True, choices=sorted(KANAL_IDS))
-    ap.add_argument("--video", required=True)
+    ap.add_argument("--video", default="")
     ap.add_argument("--titel", required=True)
     ap.add_argument("--beschreibung", default="")
     ap.add_argument("--beschreibung-datei")
@@ -85,10 +118,11 @@ def main() -> None:
     ap.add_argument("--publish-at", default="")
     ap.add_argument("--ki", action="store_true", help="Inhalt als KI-generiert/verändert kennzeichnen")
     ap.add_argument("--test", action="store_true")
+    ap.add_argument("--nur-pruefen", action="store_true")
     ap.add_argument("--ergebnis", default="")
     a = ap.parse_args()
 
-    if not os.path.isfile(a.video) or os.path.getsize(a.video) < 10_000:
+    if not a.nur_pruefen and (not os.path.isfile(a.video) or os.path.getsize(a.video) < 10_000):
         fehler(f"Video fehlt oder ist zu klein: {a.video}")
     beschreibung = a.beschreibung
     if a.beschreibung_datei:
@@ -109,12 +143,27 @@ def main() -> None:
         status["privacyStatus"] = "public"
 
     yt = dienst()
-    kanal = yt.channels().list(part="snippet", mine=True).execute().get("items", [])
+    kanal = yt.channels().list(part="snippet,contentDetails", mine=True).execute().get("items", [])
     if not kanal:
         fehler("Der Token gehört zu keinem YouTube-Kanal")
     if kanal[0]["id"] != KANAL_IDS[a.kanal]:
         fehler(f"Falscher Kanal: Token gehört zu „{kanal[0]['snippet']['title']}“ ({kanal[0]['id']}), "
                f"erwartet {a.kanal} ({KANAL_IDS[a.kanal]}). Nichts hochgeladen.")
+
+    if not a.test:
+        termin = (dt.datetime.fromisoformat(status["publishAt"].replace("Z", "+00:00")) if status.get("publishAt")
+                  else dt.datetime.now(dt.timezone.utc))
+        try:
+            uploads = letzte_uploads(yt, kanal[0])
+        except Exception as exc:
+            fehler(f"Doppel-Schutz: letzte Uploads nicht lesbar ({exc}). Nichts hochgeladen.")
+        doppelt = finde_doppelte(uploads, a.titel, termin)
+        if doppelt:
+            fehler("DOPPELT – nichts hochgeladen. " + " | ".join(doppelt))
+        print(f"Doppel-Schutz: {len(uploads)} Uploads geprüft, frei.")
+    if a.nur_pruefen:
+        print(f"Nur geprüft: Anmeldung für {a.kanal} gültig, nichts hochgeladen.")
+        return
 
     from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
@@ -159,7 +208,7 @@ def main() -> None:
         "test": a.test,
         "zeit": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
-    # Ungeprüfte Projekte: YouTube sperrt das Video auf privat, auch wenn public/publishAt angefordert war.
+    # Sollte öffentlich/geplant sein, ist aber privat ohne Termin (z. B. Kontoeinstellung oder Einschränkung).
     if not a.test and (st.get("privacyStatus") == "private" and not st.get("publishAt")):
         ergebnis["privacy_locked"] = True
     print(json.dumps(ergebnis, ensure_ascii=False, indent=2))

@@ -1,4 +1,4 @@
 {
-  "youtube": "vidiq",
-  "hinweis": "Auf \"api\" stellen, sobald Google die YouTube-Prüfung bestätigt hat und die Secrets angelegt sind. Dann lädt die Action „YouTube posten“ (youtube-posten.yml) hoch statt vidIQ."
+  "youtube": "api",
+  "hinweis": "Seit 21.12.2026 lädt die Action „YouTube posten“ (youtube-posten.yml) hoch statt vidIQ. Zurück auf vidIQ: hier \"vidiq\" eintragen UND die geplanten Aufgaben anpassen. Instagram/TikTok laufen weiter über vidIQ."
 }
