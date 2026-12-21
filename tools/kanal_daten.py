@@ -7,6 +7,7 @@ Ergebnis je Kanal in <DATEN_DIR>/kanaele/<kanal>/:
   statistik.json  – Kanalzahlen + die letzten 50 Videos (Aufrufe, Likes, Kommentare, Dauer)
   kommentare.json – die neuesten Kommentar-Threads (bis 200) mit Antworten
   offen.json      – Kommentare der letzten 14 Tage, auf die der Kanal noch nicht geantwortet hat
+                    (ohne die in erledigt.json vom Kommentar-Agenten als ignoriert/gemeldet markierten)
 Kontingent: ca. 10–20 Einheiten pro Lauf.
 """
 import json
@@ -84,11 +85,23 @@ def kommentare(cid):
     return threads
 
 
-def offen(threads, cid):
+def erledigt(ordner):
+    """IDs, die der Kommentar-Agent bewusst nicht beantwortet hat (ignoriert/gemeldet) – siehe tools/kommentar_erledigt.py."""
+    try:
+        with open(os.path.join(ordner, "erledigt.json"), encoding="utf-8") as fh:
+            daten = json.load(fh)
+        return set(daten) if isinstance(daten, dict) else set()
+    except (OSError, ValueError):
+        return set()
+
+
+def offen(threads, cid, ausnahmen=frozenset()):
     grenze = JETZT - timedelta(days=14)
     erg = []
     for t in threads:
         if t["autor_kanal"] == cid or not t.get("kann_antworten", True):
+            continue
+        if t["id"] in ausnahmen:
             continue
         if any(a["autor_kanal"] == cid for a in t["antworten"]):
             continue
@@ -118,7 +131,7 @@ def main():
                 fh.write(f"{JETZT.isoformat(timespec='minutes')},{k.get('subscriberCount', 0)},{k.get('viewCount', 0)},{k.get('videoCount', 0)}\n")
         th = kommentare(cid)
         json.dump(th, open(os.path.join(ordner, "kommentare.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        of = offen(th, cid)
+        of = offen(th, cid, erledigt(ordner))
         json.dump({"stand": JETZT.isoformat(timespec="minutes"), "kanal_id": cid, "offen": of},
                   open(os.path.join(ordner, "offen.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(f"{name}: {len(st['videos']) if st else 0} Videos, {len(th)} Kommentar-Threads, {len(of)} offen")

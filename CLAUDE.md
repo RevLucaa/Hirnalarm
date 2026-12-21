@@ -156,7 +156,7 @@ Kommentare und Aufrufzahlen holt stattdessen die GitHub Action `youtube-daten.ym
 und legt sie auf dem **Branch `daten`** ab (nicht auf `main`). Lesen im Lauf:
 `git fetch -q origin daten && git show FETCH_HEAD:kommentare.json` (ebenso `statistik.json`, `verlauf.csv`, `berichte/<Jahr>-KW<NN>.md`).
 Fehlen die Dateien oder sind sie älter als 2 Tage, Luca kurz Bescheid geben und ohne Kommentarwünsche weitermachen.
-**Kanal-Daten aller drei Kanäle** (`kanal-daten.yml`, alle 3 h): `kanaele/<kanal>/statistik.json`, `kommentare.json`, `offen.json` (noch unbeantwortete Kommentare) auf demselben Branch – Grundlage für Kommentar-Agent und Lern-Agent (geplante Aufgaben). Antworten veröffentlicht die Action `kommentare-antworten.yml`.
+**Kanal-Daten aller drei Kanäle** (`kanal-daten.yml`, alle 3 h): `kanaele/<kanal>/statistik.json`, `kommentare.json`, `offen.json` (noch unbeantwortete Kommentare) auf demselben Branch – Grundlage für Kommentar-Agent und Lern-Agent (geplante Aufgaben). Antworten veröffentlicht die Action `kommentare-antworten.yml`. Bewusst nicht beantwortete Kommentare (ignoriert/gemeldet) trägt der Kommentar-Agent mit `tools/kommentar_erledigt.py` in `kanaele/<kanal>/erledigt.json` ein; `kanal_daten.py` lässt sie dann aus `offen.json` weg.
 **Trend-Radar** (`trend-radar.yml`, täglich ~05:17 UTC): `trends/aktuell.md` / `trends/aktuell.json` auf demselben Branch – Shorts, die gerade durch die Decke gehen, für Hirnalarm, Klartech und Gruselgeschichten (Suchbegriffe in `trend_radar.json`). Ki-Videos liest denselben Bericht.
 
 ## Ideen und Wünsche (Issues)
