@@ -19,8 +19,16 @@
   "text": "Erste",
   "likes": 0,
   "zeit": "2026-12-13T08:46:16Z",
-  "antworten_gesamt": 0,
-  "antworten": [],
+  "antworten_gesamt": 1,
+  "antworten": [
+   {
+    "id": "UgyLt0zfRD6WRbwJWY14AaABAg.AeLzhiHbueHAegfJD01vh5",
+    "autor_kanal": "UCe8czUmLaiCYtg-YAw7Z3pw",
+    "autor": "@GruselGeschichten.mediaaa",
+    "text": "Der Erste … und ganz allein hier unten. 🕯️ Hast du bis zum letzten Anruf durchgehalten?",
+    "zeit": "2026-12-21T18:51:19Z"
+   }
+  ],
   "kann_antworten": true
  },
  {
@@ -43,8 +51,16 @@
   "text": "Hä wtf",
   "likes": 0,
   "zeit": "2026-12-10T10:48:55Z",
-  "antworten_gesamt": 0,
-  "antworten": [],
+  "antworten_gesamt": 1,
+  "antworten": [
+   {
+    "id": "UgzRsgPSSc5UHwv9JZR4AaABAg.AeEUMRjYG_lAegfJJXEgIi",
+    "autor_kanal": "UCe8czUmLaiCYtg-YAw7Z3pw",
+    "autor": "@GruselGeschichten.mediaaa",
+    "text": "Manche Geschichten zeigen ihr wahres Gesicht erst beim zweiten Mal … falls du dich noch einmal in den Schnee traust. 👁️❄️",
+    "zeit": "2026-12-21T18:51:19Z"
+   }
+  ],
   "kann_antworten": true
  },
  {

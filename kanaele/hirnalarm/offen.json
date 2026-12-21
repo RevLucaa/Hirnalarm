@@ -1,22 +1,5 @@
 {
- "stand": "2026-12-21T11:12+00:00",
+ "stand": "2026-12-21T21:17+00:00",
  "kanal_id": "UCmLDHEd4GKLvHuW58FarfCQ",
- "offen": [
-  {
-   "id": "Ugy65NE3pyxztwMGQnJ4AaABAg",
-   "video_id": "hIFq7TnpnOE",
-   "autor": "@tanjakordes8302",
-   "text": "Wetter Wetterbericht",
-   "likes": 0,
-   "zeit": "2026-12-11T13:12:19Z"
-  },
-  {
-   "id": "UgxIcfTevH34hAiMMQ94AaABAg",
-   "video_id": "sboD0ZoLM4I",
-   "autor": "@VanessaCarella-f1s",
-   "text": "Dyson, brillanti😊",
-   "likes": 0,
-   "zeit": "2026-12-07T15:00:49Z"
-  }
- ]
+ "offen": []
 }
