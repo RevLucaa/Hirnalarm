@@ -1,0 +1,176 @@
+{
+ "episode": 43,
+ "seed": 431,
+ "arena": "bahn",
+ "bg_top": [
+  120,
+  190,
+  250
+ ],
+ "fighters": [
+  {
+   "kind": "birch",
+   "name": "Birken-Baum Rudi",
+   "short": "Rudi",
+   "color": [
+    150,
+    230,
+    90
+   ]
+  },
+  {
+   "kind": "pineapple",
+   "name": "Ananas-Anton",
+   "short": "Anton",
+   "color": [
+    245,
+    175,
+    40
+   ]
+  }
+ ],
+ "tail": 1.5,
+ "segments": [
+  {
+   "scene": "intro",
+   "text": "Anton will Birke Rudi verkaufen! Nur ein Sieg im Rennen rettet ihn!"
+  },
+  {
+   "scene": "tag",
+   "side": 1,
+   "speaker": "Anton",
+   "text": "Alter Baum, fast geschenkt!"
+  },
+  {
+   "scene": "tag",
+   "side": 0,
+   "speaker": "Rudi",
+   "text": "Alt? Ich bin gut abgelagert!"
+  },
+  {
+   "scene": "banner",
+   "label": "START!",
+   "color": [
+    60,
+    170,
+    240
+   ],
+   "text": "Start!"
+  },
+  {
+   "scene": "action",
+   "type": "dash",
+   "actor": 1,
+   "schuss": 0.75,
+   "word": "WURZELN FEST!",
+   "text": "Rudis Wurzeln stecken fest. Anton ist weg! Punkt für Anton!"
+  },
+  {
+   "scene": "point",
+   "side": 1,
+   "speaker": "Rudi",
+   "loser_expr": "angry",
+   "text": "Moment, ich grab mich aus!"
+  },
+  {
+   "scene": "banner",
+   "label": "HALBZEIT!",
+   "color": [
+    240,
+    160,
+    30
+   ],
+   "text": "Halbzeit!"
+  },
+  {
+   "scene": "action",
+   "type": "ueberholen",
+   "actor": 0,
+   "stopp": 0.22,
+   "word": "KÄUFER!",
+   "word2": "STAPF!",
+   "text": "Anton winkt einem Käufer zu. Rudi stapft vorbei! Punkt für Rudi!"
+  },
+  {
+   "scene": "point",
+   "side": 0,
+   "speaker": "Anton",
+   "loser_expr": "grin",
+   "show_score": true,
+   "text": "Der bietet zwei Euro!"
+  },
+  {
+   "scene": "banner",
+   "label": "ZIELGERADE – FINALE!",
+   "color": [
+    230,
+    30,
+    50
+   ],
+   "shake": true,
+   "text": "Eins zu eins! Zielgerade!"
+  },
+  {
+   "scene": "action",
+   "type": "huepf",
+   "actor": 0,
+   "word": "STAPF!",
+   "word2": "UM EIN BLATT!",
+   "text": "Rudi macht Riesenschritte. Zielfoto! Um ein Blatt!",
+   "foto": 0.48,
+   "haar_u": 0.7
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "text": "BIRKEN-RUDI GEWINNT!"
+  },
+  {
+   "scene": "win",
+   "side": 0,
+   "speaker": "Rudi",
+   "text": "Unverkäuflich!"
+  },
+  {
+   "scene": "cta",
+   "line1": "ZÄHLT EIN BLATT",
+   "line2": "ALS SIEG?",
+   "text": "Zählt ein Blatt als Sieg? Ja oder nein? Schreib's in die Kommentare!"
+  },
+  {
+   "scene": "cta",
+   "speaker": "Anton",
+   "line1": "ZÄHLT EIN BLATT",
+   "line2": "ALS SIEG?",
+   "text": "Egal. Wer will einen Baum?"
+  }
+ ],
+ "bounds": [
+  1.97,
+  3.91,
+  6.31,
+  7.06,
+  9.03,
+  9.86,
+  11.75,
+  13.0,
+  14.22,
+  16.49,
+  17.41,
+  19.23,
+  20.92,
+  22.04,
+  23.93,
+  25.3,
+  26.44,
+  28.25,
+  29.19,
+  30.32,
+  32.1,
+  33.59,
+  35.39,
+  36.59,
+  37.96,
+  38.74
+ ]
+}
