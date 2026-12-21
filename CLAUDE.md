@@ -1,3 +1,5 @@
+> **Stillgelegt am 21.12.2026.** Hirnalarm liegt jetzt im Repo `RevLucaa/Ki-Videos` im Ordner `hirnalarm/`. Hier nichts mehr ändern – dieses Repo ist nur noch Archiv.
+
 # Hirnalarm – täglicher Ablauf (für Claude)
 
 YouTube-Kanal **Hirnalarm** (Channel-ID `UCmLDHEd4GKLvHuW58FarfCQ`): deutsche 2D-„Brainrot“-Shorts,

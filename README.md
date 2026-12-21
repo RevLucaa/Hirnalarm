@@ -1,3 +1,5 @@
+> **Stillgelegt am 21.12.2026.** Hirnalarm liegt jetzt im Repo `RevLucaa/Ki-Videos` im Ordner `hirnalarm/`. Hier nichts mehr ändern – dieses Repo ist nur noch Archiv.
+
 # Hirnalarm 🍌🥊🍉
 
 Deutsche 2D-„Brainrot“-Shorts: Obst-Figuren tragen eine fortlaufende Liga aus – im Wrestling-Ring, auf der Rennbahn und beim Fußball.
