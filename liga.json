@@ -447,7 +447,8 @@
    "datum": "2026-12-22 13:00",
    "arena": "bahn",
    "laenge": "kurz",
-   "hinweis": "Instagram eingeplant 22.12. 13:00; YouTube wird am 22.12. um 09:05 über vidIQ veröffentlicht (Upload-Kontingent; Termin send_later trig_01Gxgk8QVn3r3jYtAemmkXMu). vidIQ postId d90d4848-32c8-4331-a61f-06ec7a534d63, YouTube-publicationId 00276679-c2b0-4ee4-81ed-71450a955ddd, Instagram-publicationId 4ce422c6-ebf1-4bf0-879c-c511ebd3867f. Video: Release F43, Renderer 1.12.0, 41,3 s (Kurz-Folge Längen-Test, Stimme ohne Auto-Tempo, manuell atempo 1,10 für < 42 s), ElevenLabs 271 Credits (Schätzung 546; 11 Blöcke, keine Neuversuche). Titel: 'Baum vs. Ananas 🌳🍍 Die Ananas will den Baum verkaufen! #shorts'. YouTube noch offen bis 09:05."
+   "hinweis": "Instagram eingeplant 22.12. 13:00; YouTube am 22.12. 09:05 über vidIQ freigegeben (Veröffentlichung 13:00; publishAt vorher neu gesetzt, war im Entwurf leer; rateLimitExceeded, vidIQ-Wiederholung erfolgreich im 7. Versuch, fertig bis 10:16). vidIQ postId d90d4848-32c8-4331-a61f-06ec7a534d63, YouTube-publicationId 00276679-c2b0-4ee4-81ed-71450a955ddd, Instagram-publicationId 4ce422c6-ebf1-4bf0-879c-c511ebd3867f. Video: Release F43, Renderer 1.12.0, 41,3 s (Kurz-Folge Längen-Test, Stimme ohne Auto-Tempo, manuell atempo 1,10 für < 42 s), ElevenLabs 271 Credits (Schätzung 546; 11 Blöcke, keine Neuversuche). Titel: 'Baum vs. Ananas 🌳🍍 Die Ananas will den Baum verkaufen! #shorts'.",
+   "youtube": "2Nekmezul5I"
   }
  ],
  "naechste": [
